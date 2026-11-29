@@ -1,36 +1,49 @@
 {
-  "generatedAt": "2026-11-28T09:00:00+09:00",
-  "collectedAt": "2026-11-28T09:11:35+09:00",
+  "generatedAt": "2026-11-29T09:00:00+09:00",
+  "collectedAt": "2026-11-29T09:11:32+09:00",
   "range": {
-    "from": "2026-11-26T09:00:00+09:00",
-    "to": "2026-11-28T09:00:00+09:00"
+    "from": "2026-11-27T09:00:00+09:00",
+    "to": "2026-11-29T09:00:00+09:00"
   },
-  "totalCount": 9,
+  "totalCount": 15,
   "categoryCounts": {
-    "VC / AC": 2,
+    "VC / AC": 4,
     "TIPS / LIPS": 5,
-    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 2,
-    "스타트업 / 벤처기업 / 초기창업": 0,
+    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 3,
+    "스타트업 / 벤처기업 / 초기창업": 1,
     "세컨더리 / 구주매각": 0,
-    "해외 VC": 0
+    "해외 VC": 2
   },
   "items": [
     {
-      "id": "6c73f7301a587980",
-      "category": "TIPS / LIPS",
-      "title": "AI 영상 최적화 '피시오', 17억 규모 프리A 투자 유치....스케일업 팁스 선정",
-      "publishedAt": "2026-11-26",
-      "summary": "2027년에는 선보엔젤파트너스가 보유한 국내외 벤처캐피탈(VC) 및 기업형 벤처캐피탈(CVC) 네트워크와 연계해 시리즈 A 후속 투자유치를 본격 추진한다.",
+      "id": "6d91e446ea6f89e3",
+      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
+      "title": "에임인텔리전스, 정부 선정 AI·디지털 분야 올해 최고 스타트업",
+      "publishedAt": "2026-11-28",
+      "summary": "2025년 대상 수상기업 인핸스는 에이전틱 AI 기술력을 인정받아 512억원 규모의 시리즈C 투자를 포함해 누적 810억원의 투자유치에 성공했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "와우테일",
-      "url": "https://wowtale.net/2026/11/26/268699/",
+      "source": "ZDNet Korea",
+      "url": "https://zdnet.co.kr/view/?no=20261128204247",
       "resolvedUrl": null,
-      "fundingAmount": "17억 원",
-      "fundingStage": "프리A",
-      "eventType": "투자유치",
+      "company": "에임인텔리전스",
+      "eventType": "선정",
       "industry": "AI",
-      "score": 96
+      "score": 93
+    },
+    {
+      "id": "ad6d1449ee42a8dc",
+      "category": "TIPS / LIPS",
+      "title": "한국벤처캐피탈협회, 스케일업 팁스 서밋 개최...해외 투자 지원",
+      "publishedAt": "2026-11-27",
+      "summary": "jpg\" width=\"640\" /> '2026 스케일업 팁스 서밋' 단체 사진 [ 한국벤처캐피탈협회가 스케일업 팁스 참여기업의 해외 투자유치 지원에 힘쓰고 있다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "아주경제",
+      "url": "https://www.ajunews.com/view/20261127101946867",
+      "resolvedUrl": null,
+      "eventType": "투자유치",
+      "score": 86
     },
     {
       "id": "4bc077235fb5458c",
@@ -45,24 +58,7 @@
       "resolvedUrl": null,
       "company": "관악연구소",
       "eventType": "TIPS·LIPS 선정",
-      "score": 87
-    },
-    {
-      "id": "30d9fbb88e6abb91",
-      "category": "TIPS / LIPS",
-      "title": "엔크레더블, 카카오벤처스 등으로부터 시드 투자 유치∙∙∙식품제조 AI 자동화 박차",
-      "publishedAt": "2026-11-26",
-      "summary": "올해 8월에는 중소벤처기업부의 민간투자주도형 기술창업 지원 프로그램인 팁스(TIPS)에 선정되기도 했다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "스타트업투데이",
-      "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53576",
-      "resolvedUrl": null,
-      "company": "엔크레더블",
-      "fundingStage": "시드 투자",
-      "eventType": "투자유치",
-      "industry": "AI",
-      "score": 84
+      "score": 85
     },
     {
       "id": "15e36f5a337ae49d",
@@ -79,7 +75,7 @@
       "fundingAmount": "139억 원",
       "fundingStage": "후속 투자",
       "eventType": "투자유치",
-      "score": 83
+      "score": 81
     },
     {
       "id": "9ee2ca813bded001",
@@ -94,22 +90,7 @@
       "resolvedUrl": null,
       "eventType": "실증·PoC",
       "industry": "AI",
-      "score": 83
-    },
-    {
-      "id": "f0b83079830f93b2",
-      "category": "TIPS / LIPS",
-      "title": "이재혁 마키나락스 공동 창업자, 식품제조 AX로 시드 투자 유치",
-      "publishedAt": "2026-11-26",
-      "summary": "식품제조 특화 AX 스타트업 엔크레더블(대표 이재혁)은 카카오벤처스와 더벤처스로부터 시드 투자를 유치했다고 26일 밝혔다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=217805",
-      "resolvedUrl": null,
-      "fundingStage": "시드 투자",
-      "eventType": "투자유치",
-      "score": 83
+      "score": 81
     },
     {
       "id": "71539c9a4770fb31",
@@ -124,7 +105,68 @@
       "resolvedUrl": null,
       "fundingStage": "프리시리즈A",
       "eventType": "투자유치",
-      "score": 82
+      "score": 80
+    },
+    {
+      "id": "f010cbacce3d6f11",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "성남산업진흥원 &quot;중장년 기술창업기업 성장 지원 확대…전국 IR 무대서 성과&quot;",
+      "publishedAt": "2026-11-27",
+      "summary": "성남산업진흥원은 지역창업특화지원사업 주관기관으로 성남 중장년 기술창업센터를 운영하고 있다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "아주경제",
+      "url": "https://www.ajunews.com/view/20261127214332555",
+      "resolvedUrl": null,
+      "eventType": "지원사업",
+      "score": 80
+    },
+    {
+      "id": "7d805d1290744dbf",
+      "category": "TIPS / LIPS",
+      "title": "먼데이서프, 팁스 선정…레티놀 바디케어 소재 개발로 美 공략",
+      "publishedAt": "2026-11-27",
+      "summary": "바디케어 스타트업 먼데이서프글로벌이 중소벤처기업부의 기술창업 지원 프로그램 팁스(TIPS)에 선정됐다고 27일 밝혔다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/future/2026/11/27/2026112714400432397",
+      "resolvedUrl": null,
+      "company": "먼데이서프",
+      "eventType": "TIPS·LIPS 선정",
+      "score": 76
+    },
+    {
+      "id": "cd0e2a2784e36f17",
+      "category": "TIPS / LIPS",
+      "title": "나트륨이온 배터리 피크에너지, 1.57억 달러 시리즈B 투자유치 확대",
+      "publishedAt": "2026-11-28",
+      "summary": "그만큼 지분 투자금은 사업 확장에 아껴 둘 수 있다는 것이다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "와우테일",
+      "url": "https://wowtale.net/2026/11/28/268788/",
+      "resolvedUrl": null,
+      "company": "피크에너지",
+      "fundingStage": "시리즈B",
+      "eventType": "투자유치",
+      "score": 73
+    },
+    {
+      "id": "6d1a69538661ab95",
+      "category": "VC / AC",
+      "title": "'혼잡 그 자체' 조선소 누비는 자율주행 스타트업에 VC 주목",
+      "publishedAt": "2026-11-28",
+      "summary": "작업자와 장비가 뒤섞여 움직이는 산업 현장을 겨냥한 자율주행 스타트업 웨어러블에이아이는 최근 30억원 규모의 프리A 투자를 유치했다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/future/2026/11/28/2026112714083969053",
+      "resolvedUrl": null,
+      "fundingAmount": "30억 원",
+      "fundingStage": "프리A",
+      "eventType": "투자유치",
+      "score": 72
     },
     {
       "id": "8a3adaff219f6867",
@@ -138,22 +180,69 @@
       "url": "https://www.fnnews.com/news/202611271011417602",
       "resolvedUrl": null,
       "industry": "AI",
-      "score": 68
+      "score": 66
     },
     {
-      "id": "200143fe2fb6ad7d",
+      "id": "cb303f147099ce22",
       "category": "VC / AC",
-      "title": "크릿벤처스, 클링크에 후속 투자∙∙∙한국 웹툰 IP 일본 현지화 주도",
-      "publishedAt": "2026-11-26",
-      "summary": "벤처캐피탈(VC) 크릿벤처스(대표 송재준)가 콘텐츠 지식재산권(IP) 전문 기업 클링크(대표 마혁민)에 후속 투자를 진행했다고 26일 밝혔다.",
+      "title": "해시드 글로벌 매니지먼트, ADI 재단과 상호 진출 텀싯 체결∙∙∙아시아·중동 블록체인 생태계 연결",
+      "publishedAt": "2026-11-27",
+      "summary": "이번 협약에 따라 해시드 글로벌 매니지먼트는 한국과 일본, 태국 시장에서 ADI 재단과 협력할 수 있는 기관 및 기업을 발굴하고 잠재적 사업 파트너 정보를 제공한다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
       "source": "스타트업투데이",
-      "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53575",
+      "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53584",
       "resolvedUrl": null,
-      "fundingStage": "후속 투자",
+      "company": "매니지먼트",
+      "eventType": "협약",
+      "score": 62
+    },
+    {
+      "id": "ceefdc49871b493c",
+      "category": "해외 VC",
+      "title": "Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin assessment to cancer surgery",
+      "publishedAt": "2026-11-27",
+      "summary": "SPCTR raised €2.8 million to bring real-time tumour margin assessment to cancer surgery.",
+      "summarySource": "structured_overseas",
+      "summaryType": "structured_overseas",
+      "source": "EU-Startups",
+      "url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+      "resolvedUrl": null,
+      "company": "SPCTR",
+      "fundingAmount": "€2.8 million",
       "eventType": "투자유치",
-      "score": 63
+      "score": 62
+    },
+    {
+      "id": "c7a1d5a8a93f8456",
+      "category": "VC / AC",
+      "title": "호반 플랜에이치벤처스, 초기 창업팀 육성…61억 출자약정",
+      "publishedAt": "2026-11-27",
+      "summary": "2차 프로그램은 선배 창업가의 경험과 초기투자자의 시각을 바탕으로 창업팀의 사업 방향을 점검하고, 투자 유치에 필요한 역량과 교류 기회를 넓히기 위해 마련됐다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261127_0003885897",
+      "resolvedUrl": null,
+      "eventType": "투자유치",
+      "score": 56
+    },
+    {
+      "id": "d19bb798a32fbba4",
+      "category": "해외 VC",
+      "title": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
+      "publishedAt": "2026-11-27",
+      "summary": "In 2025, the company raised € 3.6 million (CHF 3.3 million) in a pre-Seed round.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "EU-Startups",
+      "url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+      "resolvedUrl": null,
+      "fundingAmount": "€9.48 million",
+      "fundingStage": "pre-Seed",
+      "eventType": "투자유치",
+      "industry": "AI",
+      "score": 55
     }
   ]
 }

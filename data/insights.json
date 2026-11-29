@@ -1,29 +1,29 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T00:11:35.869Z",
-  "latestDate": "2026-11-28",
+  "generatedAt": "2026-11-29T00:11:32.803Z",
+  "latestDate": "2026-11-29",
   "weekly": {
-    "from": "2026-11-22",
-    "to": "2026-11-28",
+    "from": "2026-11-23",
+    "to": "2026-11-29",
     "briefingDays": 7,
     "articleCount": 67,
-    "domesticCount": 65,
-    "overseasCount": 2,
-    "dealCount": 8,
+    "domesticCount": 63,
+    "overseasCount": 4,
+    "dealCount": 10,
     "disclosedKrwDealCount": 4,
     "disclosedKrwTotalEok": 397,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 25
+        "count": 23
       },
       {
         "label": "TIPS / LIPS",
-        "count": 18
+        "count": 20
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 12
+        "count": 10
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
@@ -31,7 +31,7 @@
       },
       {
         "label": "해외 VC",
-        "count": 2
+        "count": 4
       },
       {
         "label": "세컨더리 / 구주매각",
@@ -41,11 +41,11 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 34
+        "count": 36
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 6
+        "count": 7
       },
       {
         "label": "선정",
@@ -53,11 +53,11 @@
       },
       {
         "label": "실증·PoC",
-        "count": 5
+        "count": 4
       },
       {
         "label": "지원사업",
-        "count": 3
+        "count": 4
       },
       {
         "label": "모집",
@@ -71,15 +71,11 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 16
+        "count": 14
       },
       {
         "label": "바이오·헬스케어",
-        "count": 6
-      },
-      {
-        "label": "로봇",
-        "count": 2
+        "count": 4
       },
       {
         "label": "반도체",
@@ -88,12 +84,20 @@
       {
         "label": "핀테크",
         "count": 2
+      },
+      {
+        "label": "로봇",
+        "count": 1
       }
     ],
     "byStage": [
       {
         "label": "시드 투자",
         "count": 2
+      },
+      {
+        "label": "시리즈B",
+        "count": 1
       },
       {
         "label": "시리즈D",
@@ -130,10 +134,6 @@
         "count": 6
       },
       {
-        "label": "파이낸셜뉴스",
-        "count": 6
-      },
-      {
         "label": "동아일보",
         "count": 5
       },
@@ -143,19 +143,18 @@
       },
       {
         "label": "아주경제",
-        "count": 4
+        "count": 5
       },
       {
-        "label": "연합뉴스",
-        "count": 4
+        "label": "파이낸셜뉴스",
+        "count": 5
+      },
+      {
+        "label": "뉴시스",
+        "count": 3
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-22",
-        "total": 12,
-        "overseas": 0
-      },
       {
         "date": "2026-11-23",
         "total": 12,
@@ -185,9 +184,25 @@
         "date": "2026-11-28",
         "total": 9,
         "overseas": 0
+      },
+      {
+        "date": "2026-11-29",
+        "total": 15,
+        "overseas": 2
       }
     ],
     "deals": [
+      {
+        "date": "2026-11-28",
+        "company": "피크에너지",
+        "fundingAmount": null,
+        "fundingStage": "시리즈B",
+        "industry": null,
+        "overseas": false,
+        "title": "나트륨이온 배터리 피크에너지, 1.57억 달러 시리즈B 투자유치 확대",
+        "url": "https://wowtale.net/2026/11/28/268788/",
+        "source": "와우테일"
+      },
       {
         "date": "2026-11-27",
         "company": "DHP",
@@ -198,6 +213,17 @@
         "title": "DHP, 보건산업진흥원 투자유치 지원사업 성료∙∙∙스타트업 4개사 139억 원 확보",
         "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53587",
         "source": "스타트업투데이"
+      },
+      {
+        "date": "2026-11-27",
+        "company": "SPCTR",
+        "fundingAmount": "€2.8 million",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": true,
+        "title": "Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin assessment to cancer surgery",
+        "url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+        "source": "EU-Startups"
       },
       {
         "date": "2026-11-26",
@@ -278,17 +304,17 @@
       }
     ],
     "previous": {
-      "articleCount": 73,
-      "dealCount": 18,
+      "articleCount": 69,
+      "dealCount": 15,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-10-30",
-    "to": "2026-11-28",
+    "from": "2026-10-31",
+    "to": "2026-11-29",
     "briefingDays": 30,
-    "articleCount": 276,
-    "domesticCount": 250,
+    "articleCount": 277,
+    "domesticCount": 251,
     "overseasCount": 26,
     "dealCount": 51,
     "disclosedKrwDealCount": 21,
@@ -300,15 +326,15 @@
       },
       {
         "label": "TIPS / LIPS",
-        "count": 63
+        "count": 62
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 48
+        "count": 49
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 34
+        "count": 35
       },
       {
         "label": "해외 VC",
@@ -329,11 +355,11 @@
         "count": 21
       },
       {
-        "label": "TIPS·LIPS 선정",
-        "count": 21
+        "label": "선정",
+        "count": 20
       },
       {
-        "label": "선정",
+        "label": "TIPS·LIPS 선정",
         "count": 20
       },
       {
@@ -342,11 +368,11 @@
       },
       {
         "label": "지원사업",
-        "count": 9
+        "count": 10
       },
       {
         "label": "협약",
-        "count": 7
+        "count": 8
       },
       {
         "label": "펀드결성",
@@ -364,7 +390,7 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 104
+        "count": 103
       },
       {
         "label": "바이오·헬스케어",
@@ -397,11 +423,11 @@
         "count": 7
       },
       {
-        "label": "시드 투자",
-        "count": 4
+        "label": "시리즈B",
+        "count": 5
       },
       {
-        "label": "시리즈B",
+        "label": "시드 투자",
         "count": 4
       },
       {
@@ -440,7 +466,7 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 54
+        "count": 53
       },
       {
         "label": "머니투데이",
@@ -448,7 +474,7 @@
       },
       {
         "label": "스타트업투데이",
-        "count": 22
+        "count": 23
       },
       {
         "label": "파이낸셜뉴스",
@@ -456,27 +482,22 @@
       },
       {
         "label": "아시아경제",
-        "count": 20
+        "count": 18
       },
       {
         "label": "연합뉴스",
         "count": 16
       },
       {
-        "label": "TechCrunch",
-        "count": 15
+        "label": "아주경제",
+        "count": 14
       },
       {
-        "label": "아주경제",
-        "count": 12
+        "label": "TechCrunch",
+        "count": 14
       }
     ],
     "daily": [
-      {
-        "date": "2026-10-30",
-        "total": 11,
-        "overseas": 2
-      },
       {
         "date": "2026-10-31",
         "total": 14,
@@ -621,9 +642,25 @@
         "date": "2026-11-28",
         "total": 9,
         "overseas": 0
+      },
+      {
+        "date": "2026-11-29",
+        "total": 15,
+        "overseas": 2
       }
     ],
     "deals": [
+      {
+        "date": "2026-11-28",
+        "company": "피크에너지",
+        "fundingAmount": null,
+        "fundingStage": "시리즈B",
+        "industry": null,
+        "overseas": false,
+        "title": "나트륨이온 배터리 피크에너지, 1.57억 달러 시리즈B 투자유치 확대",
+        "url": "https://wowtale.net/2026/11/28/268788/",
+        "source": "와우테일"
+      },
       {
         "date": "2026-11-27",
         "company": "DHP",
@@ -634,6 +671,17 @@
         "title": "DHP, 보건산업진흥원 투자유치 지원사업 성료∙∙∙스타트업 4개사 139억 원 확보",
         "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53587",
         "source": "스타트업투데이"
+      },
+      {
+        "date": "2026-11-27",
+        "company": "SPCTR",
+        "fundingAmount": "€2.8 million",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": true,
+        "title": "Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin assessment to cancer surgery",
+        "url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+        "source": "EU-Startups"
       },
       {
         "date": "2026-11-26",
@@ -821,33 +869,11 @@
         "title": "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials",
         "url": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
         "source": "TechCrunch"
-      },
-      {
-        "date": "2026-11-16",
-        "company": "페르소나AI",
-        "fundingAmount": "150억 원",
-        "fundingStage": null,
-        "industry": "AI",
-        "overseas": false,
-        "title": "페르소나AI, 국민성장펀드 통해 150억 투자 유치…AI 에이전트 사업 성장 가속화",
-        "url": "https://zdnet.co.kr/view/?no=20261115233648",
-        "source": "ZDNet Korea"
-      },
-      {
-        "date": "2026-11-16",
-        "company": "레이와트",
-        "fundingAmount": "130억 원",
-        "fundingStage": "시리즈B",
-        "industry": null,
-        "overseas": false,
-        "title": "심혈관 영상진단 '레이와트', 130억 시리즈B 투자 유치…28년 상장 목표",
-        "url": "https://wowtale.net/2026/11/16/268121/",
-        "source": "와우테일"
       }
     ],
     "previous": {
-      "articleCount": 294,
-      "dealCount": 54,
+      "articleCount": 290,
+      "dealCount": 55,
       "briefingDays": 30
     }
   }
