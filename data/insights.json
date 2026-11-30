@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T00:11:32.803Z",
-  "latestDate": "2026-11-29",
+  "generatedAt": "2026-11-30T00:11:50.708Z",
+  "latestDate": "2026-11-30",
   "weekly": {
-    "from": "2026-11-23",
-    "to": "2026-11-29",
+    "from": "2026-11-24",
+    "to": "2026-11-30",
     "briefingDays": 7,
-    "articleCount": 67,
-    "domesticCount": 63,
-    "overseasCount": 4,
-    "dealCount": 10,
+    "articleCount": 70,
+    "domesticCount": 65,
+    "overseasCount": 5,
+    "dealCount": 12,
     "disclosedKrwDealCount": 4,
     "disclosedKrwTotalEok": 397,
     "byCategory": [
@@ -19,45 +19,45 @@
       },
       {
         "label": "TIPS / LIPS",
-        "count": 20
+        "count": 19
+      },
+      {
+        "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
+        "count": 11
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
         "count": 10
       },
       {
-        "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 9
-      },
-      {
         "label": "해외 VC",
-        "count": 4
+        "count": 5
       },
       {
         "label": "세컨더리 / 구주매각",
-        "count": 1
+        "count": 2
       }
     ],
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 36
+        "count": 35
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 7
+        "count": 9
       },
       {
         "label": "선정",
-        "count": 5
+        "count": 7
       },
       {
         "label": "실증·PoC",
-        "count": 4
+        "count": 5
       },
       {
         "label": "지원사업",
-        "count": 4
+        "count": 3
       },
       {
         "label": "모집",
@@ -71,22 +71,26 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 14
+        "count": 16
       },
       {
         "label": "바이오·헬스케어",
-        "count": 4
+        "count": 3
       },
       {
         "label": "반도체",
         "count": 2
       },
       {
-        "label": "핀테크",
-        "count": 2
+        "label": "농식품",
+        "count": 1
       },
       {
         "label": "로봇",
+        "count": 1
+      },
+      {
+        "label": "우주항공",
         "count": 1
       }
     ],
@@ -97,7 +101,7 @@
       },
       {
         "label": "시리즈B",
-        "count": 1
+        "count": 2
       },
       {
         "label": "시리즈D",
@@ -123,43 +127,38 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 13
+        "count": 12
       },
       {
         "label": "머니투데이",
         "count": 8
       },
       {
-        "label": "스타트업투데이",
+        "label": "동아일보",
         "count": 6
       },
       {
-        "label": "동아일보",
-        "count": 5
-      },
-      {
-        "label": "아시아경제",
-        "count": 5
+        "label": "스타트업투데이",
+        "count": 6
       },
       {
         "label": "아주경제",
         "count": 5
       },
       {
-        "label": "파이낸셜뉴스",
-        "count": 5
+        "label": "뉴시스",
+        "count": 4
       },
       {
-        "label": "뉴시스",
-        "count": 3
+        "label": "아시아경제",
+        "count": 4
+      },
+      {
+        "label": "연합뉴스",
+        "count": 4
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-23",
-        "total": 12,
-        "overseas": 0
-      },
       {
         "date": "2026-11-24",
         "total": 14,
@@ -189,9 +188,36 @@
         "date": "2026-11-29",
         "total": 15,
         "overseas": 2
+      },
+      {
+        "date": "2026-11-30",
+        "total": 13,
+        "overseas": 1
       }
     ],
     "deals": [
+      {
+        "date": "2026-11-30",
+        "company": "뮤즈엠",
+        "fundingAmount": null,
+        "fundingStage": "시리즈B",
+        "industry": null,
+        "overseas": false,
+        "title": "뮤즈엠, 시리즈B 투자 유치…교보증권 IPO 주관사 선정",
+        "url": "https://www.joongang.co.kr/article/25483091",
+        "source": "중앙일보"
+      },
+      {
+        "date": "2026-11-30",
+        "company": "Astrobase",
+        "fundingAmount": "$75M",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": true,
+        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+        "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+        "source": "TechCrunch"
+      },
       {
         "date": "2026-11-28",
         "company": "피크에너지",
@@ -304,67 +330,67 @@
       }
     ],
     "previous": {
-      "articleCount": 69,
+      "articleCount": 70,
       "dealCount": 15,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-10-31",
-    "to": "2026-11-29",
+    "from": "2026-11-01",
+    "to": "2026-11-30",
     "briefingDays": 30,
-    "articleCount": 277,
-    "domesticCount": 251,
-    "overseasCount": 26,
+    "articleCount": 281,
+    "domesticCount": 254,
+    "overseasCount": 27,
     "dealCount": 51,
-    "disclosedKrwDealCount": 21,
-    "disclosedKrwTotalEok": 10914,
+    "disclosedKrwDealCount": 19,
+    "disclosedKrwTotalEok": 2514,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 103
+        "count": 106
       },
       {
         "label": "TIPS / LIPS",
-        "count": 62
+        "count": 61
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 49
+        "count": 48
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 35
+        "count": 36
       },
       {
         "label": "해외 VC",
-        "count": 25
+        "count": 26
       },
       {
         "label": "세컨더리 / 구주매각",
-        "count": 3
+        "count": 4
       }
     ],
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 137
+        "count": 138
+      },
+      {
+        "label": "선정",
+        "count": 23
       },
       {
         "label": "실증·PoC",
         "count": 21
       },
       {
-        "label": "선정",
-        "count": 20
-      },
-      {
         "label": "TIPS·LIPS 선정",
-        "count": 20
+        "count": 21
       },
       {
         "label": "모집",
-        "count": 12
+        "count": 11
       },
       {
         "label": "지원사업",
@@ -390,11 +416,11 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 103
+        "count": 100
       },
       {
         "label": "바이오·헬스케어",
-        "count": 13
+        "count": 14
       },
       {
         "label": "로봇",
@@ -406,11 +432,11 @@
       },
       {
         "label": "농식품",
-        "count": 2
+        "count": 3
       },
       {
         "label": "우주항공",
-        "count": 2
+        "count": 3
       },
       {
         "label": "핀테크",
@@ -420,11 +446,11 @@
     "byStage": [
       {
         "label": "시리즈A",
-        "count": 7
+        "count": 6
       },
       {
         "label": "시리즈B",
-        "count": 5
+        "count": 6
       },
       {
         "label": "시드 투자",
@@ -432,7 +458,7 @@
       },
       {
         "label": "시리즈D",
-        "count": 4
+        "count": 3
       },
       {
         "label": "프리시리즈A",
@@ -470,15 +496,15 @@
       },
       {
         "label": "머니투데이",
-        "count": 25
+        "count": 26
       },
       {
         "label": "스타트업투데이",
-        "count": 23
+        "count": 22
       },
       {
         "label": "파이낸셜뉴스",
-        "count": 22
+        "count": 21
       },
       {
         "label": "아시아경제",
@@ -486,23 +512,18 @@
       },
       {
         "label": "연합뉴스",
-        "count": 16
+        "count": 17
       },
       {
         "label": "아주경제",
-        "count": 14
+        "count": 15
       },
       {
         "label": "TechCrunch",
-        "count": 14
+        "count": 15
       }
     ],
     "daily": [
-      {
-        "date": "2026-10-31",
-        "total": 14,
-        "overseas": 1
-      },
       {
         "date": "2026-11-01",
         "total": 12,
@@ -647,9 +668,36 @@
         "date": "2026-11-29",
         "total": 15,
         "overseas": 2
+      },
+      {
+        "date": "2026-11-30",
+        "total": 13,
+        "overseas": 1
       }
     ],
     "deals": [
+      {
+        "date": "2026-11-30",
+        "company": "뮤즈엠",
+        "fundingAmount": null,
+        "fundingStage": "시리즈B",
+        "industry": null,
+        "overseas": false,
+        "title": "뮤즈엠, 시리즈B 투자 유치…교보증권 IPO 주관사 선정",
+        "url": "https://www.joongang.co.kr/article/25483091",
+        "source": "중앙일보"
+      },
+      {
+        "date": "2026-11-30",
+        "company": "Astrobase",
+        "fundingAmount": "$75M",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": true,
+        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+        "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+        "source": "TechCrunch"
+      },
       {
         "date": "2026-11-28",
         "company": "피크에너지",
@@ -847,33 +895,11 @@
         "title": "숨빗AI, 120억 시리즈A 투자 유치·스케일업 팁스 선정",
         "url": "https://wowtale.net/2026/11/18/268272/",
         "source": "와우테일"
-      },
-      {
-        "date": "2026-11-17",
-        "company": "메디인테크",
-        "fundingAmount": "338억 원",
-        "fundingStage": "시리즈C",
-        "industry": "바이오·헬스케어",
-        "overseas": false,
-        "title": "'의료로봇 스타트업' 메디인테크, 338억 시리즈C 투자유치",
-        "url": "https://view.asiae.co.kr/article/2026111708280565140",
-        "source": "아시아경제"
-      },
-      {
-        "date": "2026-11-17",
-        "company": "Isomorphic Labs",
-        "fundingAmount": "$5B",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": true,
-        "title": "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials",
-        "url": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
-        "source": "TechCrunch"
       }
     ],
     "previous": {
-      "articleCount": 290,
-      "dealCount": 55,
+      "articleCount": 287,
+      "dealCount": 57,
       "briefingDays": 30
     }
   }
