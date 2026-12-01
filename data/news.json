@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-01T09:00:00+09:00",
-  "collectedAt": "2026-12-01T09:11:38+09:00",
+  "collectedAt": "2026-12-02T00:58:04+09:00",
   "range": {
     "from": "2026-11-29T09:00:00+09:00",
     "to": "2026-12-01T09:00:00+09:00"
@@ -8,13 +8,28 @@
   "totalCount": 15,
   "categoryCounts": {
     "VC / AC": 5,
-    "TIPS / LIPS": 5,
+    "TIPS / LIPS": 2,
     "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 5,
     "스타트업 / 벤처기업 / 초기창업": 0,
-    "세컨더리 / 구주매각": 0,
-    "해외 VC": 0
+    "세컨더리 / 구주매각": 2,
+    "해외 VC": 1
   },
   "items": [
+    {
+      "id": "0ff67359bc5ebbb8",
+      "category": "세컨더리 / 구주매각",
+      "title": "서울창경, ‘제20회 S.Lounge’ 열고 올해 세컨더리 투자 IR 마무리",
+      "publishedAt": "2026-12-01",
+      "summary": "비상장 스타트업 기존 주주(엔젤·AC·VC 등)의 구주 매각을 신규 투자자의 구주 인수·신주 병행 투자와 연결해 초기 투자금의 중간 회수(Exit)를 지원한다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "동아일보",
+      "url": "https://www.donga.com/news/Economy/article/all/20261130/135116767/1",
+      "resolvedUrl": null,
+      "company": "서울창경",
+      "eventType": "세컨더리",
+      "score": 89
+    },
     {
       "id": "04e43fcd2b59a598",
       "category": "TIPS / LIPS",
@@ -28,6 +43,21 @@
       "resolvedUrl": null,
       "company": "컨소시엄",
       "eventType": "TIPS·LIPS 선정",
+      "score": 81
+    },
+    {
+      "id": "e03983249db61145",
+      "category": "세컨더리 / 구주매각",
+      "title": "11월 넷째주 '메가딜' 성사 스타트업은…바이오·반도체에 '뭉칫돈'",
+      "publishedAt": "2026-11-29",
+      "summary": "올해 8월에는 중소벤처기업부의 민간투자주도형 기술창업 지원 프로그램 '팁스(TIPS)'에도 선정됐다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/future/2026/11/29/2026112913220164225",
+      "resolvedUrl": null,
+      "eventType": "TIPS·LIPS 선정",
+      "industry": "바이오·헬스케어",
       "score": 81
     },
     {
@@ -64,19 +94,19 @@
       "score": 77
     },
     {
-      "id": "0fdf78df764a4ae9",
-      "category": "TIPS / LIPS",
-      "title": "인포시즈, 스케일업 팁스 선정…디지털 트윈 플랫폼 개발",
-      "publishedAt": "2026-12-01",
-      "summary": "스케일업 팁스는 민간 투자사가 발굴·투자한 유망 기술기업에 정부의 연구개발(R&D) 자금과 성장 지원을 연계하는 프로그램이다.",
+      "id": "af673096139024e0",
+      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
+      "title": "위성·스마트폰으로 농산물 관리…에스앤이컴퍼니 A-벤처스 선정",
+      "publishedAt": "2026-11-29",
+      "summary": "농림축산식품부는 이달의 우수 농식품 벤처·창업기업인 '에이(A)-벤처스' 제91호로 에스앤이컴퍼니를 선정했다고 29일 밝혔다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/01/268860/",
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261129_0003887402",
       "resolvedUrl": null,
-      "company": "인포시즈",
-      "eventType": "TIPS·LIPS 선정",
-      "score": 75
+      "eventType": "선정",
+      "industry": "우주항공",
+      "score": 74
     },
     {
       "id": "bbbae11a9e55b310",
@@ -138,34 +168,6 @@
       "score": 66
     },
     {
-      "id": "1d746b047226a282",
-      "category": "TIPS / LIPS",
-      "title": "민관 합동 창업지원 '팁스' 유니콘 10곳으로 늘어…비수도권 63%",
-      "publishedAt": "2026-12-01",
-      "summary": "팁스는 민간 운영사가 유망 기술창업기업을 선별해 투자하면 정부가 연구개발(R&D)과 창업 사업화 자금을 연계 지원하는 사업이다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130143300030",
-      "resolvedUrl": null,
-      "score": 65
-    },
-    {
-      "id": "d3216a962774b235",
-      "category": "TIPS / LIPS",
-      "title": "매쉬업벤처스, 산업 현장용 온디바이스 음성 AI '아르토에이아이' 시드 투자",
-      "publishedAt": "2026-12-01",
-      "summary": "매쉬업벤처스, 산업 현장용 온디바이스 음성 AI '아르토에이아이' 시드 투자 아르토에이아이는 산업 현장을 위한 온디바이스(기기 내부 처리) 음성 대화 에이전트를 개발한다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026120108392545801",
-      "resolvedUrl": null,
-      "company": "매쉬업벤처스",
-      "industry": "AI",
-      "score": 64
-    },
-    {
       "id": "09ac993433821fea",
       "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
       "title": "차바이오텍, 514억원 규모 바이오 스타트업 육성사업 선정",
@@ -180,36 +182,6 @@
       "eventType": "선정",
       "industry": "바이오·헬스케어",
       "score": 64
-    },
-    {
-      "id": "219fedc709959125",
-      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-      "title": "AWS·유네스코, AI로 기후위기 해법 찾는다…스타트업 10곳 선정",
-      "publishedAt": "2026-12-01",
-      "summary": "이 프로그램은 첨단 컴퓨팅 기술을 활용해 기후변화 해법을 모색하는 스타트업을 지원하기 위해 마련됐다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "서울경제",
-      "url": "https://www.sedaily.com/article/20120970",
-      "resolvedUrl": null,
-      "eventType": "선정",
-      "industry": "AI",
-      "score": 61
-    },
-    {
-      "id": "4440faa834e6480f",
-      "category": "VC / AC",
-      "title": "용산-DDP-마곡, 글로벌 투자유치 나선다",
-      "publishedAt": "2026-12-01",
-      "summary": "30일 서울시와 서울투자진흥재단은 용산 서울드래곤시티 등에서 글로벌 투자유치 행사 ‘NeXT Seoul 2026’을 개최했다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "동아일보",
-      "url": "https://www.donga.com/news/Society/article/all/20261130/135118032/2",
-      "resolvedUrl": null,
-      "company": "용산-DDP-마곡",
-      "eventType": "투자유치",
-      "score": 56
     },
     {
       "id": "a26135676759fac3",
@@ -239,6 +211,38 @@
       "eventType": "투자유치",
       "industry": "AI",
       "score": 55
+    },
+    {
+      "id": "08c63a58597f18fb",
+      "category": "VC / AC",
+      "title": "벽산엔지니어링, 50억 원 규모 유상증자 투자 유치",
+      "publishedAt": "2026-11-30",
+      "summary": "이번 증자로 조달한 자금 50억 원은 안정적인 사업 수행을 위한 운영자금으로 전액 활용할 계획이다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "서울신문",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500193",
+      "resolvedUrl": null,
+      "company": "벽산엔지니어링",
+      "fundingAmount": "50억 원",
+      "eventType": "투자유치",
+      "score": 52
+    },
+    {
+      "id": "b563e716ccd23cf9",
+      "category": "해외 VC",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "publishedAt": "2026-11-30",
+      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+      "summarySource": "description",
+      "summaryType": "description",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "resolvedUrl": null,
+      "fundingAmount": "$200 million",
+      "fundingStage": "Series A",
+      "eventType": "투자유치",
+      "score": 74
     }
   ]
 }
