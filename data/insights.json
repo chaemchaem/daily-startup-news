@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T00:11:50.708Z",
-  "latestDate": "2026-11-30",
+  "generatedAt": "2026-12-01T00:11:38.970Z",
+  "latestDate": "2026-12-01",
   "weekly": {
-    "from": "2026-11-24",
-    "to": "2026-11-30",
+    "from": "2026-11-25",
+    "to": "2026-12-01",
     "briefingDays": 7,
-    "articleCount": 70,
-    "domesticCount": 65,
+    "articleCount": 72,
+    "domesticCount": 67,
     "overseasCount": 5,
-    "dealCount": 12,
+    "dealCount": 11,
     "disclosedKrwDealCount": 4,
-    "disclosedKrwTotalEok": 397,
+    "disclosedKrwTotalEok": 285,
     "byCategory": [
       {
-        "label": "VC / AC",
-        "count": 23
+        "label": "TIPS / LIPS",
+        "count": 24
       },
       {
-        "label": "TIPS / LIPS",
-        "count": 19
+        "label": "VC / AC",
+        "count": 24
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
@@ -27,7 +27,7 @@
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 10
+        "count": 7
       },
       {
         "label": "해외 VC",
@@ -35,21 +35,21 @@
       },
       {
         "label": "세컨더리 / 구주매각",
-        "count": 2
+        "count": 1
       }
     ],
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 35
+        "count": 33
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 9
+        "count": 11
       },
       {
         "label": "선정",
-        "count": 7
+        "count": 9
       },
       {
         "label": "실증·PoC",
@@ -60,10 +60,6 @@
         "count": 3
       },
       {
-        "label": "모집",
-        "count": 1
-      },
-      {
         "label": "협약",
         "count": 1
       }
@@ -71,22 +67,18 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 16
+        "count": 17
       },
       {
         "label": "바이오·헬스케어",
-        "count": 3
-      },
-      {
-        "label": "반도체",
-        "count": 2
+        "count": 5
       },
       {
         "label": "농식품",
         "count": 1
       },
       {
-        "label": "로봇",
+        "label": "반도체",
         "count": 1
       },
       {
@@ -96,12 +88,12 @@
     ],
     "byStage": [
       {
-        "label": "시드 투자",
+        "label": "시리즈B",
         "count": 2
       },
       {
-        "label": "시리즈B",
-        "count": 2
+        "label": "시드 투자",
+        "count": 1
       },
       {
         "label": "시리즈D",
@@ -116,10 +108,6 @@
         "count": 1
       },
       {
-        "label": "후속 투자",
-        "count": 1
-      },
-      {
         "label": "seed",
         "count": 1
       }
@@ -127,11 +115,11 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 12
+        "count": 11
       },
       {
         "label": "머니투데이",
-        "count": 8
+        "count": 7
       },
       {
         "label": "동아일보",
@@ -142,16 +130,16 @@
         "count": 6
       },
       {
+        "label": "아시아경제",
+        "count": 5
+      },
+      {
         "label": "아주경제",
         "count": 5
       },
       {
-        "label": "뉴시스",
-        "count": 4
-      },
-      {
-        "label": "아시아경제",
-        "count": 4
+        "label": "파이낸셜뉴스",
+        "count": 5
       },
       {
         "label": "연합뉴스",
@@ -159,11 +147,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-24",
-        "total": 14,
-        "overseas": 1
-      },
       {
         "date": "2026-11-25",
         "total": 14,
@@ -193,6 +176,11 @@
         "date": "2026-11-30",
         "total": 13,
         "overseas": 1
+      },
+      {
+        "date": "2026-12-01",
+        "total": 15,
+        "overseas": 0
       }
     ],
     "deals": [
@@ -219,6 +207,17 @@
         "source": "TechCrunch"
       },
       {
+        "date": "2026-11-30",
+        "company": "DHP",
+        "fundingAmount": "27억 원",
+        "fundingStage": null,
+        "industry": "바이오·헬스케어",
+        "overseas": false,
+        "title": "DHP, 디지털 헬스케어 초기기업 11곳 육성...참여사 27억 투자유치",
+        "url": "https://www.mt.co.kr/future/2026/11/30/2026113014063787992",
+        "source": "머니투데이"
+      },
+      {
         "date": "2026-11-28",
         "company": "피크에너지",
         "fundingAmount": null,
@@ -228,17 +227,6 @@
         "title": "나트륨이온 배터리 피크에너지, 1.57억 달러 시리즈B 투자유치 확대",
         "url": "https://wowtale.net/2026/11/28/268788/",
         "source": "와우테일"
-      },
-      {
-        "date": "2026-11-27",
-        "company": "DHP",
-        "fundingAmount": "139억 원",
-        "fundingStage": "후속 투자",
-        "industry": null,
-        "overseas": false,
-        "title": "DHP, 보건산업진흥원 투자유치 지원사업 성료∙∙∙스타트업 4개사 139억 원 확보",
-        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53587",
-        "source": "스타트업투데이"
       },
       {
         "date": "2026-11-27",
@@ -297,13 +285,13 @@
       },
       {
         "date": "2026-11-24",
-        "company": "엠보",
-        "fundingAmount": null,
-        "fundingStage": "시드 투자",
-        "industry": "로봇",
+        "company": "쓰리브룩스테라퓨틱스",
+        "fundingAmount": "75억 원",
+        "fundingStage": "프리시리즈A",
+        "industry": null,
         "overseas": false,
-        "title": "엠보, 1.1억 달러 시드 투자유치…월드 모델로 로봇 두뇌 만든다",
-        "url": "https://wowtale.net/2026/11/24/268547/",
+        "title": "쓰리브룩스테라퓨틱스, 75억원 프리시리즈A 투자유치",
+        "url": "https://wowtale.net/2026/11/24/268596/",
         "source": "와우테일"
       },
       {
@@ -316,51 +304,40 @@
         "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
         "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
         "source": "TechCrunch"
-      },
-      {
-        "date": "2026-11-24",
-        "company": "쓰리브룩스테라퓨틱스",
-        "fundingAmount": "75억 원",
-        "fundingStage": "프리시리즈A",
-        "industry": null,
-        "overseas": false,
-        "title": "쓰리브룩스테라퓨틱스, 75억원 프리시리즈A 투자유치",
-        "url": "https://wowtale.net/2026/11/24/268596/",
-        "source": "와우테일"
       }
     ],
     "previous": {
-      "articleCount": 70,
-      "dealCount": 15,
+      "articleCount": 71,
+      "dealCount": 17,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-11-01",
-    "to": "2026-11-30",
+    "from": "2026-11-02",
+    "to": "2026-12-01",
     "briefingDays": 30,
-    "articleCount": 281,
-    "domesticCount": 254,
-    "overseasCount": 27,
-    "dealCount": 51,
+    "articleCount": 282,
+    "domesticCount": 256,
+    "overseasCount": 26,
+    "dealCount": 49,
     "disclosedKrwDealCount": 19,
-    "disclosedKrwTotalEok": 2514,
+    "disclosedKrwTotalEok": 2402,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 106
+        "count": 105
       },
       {
         "label": "TIPS / LIPS",
-        "count": 61
+        "count": 62
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 48
+        "count": 50
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 36
+        "count": 35
       },
       {
         "label": "해외 VC",
@@ -374,18 +351,18 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 138
+        "count": 135
       },
       {
         "label": "선정",
-        "count": 23
-      },
-      {
-        "label": "실증·PoC",
-        "count": 21
+        "count": 25
       },
       {
         "label": "TIPS·LIPS 선정",
+        "count": 22
+      },
+      {
+        "label": "실증·PoC",
         "count": 21
       },
       {
@@ -394,7 +371,7 @@
       },
       {
         "label": "지원사업",
-        "count": 10
+        "count": 9
       },
       {
         "label": "협약",
@@ -420,11 +397,11 @@
       },
       {
         "label": "바이오·헬스케어",
-        "count": 14
+        "count": 15
       },
       {
         "label": "로봇",
-        "count": 6
+        "count": 5
       },
       {
         "label": "반도체",
@@ -436,7 +413,7 @@
       },
       {
         "label": "우주항공",
-        "count": 3
+        "count": 2
       },
       {
         "label": "핀테크",
@@ -457,10 +434,6 @@
         "count": 4
       },
       {
-        "label": "시리즈D",
-        "count": 3
-      },
-      {
         "label": "프리시리즈A",
         "count": 3
       },
@@ -469,7 +442,7 @@
         "count": 2
       },
       {
-        "label": "후속 투자",
+        "label": "시리즈D",
         "count": 2
       },
       {
@@ -478,6 +451,10 @@
       },
       {
         "label": "프리A",
+        "count": 1
+      },
+      {
+        "label": "후속 투자",
         "count": 1
       },
       {
@@ -492,27 +469,27 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 53
+        "count": 51
       },
       {
         "label": "머니투데이",
         "count": 26
       },
       {
-        "label": "스타트업투데이",
+        "label": "파이낸셜뉴스",
         "count": 22
       },
       {
-        "label": "파이낸셜뉴스",
-        "count": 21
+        "label": "스타트업투데이",
+        "count": 20
       },
       {
         "label": "아시아경제",
-        "count": 18
+        "count": 19
       },
       {
         "label": "연합뉴스",
-        "count": 17
+        "count": 18
       },
       {
         "label": "아주경제",
@@ -524,11 +501,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-01",
-        "total": 12,
-        "overseas": 1
-      },
       {
         "date": "2026-11-02",
         "total": 12,
@@ -673,6 +645,11 @@
         "date": "2026-11-30",
         "total": 13,
         "overseas": 1
+      },
+      {
+        "date": "2026-12-01",
+        "total": 15,
+        "overseas": 0
       }
     ],
     "deals": [
@@ -699,6 +676,17 @@
         "source": "TechCrunch"
       },
       {
+        "date": "2026-11-30",
+        "company": "DHP",
+        "fundingAmount": "27억 원",
+        "fundingStage": null,
+        "industry": "바이오·헬스케어",
+        "overseas": false,
+        "title": "DHP, 디지털 헬스케어 초기기업 11곳 육성...참여사 27억 투자유치",
+        "url": "https://www.mt.co.kr/future/2026/11/30/2026113014063787992",
+        "source": "머니투데이"
+      },
+      {
         "date": "2026-11-28",
         "company": "피크에너지",
         "fundingAmount": null,
@@ -708,17 +696,6 @@
         "title": "나트륨이온 배터리 피크에너지, 1.57억 달러 시리즈B 투자유치 확대",
         "url": "https://wowtale.net/2026/11/28/268788/",
         "source": "와우테일"
-      },
-      {
-        "date": "2026-11-27",
-        "company": "DHP",
-        "fundingAmount": "139억 원",
-        "fundingStage": "후속 투자",
-        "industry": null,
-        "overseas": false,
-        "title": "DHP, 보건산업진흥원 투자유치 지원사업 성료∙∙∙스타트업 4개사 139억 원 확보",
-        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53587",
-        "source": "스타트업투데이"
       },
       {
         "date": "2026-11-27",
@@ -899,7 +876,7 @@
     ],
     "previous": {
       "articleCount": 287,
-      "dealCount": 57,
+      "dealCount": 56,
       "briefingDays": 30
     }
   }
