@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T15:58:04.384Z",
-  "latestDate": "2026-12-01",
+  "generatedAt": "2026-12-02T00:11:47.303Z",
+  "latestDate": "2026-12-02",
   "weekly": {
-    "from": "2026-11-25",
-    "to": "2026-12-01",
+    "from": "2026-11-26",
+    "to": "2026-12-02",
     "briefingDays": 7,
     "articleCount": 70,
-    "domesticCount": 64,
-    "overseasCount": 6,
-    "dealCount": 12,
-    "disclosedKrwDealCount": 5,
-    "disclosedKrwTotalEok": 335,
+    "domesticCount": 63,
+    "overseasCount": 7,
+    "dealCount": 13,
+    "disclosedKrwDealCount": 3,
+    "disclosedKrwTotalEok": 230,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 24
+        "count": 25
       },
       {
         "label": "TIPS / LIPS",
@@ -26,12 +26,12 @@
         "count": 10
       },
       {
-        "label": "스타트업 / 벤처기업 / 초기창업",
+        "label": "해외 VC",
         "count": 7
       },
       {
-        "label": "해외 VC",
-        "count": 6
+        "label": "스타트업 / 벤처기업 / 초기창업",
+        "count": 5
       },
       {
         "label": "세컨더리 / 구주매각",
@@ -41,19 +41,19 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 34
+        "count": 36
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 10
+        "count": 11
       },
       {
         "label": "선정",
-        "count": 8
+        "count": 7
       },
       {
         "label": "실증·PoC",
-        "count": 5
+        "count": 4
       },
       {
         "label": "지원사업",
@@ -71,7 +71,7 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 15
+        "count": 17
       },
       {
         "label": "바이오·헬스케어",
@@ -92,27 +92,15 @@
     ],
     "byStage": [
       {
+        "label": "시드 투자",
+        "count": 2
+      },
+      {
         "label": "시리즈B",
         "count": 2
       },
       {
-        "label": "시드 투자",
-        "count": 1
-      },
-      {
         "label": "시리즈D",
-        "count": 1
-      },
-      {
-        "label": "프리시리즈A",
-        "count": 1
-      },
-      {
-        "label": "프리A",
-        "count": 1
-      },
-      {
-        "label": "seed",
         "count": 1
       }
     ],
@@ -123,39 +111,34 @@
       },
       {
         "label": "머니투데이",
-        "count": 7
+        "count": 6
       },
       {
         "label": "동아일보",
-        "count": 6
+        "count": 5
       },
       {
         "label": "스타트업투데이",
-        "count": 6
+        "count": 5
       },
       {
         "label": "아주경제",
         "count": 5
       },
       {
-        "label": "파이낸셜뉴스",
+        "label": "TechCrunch",
         "count": 5
+      },
+      {
+        "label": "매일경제",
+        "count": 4
       },
       {
         "label": "아시아경제",
         "count": 4
-      },
-      {
-        "label": "TechCrunch",
-        "count": 4
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-25",
-        "total": 14,
-        "overseas": 2
-      },
       {
         "date": "2026-11-26",
         "total": 15,
@@ -185,9 +168,58 @@
         "date": "2026-12-01",
         "total": 15,
         "overseas": 1
+      },
+      {
+        "date": "2026-12-02",
+        "total": 12,
+        "overseas": 2
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-02",
+        "company": "Eon",
+        "fundingAmount": "$250M",
+        "fundingStage": null,
+        "industry": "AI",
+        "overseas": true,
+        "title": "AI data startup Eon raises $250M at $7B valuation",
+        "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+        "source": "TechCrunch"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "아르토에이아이",
+        "fundingAmount": null,
+        "fundingStage": "시드 투자",
+        "industry": "AI",
+        "overseas": false,
+        "title": "아르토에이아이, 산업용 온디바이스 '음성 AI'로 시드 투자 유치",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217973",
+        "source": "AI타임스"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "오픈AI",
+        "fundingAmount": "약 26조5280억 원",
+        "fundingStage": null,
+        "industry": "AI",
+        "overseas": false,
+        "title": "오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218001",
+        "source": "AI타임스"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "Pure",
+        "fundingAmount": "$12.5 million",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": true,
+        "title": "Pure raises $12.5 million to build a modern market for precious metals",
+        "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+        "source": "TechCrunch"
+      },
       {
         "date": "2026-11-30",
         "company": "뮤즈엠",
@@ -286,77 +318,44 @@
         "title": "아보메드, 153억 시리즈D 투자 유치…2027년 IPO 추진",
         "url": "https://wowtale.net/2026/11/25/268641/",
         "source": "와우테일"
-      },
-      {
-        "date": "2026-11-24",
-        "company": "웨어러블에이아이",
-        "fundingAmount": "30억 원",
-        "fundingStage": "프리A",
-        "industry": null,
-        "overseas": false,
-        "title": "웨어러블에이아이, 30억원 규모 프리A 투자유치",
-        "url": "https://wowtale.net/2026/11/24/268571/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-11-24",
-        "company": "쓰리브룩스테라퓨틱스",
-        "fundingAmount": "75억 원",
-        "fundingStage": "프리시리즈A",
-        "industry": null,
-        "overseas": false,
-        "title": "쓰리브룩스테라퓨틱스, 75억원 프리시리즈A 투자유치",
-        "url": "https://wowtale.net/2026/11/24/268596/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-11-24",
-        "company": "Supertake",
-        "fundingAmount": "$20M",
-        "fundingStage": "seed",
-        "industry": "AI",
-        "overseas": true,
-        "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-        "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-        "source": "TechCrunch"
       }
     ],
     "previous": {
-      "articleCount": 71,
-      "dealCount": 17,
+      "articleCount": 69,
+      "dealCount": 13,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-11-02",
-    "to": "2026-12-01",
+    "from": "2026-11-03",
+    "to": "2026-12-02",
     "briefingDays": 30,
-    "articleCount": 280,
+    "articleCount": 282,
     "domesticCount": 253,
-    "overseasCount": 27,
-    "dealCount": 50,
-    "disclosedKrwDealCount": 20,
-    "disclosedKrwTotalEok": 2452,
+    "overseasCount": 29,
+    "dealCount": 53,
+    "disclosedKrwDealCount": 19,
+    "disclosedKrwTotalEok": 2306,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 105
+        "count": 107
       },
       {
         "label": "TIPS / LIPS",
-        "count": 59
+        "count": 60
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 49
+        "count": 47
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 35
+        "count": 34
       },
       {
         "label": "해외 VC",
-        "count": 27
+        "count": 29
       },
       {
         "label": "세컨더리 / 구주매각",
@@ -366,23 +365,23 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 136
+        "count": 142
       },
       {
         "label": "선정",
-        "count": 24
-      },
-      {
-        "label": "실증·PoC",
-        "count": 21
+        "count": 23
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 21
+        "count": 23
+      },
+      {
+        "label": "실증·PoC",
+        "count": 20
       },
       {
         "label": "모집",
-        "count": 11
+        "count": 10
       },
       {
         "label": "지원사업",
@@ -397,11 +396,11 @@
         "count": 4
       },
       {
-        "label": "인수·M&A",
-        "count": 2
+        "label": "세컨더리",
+        "count": 1
       },
       {
-        "label": "세컨더리",
+        "label": "인수·M&A",
         "count": 1
       },
       {
@@ -412,18 +411,18 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 98
+        "count": 97
       },
       {
         "label": "바이오·헬스케어",
         "count": 15
       },
       {
-        "label": "로봇",
-        "count": 5
+        "label": "반도체",
+        "count": 6
       },
       {
-        "label": "반도체",
+        "label": "로봇",
         "count": 5
       },
       {
@@ -488,15 +487,15 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 50
+        "count": 51
       },
       {
         "label": "머니투데이",
-        "count": 26
+        "count": 27
       },
       {
         "label": "파이낸셜뉴스",
-        "count": 22
+        "count": 21
       },
       {
         "label": "스타트업투데이",
@@ -507,24 +506,19 @@
         "count": 18
       },
       {
+        "label": "TechCrunch",
+        "count": 18
+      },
+      {
         "label": "연합뉴스",
         "count": 17
       },
       {
-        "label": "TechCrunch",
-        "count": 16
-      },
-      {
         "label": "아주경제",
-        "count": 15
+        "count": 14
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-02",
-        "total": 12,
-        "overseas": 0
-      },
       {
         "date": "2026-11-03",
         "total": 12,
@@ -669,9 +663,58 @@
         "date": "2026-12-01",
         "total": 15,
         "overseas": 1
+      },
+      {
+        "date": "2026-12-02",
+        "total": 12,
+        "overseas": 2
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-02",
+        "company": "Eon",
+        "fundingAmount": "$250M",
+        "fundingStage": null,
+        "industry": "AI",
+        "overseas": true,
+        "title": "AI data startup Eon raises $250M at $7B valuation",
+        "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+        "source": "TechCrunch"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "아르토에이아이",
+        "fundingAmount": null,
+        "fundingStage": "시드 투자",
+        "industry": "AI",
+        "overseas": false,
+        "title": "아르토에이아이, 산업용 온디바이스 '음성 AI'로 시드 투자 유치",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217973",
+        "source": "AI타임스"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "오픈AI",
+        "fundingAmount": "약 26조5280억 원",
+        "fundingStage": null,
+        "industry": "AI",
+        "overseas": false,
+        "title": "오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218001",
+        "source": "AI타임스"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "Pure",
+        "fundingAmount": "$12.5 million",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": true,
+        "title": "Pure raises $12.5 million to build a modern market for precious metals",
+        "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+        "source": "TechCrunch"
+      },
       {
         "date": "2026-11-30",
         "company": "뮤즈엠",
@@ -847,55 +890,11 @@
         "title": "온체인 파생상품 '베리에이셔널', 1.1억 달러 시리즈B 투자유치",
         "url": "https://wowtale.net/2026/11/19/268347/",
         "source": "와우테일"
-      },
-      {
-        "date": "2026-11-18",
-        "company": "기보",
-        "fundingAmount": null,
-        "fundingStage": "후속 투자",
-        "industry": null,
-        "overseas": false,
-        "title": "기보, 네이버페이·코드박스와 맞손…스타트업 후속 투자 지원",
-        "url": "https://www.etoday.co.kr/news/view/2649556",
-        "source": "이투데이"
-      },
-      {
-        "date": "2026-11-18",
-        "company": "MountAIn",
-        "fundingAmount": "€7.3 million",
-        "fundingStage": null,
-        "industry": "AI",
-        "overseas": true,
-        "title": "French frugal AI infrastructure startup MountAIn raises €7.3 million to bring advanced AI to sub-€9 chips",
-        "url": "https://www.eu-startups.com/2026/11/french-frugal-ai-infrastructure-startup-mountain-raises-e7-3-million-to-bring-advanced-ai-to-sub-e9-chips/",
-        "source": "EU-Startups"
-      },
-      {
-        "date": "2026-11-18",
-        "company": "Iconic",
-        "fundingAmount": "€9.1 million",
-        "fundingStage": null,
-        "industry": "AI",
-        "overseas": true,
-        "title": "Meatable co-founder’s new firm Iconic raises €9.1 million to build AI operating system for large capital projects",
-        "url": "https://www.eu-startups.com/2026/11/meatable-co-founders-new-firm-iconic-raises-e9-1-million-to-build-ai-operating-system-for-large-capital-projects/",
-        "source": "EU-Startups"
-      },
-      {
-        "date": "2026-11-18",
-        "company": "Humyn Labs",
-        "fundingAmount": "$47M",
-        "fundingStage": null,
-        "industry": "로봇",
-        "overseas": true,
-        "title": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
-        "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
-        "source": "TechCrunch"
       }
     ],
     "previous": {
-      "articleCount": 287,
-      "dealCount": 56,
+      "articleCount": 291,
+      "dealCount": 54,
       "briefingDays": 30
     }
   }
