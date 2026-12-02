@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-02T09:00:00+09:00",
-  "collectedAt": "2026-12-02T09:11:47+09:00",
+  "collectedAt": "2026-12-03T06:27:26+09:00",
   "range": {
     "from": "2026-11-30T09:00:00+09:00",
     "to": "2026-12-02T09:00:00+09:00"
@@ -15,21 +15,6 @@
     "해외 VC": 2
   },
   "items": [
-    {
-      "id": "dbeafa15487d92c6",
-      "category": "VC / AC",
-      "title": "자가발열 액상제설제 개발 '네오로드', 프리시드 투자 유치",
-      "publishedAt": "2026-12-01",
-      "summary": "회사는 이번 투자유치가 정부 창업지원 프로그램에 이어 민간 투자기관으로부터도 초기 사업성을 인정받았다는 점에서 의미가 있다고 설명했다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/01/268909/",
-      "resolvedUrl": null,
-      "fundingStage": "시드 투자",
-      "eventType": "투자유치",
-      "score": 95
-    },
     {
       "id": "01e806e9d9c49e48",
       "category": "TIPS / LIPS",
@@ -143,6 +128,22 @@
       "score": 69
     },
     {
+      "id": "9afbfe164022e729",
+      "category": "해외 VC",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "publishedAt": "2026-11-30",
+      "summary": "With this funding, the two-year-old startup has raised $84 million in total equity capital.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "resolvedUrl": null,
+      "company": "Astrobase",
+      "fundingAmount": "$75M",
+      "eventType": "투자유치",
+      "score": 65
+    },
+    {
       "id": "ff3815e2b5622316",
       "category": "VC / AC",
       "title": "오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파",
@@ -175,22 +176,6 @@
       "score": 60
     },
     {
-      "id": "a68f001aaca99ea1",
-      "category": "해외 VC",
-      "title": "Pure raises $12.5 million to build a modern market for precious metals",
-      "publishedAt": "2026-12-01",
-      "summary": "As part of the deal, a16z partner Olivia Moore will also take a seat on the company’s board.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
-      "resolvedUrl": null,
-      "company": "Pure",
-      "fundingAmount": "$12.5 million",
-      "eventType": "투자유치",
-      "score": 59
-    },
-    {
       "id": "71155c40af9e271f",
       "category": "VC / AC",
       "title": "AI 추론 효율화 노타, 334억 원 전략적 투자유치…SBVA 재투자",
@@ -204,6 +189,22 @@
       "fundingAmount": "334억 원",
       "eventType": "투자유치",
       "industry": "AI",
+      "score": 57
+    },
+    {
+      "id": "442a0add2e54e774",
+      "category": "VC / AC",
+      "title": "HD하이드로젠, 국민성장펀드 4,000억원 투자유치...수소 분야 1호 선정",
+      "publishedAt": "2026-12-01",
+      "summary": "회사는 이번 투자 유치를 계기로 생산체계를 고도화하고 기술 경쟁력을 강화해 시장 공략에 속도를 낼 방침이다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "와우테일",
+      "url": "https://wowtale.net/2026/12/01/268895/",
+      "resolvedUrl": null,
+      "company": "HD하이드로젠",
+      "fundingAmount": "4,000억 원",
+      "eventType": "투자유치",
       "score": 57
     }
   ]

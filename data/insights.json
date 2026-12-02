@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T00:11:47.303Z",
+  "generatedAt": "2026-12-02T21:27:26.445Z",
   "latestDate": "2026-12-02",
   "weekly": {
     "from": "2026-11-26",
     "to": "2026-12-02",
     "briefingDays": 7,
-    "articleCount": 70,
+    "articleCount": 69,
     "domesticCount": 63,
-    "overseasCount": 7,
+    "overseasCount": 6,
     "dealCount": 13,
-    "disclosedKrwDealCount": 3,
-    "disclosedKrwTotalEok": 230,
+    "disclosedKrwDealCount": 4,
+    "disclosedKrwTotalEok": 4230,
     "byCategory": [
       {
         "label": "VC / AC",
@@ -27,7 +27,7 @@
       },
       {
         "label": "해외 VC",
-        "count": 7
+        "count": 6
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
@@ -41,7 +41,7 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 36
+        "count": 35
       },
       {
         "label": "TIPS·LIPS 선정",
@@ -126,15 +126,15 @@
         "count": 5
       },
       {
-        "label": "TechCrunch",
-        "count": 5
-      },
-      {
         "label": "매일경제",
         "count": 4
       },
       {
         "label": "아시아경제",
+        "count": 4
+      },
+      {
+        "label": "파이낸셜뉴스",
         "count": 4
       }
     ],
@@ -211,14 +211,14 @@
       },
       {
         "date": "2026-12-01",
-        "company": "Pure",
-        "fundingAmount": "$12.5 million",
+        "company": "HD하이드로젠",
+        "fundingAmount": "4,000억 원",
         "fundingStage": null,
         "industry": null,
-        "overseas": true,
-        "title": "Pure raises $12.5 million to build a modern market for precious metals",
-        "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
-        "source": "TechCrunch"
+        "overseas": false,
+        "title": "HD하이드로젠, 국민성장펀드 4,000억원 투자유치...수소 분야 1호 선정",
+        "url": "https://wowtale.net/2026/12/01/268895/",
+        "source": "와우테일"
       },
       {
         "date": "2026-11-30",
@@ -330,12 +330,12 @@
     "from": "2026-11-03",
     "to": "2026-12-02",
     "briefingDays": 30,
-    "articleCount": 282,
+    "articleCount": 281,
     "domesticCount": 253,
-    "overseasCount": 29,
+    "overseasCount": 28,
     "dealCount": 53,
-    "disclosedKrwDealCount": 19,
-    "disclosedKrwTotalEok": 2306,
+    "disclosedKrwDealCount": 20,
+    "disclosedKrwTotalEok": 6306,
     "byCategory": [
       {
         "label": "VC / AC",
@@ -355,7 +355,7 @@
       },
       {
         "label": "해외 VC",
-        "count": 29
+        "count": 28
       },
       {
         "label": "세컨더리 / 구주매각",
@@ -365,7 +365,7 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 142
+        "count": 141
       },
       {
         "label": "선정",
@@ -506,11 +506,11 @@
         "count": 18
       },
       {
-        "label": "TechCrunch",
-        "count": 18
+        "label": "연합뉴스",
+        "count": 17
       },
       {
-        "label": "연합뉴스",
+        "label": "TechCrunch",
         "count": 17
       },
       {
@@ -706,14 +706,14 @@
       },
       {
         "date": "2026-12-01",
-        "company": "Pure",
-        "fundingAmount": "$12.5 million",
+        "company": "HD하이드로젠",
+        "fundingAmount": "4,000억 원",
         "fundingStage": null,
         "industry": null,
-        "overseas": true,
-        "title": "Pure raises $12.5 million to build a modern market for precious metals",
-        "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
-        "source": "TechCrunch"
+        "overseas": false,
+        "title": "HD하이드로젠, 국민성장펀드 4,000억원 투자유치...수소 분야 1호 선정",
+        "url": "https://wowtale.net/2026/12/01/268895/",
+        "source": "와우테일"
       },
       {
         "date": "2026-11-30",
