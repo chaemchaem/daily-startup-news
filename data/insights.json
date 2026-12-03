@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T21:27:26.445Z",
-  "latestDate": "2026-12-02",
+  "generatedAt": "2026-12-03T00:11:42.708Z",
+  "latestDate": "2026-12-03",
   "weekly": {
-    "from": "2026-11-26",
-    "to": "2026-12-02",
+    "from": "2026-11-27",
+    "to": "2026-12-03",
     "briefingDays": 7,
-    "articleCount": 69,
-    "domesticCount": 63,
+    "articleCount": 66,
+    "domesticCount": 60,
     "overseasCount": 6,
     "dealCount": 13,
     "disclosedKrwDealCount": 4,
@@ -19,7 +19,7 @@
       },
       {
         "label": "TIPS / LIPS",
-        "count": 21
+        "count": 18
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
@@ -41,23 +41,27 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 35
+        "count": 34
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 11
+        "count": 9
       },
       {
         "label": "선정",
-        "count": 7
+        "count": 8
       },
       {
         "label": "실증·PoC",
-        "count": 4
+        "count": 3
+      },
+      {
+        "label": "모집",
+        "count": 2
       },
       {
         "label": "지원사업",
-        "count": 3
+        "count": 2
       },
       {
         "label": "세컨더리",
@@ -71,11 +75,15 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 17
+        "count": 15
       },
       {
         "label": "바이오·헬스케어",
         "count": 5
+      },
+      {
+        "label": "로봇",
+        "count": 2
       },
       {
         "label": "농식품",
@@ -102,6 +110,10 @@
       {
         "label": "시리즈D",
         "count": 1
+      },
+      {
+        "label": "seed",
+        "count": 1
       }
     ],
     "topSources": [
@@ -111,11 +123,7 @@
       },
       {
         "label": "머니투데이",
-        "count": 6
-      },
-      {
-        "label": "동아일보",
-        "count": 5
+        "count": 7
       },
       {
         "label": "스타트업투데이",
@@ -126,24 +134,23 @@
         "count": 5
       },
       {
+        "label": "동아일보",
+        "count": 4
+      },
+      {
         "label": "매일경제",
         "count": 4
       },
       {
-        "label": "아시아경제",
+        "label": "AI타임스",
         "count": 4
       },
       {
-        "label": "파이낸셜뉴스",
+        "label": "TechCrunch",
         "count": 4
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-26",
-        "total": 15,
-        "overseas": 1
-      },
       {
         "date": "2026-11-27",
         "total": 12,
@@ -173,9 +180,25 @@
         "date": "2026-12-02",
         "total": 12,
         "overseas": 2
+      },
+      {
+        "date": "2026-12-03",
+        "total": 15,
+        "overseas": 2
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-03",
+        "company": "Discovery Loop",
+        "fundingAmount": "$1.2B",
+        "fundingStage": "seed",
+        "industry": null,
+        "overseas": true,
+        "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+        "source": "TechCrunch"
+      },
       {
         "date": "2026-12-02",
         "company": "Eon",
@@ -291,22 +314,11 @@
         "company": "엔크레더블",
         "fundingAmount": null,
         "fundingStage": "시드 투자",
-        "industry": null,
-        "overseas": false,
-        "title": "식품제조 AX '엔크레더블', 시드 투자 유치…'모두첵' 고도화",
-        "url": "https://wowtale.net/2026/11/26/268674/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-11-25",
-        "company": "Maple",
-        "fundingAmount": "$5.3M",
-        "fundingStage": null,
         "industry": "AI",
-        "overseas": true,
-        "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-        "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-        "source": "TechCrunch"
+        "overseas": false,
+        "title": "엔크레더블, 카카오벤처스 등으로부터 시드 투자 유치∙∙∙식품제조 AI 자동화 박차",
+        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53576",
+        "source": "스타트업투데이"
       },
       {
         "date": "2026-11-25",
@@ -322,24 +334,24 @@
     ],
     "previous": {
       "articleCount": 69,
-      "dealCount": 13,
+      "dealCount": 11,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-11-03",
-    "to": "2026-12-02",
+    "from": "2026-11-04",
+    "to": "2026-12-03",
     "briefingDays": 30,
-    "articleCount": 281,
-    "domesticCount": 253,
+    "articleCount": 282,
+    "domesticCount": 254,
     "overseasCount": 28,
-    "dealCount": 53,
-    "disclosedKrwDealCount": 20,
-    "disclosedKrwTotalEok": 6306,
+    "dealCount": 52,
+    "disclosedKrwDealCount": 19,
+    "disclosedKrwTotalEok": 6140,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 107
+        "count": 106
       },
       {
         "label": "TIPS / LIPS",
@@ -347,11 +359,11 @@
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 47
+        "count": 48
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 34
+        "count": 35
       },
       {
         "label": "해외 VC",
@@ -365,23 +377,23 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 141
+        "count": 140
       },
       {
         "label": "선정",
-        "count": 23
+        "count": 24
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 23
+        "count": 24
       },
       {
         "label": "실증·PoC",
-        "count": 20
+        "count": 19
       },
       {
         "label": "모집",
-        "count": 10
+        "count": 11
       },
       {
         "label": "지원사업",
@@ -411,19 +423,19 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 97
+        "count": 93
       },
       {
         "label": "바이오·헬스케어",
-        "count": 15
+        "count": 16
+      },
+      {
+        "label": "로봇",
+        "count": 7
       },
       {
         "label": "반도체",
         "count": 6
-      },
-      {
-        "label": "로봇",
-        "count": 5
       },
       {
         "label": "농식품",
@@ -460,11 +472,15 @@
         "count": 2
       },
       {
-        "label": "시리즈D",
+        "label": "seed",
         "count": 2
       },
       {
         "label": "시드",
+        "count": 1
+      },
+      {
+        "label": "시리즈D",
         "count": 1
       },
       {
@@ -476,10 +492,6 @@
         "count": 1
       },
       {
-        "label": "seed",
-        "count": 1
-      },
-      {
         "label": "Series C",
         "count": 1
       }
@@ -487,30 +499,30 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 51
+        "count": 52
       },
       {
         "label": "머니투데이",
-        "count": 27
+        "count": 26
       },
       {
         "label": "파이낸셜뉴스",
-        "count": 21
+        "count": 20
       },
       {
         "label": "스타트업투데이",
-        "count": 20
+        "count": 19
       },
       {
         "label": "아시아경제",
         "count": 18
       },
       {
-        "label": "연합뉴스",
-        "count": 17
+        "label": "TechCrunch",
+        "count": 18
       },
       {
-        "label": "TechCrunch",
+        "label": "연합뉴스",
         "count": 17
       },
       {
@@ -519,11 +531,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-03",
-        "total": 12,
-        "overseas": 3
-      },
       {
         "date": "2026-11-04",
         "total": 14,
@@ -668,9 +675,25 @@
         "date": "2026-12-02",
         "total": 12,
         "overseas": 2
+      },
+      {
+        "date": "2026-12-03",
+        "total": 15,
+        "overseas": 2
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-03",
+        "company": "Discovery Loop",
+        "fundingAmount": "$1.2B",
+        "fundingStage": "seed",
+        "industry": null,
+        "overseas": true,
+        "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+        "source": "TechCrunch"
+      },
       {
         "date": "2026-12-02",
         "company": "Eon",
@@ -879,22 +902,11 @@
         "title": "Former Alibaba exec’s Everful raises $48.5M to connect retailers with Chinese factories",
         "url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
         "source": "TechCrunch"
-      },
-      {
-        "date": "2026-11-19",
-        "company": "베리에이셔널",
-        "fundingAmount": null,
-        "fundingStage": "시리즈B",
-        "industry": null,
-        "overseas": false,
-        "title": "온체인 파생상품 '베리에이셔널', 1.1억 달러 시리즈B 투자유치",
-        "url": "https://wowtale.net/2026/11/19/268347/",
-        "source": "와우테일"
       }
     ],
     "previous": {
-      "articleCount": 291,
-      "dealCount": 54,
+      "articleCount": 287,
+      "dealCount": 53,
       "briefingDays": 30
     }
   }

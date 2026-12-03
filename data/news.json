@@ -1,20 +1,37 @@
 {
-  "generatedAt": "2026-12-02T09:00:00+09:00",
-  "collectedAt": "2026-12-03T06:27:26+09:00",
+  "generatedAt": "2026-12-03T09:00:00+09:00",
+  "collectedAt": "2026-12-03T09:11:42+09:00",
   "range": {
-    "from": "2026-11-30T09:00:00+09:00",
-    "to": "2026-12-02T09:00:00+09:00"
+    "from": "2026-12-01T09:00:00+09:00",
+    "to": "2026-12-03T09:00:00+09:00"
   },
-  "totalCount": 12,
+  "totalCount": 15,
   "categoryCounts": {
     "VC / AC": 5,
     "TIPS / LIPS": 5,
-    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 0,
-    "스타트업 / 벤처기업 / 초기창업": 0,
+    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 1,
+    "스타트업 / 벤처기업 / 초기창업": 2,
     "세컨더리 / 구주매각": 0,
     "해외 VC": 2
   },
   "items": [
+    {
+      "id": "6380f6032691dd27",
+      "category": "해외 VC",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "publishedAt": "2026-12-03",
+      "summary": "Loop raised $1.2 in a seed round.",
+      "summarySource": "structured_overseas",
+      "summaryType": "structured_overseas",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "resolvedUrl": null,
+      "company": "Discovery Loop",
+      "fundingAmount": "$1.2B",
+      "fundingStage": "seed",
+      "eventType": "투자유치",
+      "score": 85
+    },
     {
       "id": "01e806e9d9c49e48",
       "category": "TIPS / LIPS",
@@ -30,55 +47,38 @@
       "fundingStage": "시드 투자",
       "eventType": "투자유치",
       "industry": "AI",
-      "score": 82
+      "score": 80
     },
     {
-      "id": "04e43fcd2b59a598",
-      "category": "TIPS / LIPS",
-      "title": "유진투자증권 주도 컨소시엄, 스케일업팁스 우수운영사 선정…중기벤처부 장관 표창",
-      "publishedAt": "2026-11-30",
-      "summary": "유진투자증권 제공 유진투자증권이 대표제안사를 맡은 '유진-안다 컨소시엄'이 기술기업 20곳의 투자 유치와 상장을 지원한 성과로 중소벤처기업부 장관 표창을 받았다.",
+      "id": "d8090c0c358594a9",
+      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
+      "title": "차바이오텍, 바이오 스타트업 50곳 육성....514억 규모 국책사업 선정",
+      "publishedAt": "2026-12-02",
+      "summary": "사업에서는 참여기업의 기술과 사업화 단계에 따라 연구개발, 기술이전, 임상 단계 진입, 특허 및 인허가 확보, 후속 투자 유치 등을 지원한다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202611300954328834",
+      "source": "와우테일",
+      "url": "https://wowtale.net/2026/12/02/268978/",
       "resolvedUrl": null,
-      "company": "컨소시엄",
-      "eventType": "TIPS·LIPS 선정",
-      "score": 79
-    },
-    {
-      "id": "da2957781c977224",
-      "category": "TIPS / LIPS",
-      "title": "DHP, 디지털 헬스케어 초기기업 11곳 육성...참여사 27억 투자유치",
-      "publishedAt": "2026-11-30",
-      "summary": "DHP는 지난 7월 참여기업을 선발한 뒤 △1대1 맞춤형 IR(기업설명) 멘토링 △강의 △투자사 네트워킹 △데모데이 △프레스데이 등을 운영했다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "머니투데이",
-      "url": "https://www.mt.co.kr/future/2026/11/30/2026113014063787992",
-      "resolvedUrl": null,
-      "company": "DHP",
-      "fundingAmount": "27억 원",
-      "eventType": "투자유치",
+      "eventType": "선정",
       "industry": "바이오·헬스케어",
-      "score": 76
+      "score": 75
     },
     {
-      "id": "91cf3e2e0fa97d8d",
+      "id": "74bd14ca1a74551f",
       "category": "VC / AC",
-      "title": "뮤즈엠, 시리즈B 투자 유치 완료… 교보증권과 IPO 준비",
-      "publishedAt": "2026-11-30",
-      "summary": "뮤즈엠은 카카오인베스트먼트, DS자산운용 등 기관투자자로부터 자금을 조달한 데 이어 이번 시리즈B 투자 유치를 완료했다고 밝혔다.",
+      "title": "원격 로봇 건설사 테라퍼마, 2억9천만 달러 시리즈B 투자유치",
+      "publishedAt": "2026-12-03",
+      "summary": "해외뉴스(Global News) 원격 로봇 건설사 테라퍼마, 2억9천만 달러 시리즈B 투자유치 미국 건설 현장은 지을 건물은 쌓여 있는데 일할 사람이 모자란 상황이다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "조선비즈",
-      "url": "https://biz.chosun.com/industry/business_info/2026/11/30/P5AZX62MPNF77DY64KNZUH3KVI/",
+      "source": "와우테일",
+      "url": "https://wowtale.net/2026/12/03/268993/",
       "resolvedUrl": null,
-      "company": "뮤즈엠",
       "fundingStage": "시리즈B",
       "eventType": "투자유치",
-      "score": 75
+      "industry": "로봇",
+      "score": 74
     },
     {
       "id": "e791ef2f2c3f6c8e",
@@ -93,7 +93,7 @@
       "resolvedUrl": null,
       "company": "미트프로이데",
       "eventType": "TIPS·LIPS 선정",
-      "score": 73
+      "score": 71
     },
     {
       "id": "094657a5cff31407",
@@ -110,7 +110,7 @@
       "fundingAmount": "$250M",
       "eventType": "투자유치",
       "industry": "AI",
-      "score": 70
+      "score": 68
     },
     {
       "id": "f93997256ead8c90",
@@ -125,23 +125,37 @@
       "resolvedUrl": null,
       "company": "레오스페이스",
       "eventType": "TIPS·LIPS 선정",
-      "score": 69
+      "score": 67
     },
     {
-      "id": "9afbfe164022e729",
-      "category": "해외 VC",
-      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "publishedAt": "2026-11-30",
-      "summary": "With this funding, the two-year-old startup has raised $84 million in total equity capital.",
+      "id": "722f712e6994a301",
+      "category": "VC / AC",
+      "title": "'국민대 교수 창업' 스완로보틱스, 25억 투자 유치",
+      "publishedAt": "2026-12-02",
+      "summary": "‘국민대 교수 창업’ 스완로보틱스, 25억 투자 유치 국민대학교 산학협력단은 국민대학교기술지주 의 자회사인 스완로보틱스 가 총 25억 원 규모의 투자를 유치했다고 1일 밝혔다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "source": "와우테일",
+      "url": "https://wowtale.net/2026/12/02/268980/",
       "resolvedUrl": null,
-      "company": "Astrobase",
-      "fundingAmount": "$75M",
+      "fundingAmount": "25억 원",
       "eventType": "투자유치",
-      "score": 65
+      "industry": "로봇",
+      "score": 63
+    },
+    {
+      "id": "ce735cf3468beb46",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "지역 창업생태계 이끌 창업중심대학 6곳 신규 모집한다",
+      "publishedAt": "2026-12-01",
+      "summary": "중소벤처기업부가 지역 창업생태계를 활성화하고 대학 중심의 창업지원 거버넌스를 강화하기 위해 이달 2일부터 창업중심대학 6곳을 신규 모집한다고 1일 밝혔다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/future/2026/12/01/2026120110482728206",
+      "resolvedUrl": null,
+      "eventType": "모집",
+      "score": 63
     },
     {
       "id": "ff3815e2b5622316",
@@ -158,7 +172,38 @@
       "fundingAmount": "약 26조5280억 원",
       "eventType": "투자유치",
       "industry": "AI",
-      "score": 62
+      "score": 60
+    },
+    {
+      "id": "d005f3c97c7e7848",
+      "category": "VC / AC",
+      "title": "K팝 IP 사업 뮤즈엠, 433억원 투자 유치 [투자 ABC]",
+      "publishedAt": "2026-12-02",
+      "summary": "스완로보틱스, 35억원 투자 유치 로봇 스타트업 스완로보틱스가 신성델타테크와 국민대 기술지주, 로드스톤프라이빗에쿼티 등으로부터 25억 원의 자금을 조달받았다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "서울경제",
+      "url": "https://www.sedaily.com/article/20121853",
+      "resolvedUrl": null,
+      "fundingAmount": "433억 원",
+      "eventType": "투자유치",
+      "score": 58
+    },
+    {
+      "id": "2651dca64cdd3ae7",
+      "category": "TIPS / LIPS",
+      "title": "AI로 맞춤돌봄…케어닥, 30억 규모 스케일업 팁스 선정",
+      "publishedAt": "2026-12-01",
+      "summary": "케어닥은 총 30억 원 규모의 중소벤처기업부 스케일업 팁스(TIPS) R&D 사업에 최종 선정됐다고 1일 밝혔다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/it/12222603",
+      "resolvedUrl": null,
+      "company": "케어닥",
+      "eventType": "TIPS·LIPS 선정",
+      "industry": "AI",
+      "score": 58
     },
     {
       "id": "1647d8a2648b2889",
@@ -173,39 +218,35 @@
       "resolvedUrl": null,
       "eventType": "투자유치",
       "industry": "반도체",
-      "score": 60
+      "score": 58
     },
     {
-      "id": "71155c40af9e271f",
-      "category": "VC / AC",
-      "title": "AI 추론 효율화 노타, 334억 원 전략적 투자유치…SBVA 재투자",
-      "publishedAt": "2026-12-02",
-      "summary": "이번 전략적 투자 라운드 규모는 총 334억 원이다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/02/268913/",
-      "resolvedUrl": null,
-      "fundingAmount": "334억 원",
-      "eventType": "투자유치",
-      "industry": "AI",
-      "score": 57
-    },
-    {
-      "id": "442a0add2e54e774",
-      "category": "VC / AC",
-      "title": "HD하이드로젠, 국민성장펀드 4,000억원 투자유치...수소 분야 1호 선정",
+      "id": "fb778df59a4bfcf7",
+      "category": "TIPS / LIPS",
+      "title": "중기부, 지역 창업 생태계를 이끌 창업중심대학 6곳 신규 모집",
       "publishedAt": "2026-12-01",
-      "summary": "회사는 이번 투자 유치를 계기로 생산체계를 고도화하고 기술 경쟁력을 강화해 시장 공략에 속도를 낼 방침이다.",
+      "summary": "이번 신규 모집은 창업중심대학 11곳 중 ‘22년 선정된 6곳의 협약기간이 만료됨에 따라 추진한다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/01/268895/",
+      "source": "중소벤처기업부",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1072954",
       "resolvedUrl": null,
-      "company": "HD하이드로젠",
-      "fundingAmount": "4,000억 원",
-      "eventType": "투자유치",
+      "eventType": "모집",
       "score": 57
+    },
+    {
+      "id": "112d27836756f7c4",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "벤처기업협회, '창업지원 우수기관'에 기보 등 13곳 선정",
+      "publishedAt": "2026-12-01",
+      "summary": "벤처기업협회는 지속 가능한 창업문화를 확산하고자 2024년부터 창업생태계 성장에 기여한 공공기관을 창업지원 우수기관으로 선정하고 있다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261201127200030",
+      "resolvedUrl": null,
+      "eventType": "선정",
+      "score": 55
     }
   ]
 }
