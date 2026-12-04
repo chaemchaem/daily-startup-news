@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T00:11:42.708Z",
-  "latestDate": "2026-12-03",
+  "generatedAt": "2026-12-04T00:11:47.653Z",
+  "latestDate": "2026-12-04",
   "weekly": {
-    "from": "2026-11-27",
-    "to": "2026-12-03",
+    "from": "2026-11-28",
+    "to": "2026-12-04",
     "briefingDays": 7,
-    "articleCount": 66,
-    "domesticCount": 60,
-    "overseasCount": 6,
-    "dealCount": 13,
-    "disclosedKrwDealCount": 4,
-    "disclosedKrwTotalEok": 4230,
+    "articleCount": 71,
+    "domesticCount": 63,
+    "overseasCount": 8,
+    "dealCount": 17,
+    "disclosedKrwDealCount": 5,
+    "disclosedKrwTotalEok": 4477,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 25
+        "count": 26
       },
       {
         "label": "TIPS / LIPS",
-        "count": 18
+        "count": 16
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
@@ -27,21 +27,21 @@
       },
       {
         "label": "해외 VC",
+        "count": 8
+      },
+      {
+        "label": "세컨더리 / 구주매각",
         "count": 6
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
         "count": 5
-      },
-      {
-        "label": "세컨더리 / 구주매각",
-        "count": 2
       }
     ],
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 34
+        "count": 39
       },
       {
         "label": "TIPS·LIPS 선정",
@@ -68,6 +68,10 @@
         "count": 1
       },
       {
+        "label": "펀드결성",
+        "count": 1
+      },
+      {
         "label": "협약",
         "count": 1
       }
@@ -75,11 +79,11 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 15
+        "count": 19
       },
       {
         "label": "바이오·헬스케어",
-        "count": 5
+        "count": 4
       },
       {
         "label": "로봇",
@@ -91,6 +95,10 @@
       },
       {
         "label": "반도체",
+        "count": 1
+      },
+      {
+        "label": "사이버보안",
         "count": 1
       },
       {
@@ -108,18 +116,22 @@
         "count": 2
       },
       {
-        "label": "시리즈D",
+        "label": "프리시리즈A",
         "count": 1
       },
       {
         "label": "seed",
+        "count": 1
+      },
+      {
+        "label": "Series C",
         "count": 1
       }
     ],
     "topSources": [
       {
         "label": "와우테일",
-        "count": 10
+        "count": 12
       },
       {
         "label": "머니투데이",
@@ -127,35 +139,30 @@
       },
       {
         "label": "스타트업투데이",
+        "count": 7
+      },
+      {
+        "label": "AI타임스",
         "count": 5
       },
       {
-        "label": "아주경제",
+        "label": "TechCrunch",
         "count": 5
-      },
-      {
-        "label": "동아일보",
-        "count": 4
       },
       {
         "label": "매일경제",
         "count": 4
       },
       {
-        "label": "AI타임스",
+        "label": "아주경제",
         "count": 4
       },
       {
-        "label": "TechCrunch",
+        "label": "파이낸셜뉴스",
         "count": 4
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-27",
-        "total": 12,
-        "overseas": 0
-      },
       {
         "date": "2026-11-28",
         "total": 9,
@@ -185,9 +192,25 @@
         "date": "2026-12-03",
         "total": 15,
         "overseas": 2
+      },
+      {
+        "date": "2026-12-04",
+        "total": 14,
+        "overseas": 3
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-04",
+        "company": "Baseten",
+        "fundingAmount": "$3B",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": true,
+        "title": "Inference startup Baseten raises $3B at $30B valuation",
+        "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+        "source": "TechCrunch"
+      },
       {
         "date": "2026-12-03",
         "company": "Discovery Loop",
@@ -198,6 +221,50 @@
         "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
         "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
         "source": "TechCrunch"
+      },
+      {
+        "date": "2026-12-03",
+        "company": "플랜엑스",
+        "fundingAmount": null,
+        "fundingStage": "프리시리즈A",
+        "industry": null,
+        "overseas": false,
+        "title": "플랜엑스, 프리시리즈A 투자유치…3D 계측 고도화",
+        "url": "https://wowtale.net/2026/12/03/269029/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-03",
+        "company": "Aikido Security",
+        "fundingAmount": "€342 million",
+        "fundingStage": "Series C",
+        "industry": "사이버보안",
+        "overseas": true,
+        "title": "Cybersecurity unicorn Aikido Security raises €342 million at a €3.6 billion valuation",
+        "url": "https://www.eu-startups.com/2026/12/belgian-cybersecurity-unicorn-aikido-security-raises-e342-million-at-a-e3-6-billion-valuation/",
+        "source": "EU-Startups"
+      },
+      {
+        "date": "2026-12-03",
+        "company": "채널코퍼레이션",
+        "fundingAmount": "300억 원",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": false,
+        "title": "채널코퍼레이션, 300억 원 투자 유치∙∙∙마케팅·세일즈로 사업 영역 확대",
+        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53619",
+        "source": "스타트업투데이"
+      },
+      {
+        "date": "2026-12-03",
+        "company": "로커스",
+        "fundingAmount": "100억 원",
+        "fundingStage": null,
+        "industry": "AI",
+        "overseas": false,
+        "title": "로커스, 100억 원 신규 투자 유치∙∙∙인공지능 애니메이션 제작 고도화",
+        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53620",
+        "source": "스타트업투데이"
       },
       {
         "date": "2026-12-02",
@@ -319,65 +386,54 @@
         "title": "엔크레더블, 카카오벤처스 등으로부터 시드 투자 유치∙∙∙식품제조 AI 자동화 박차",
         "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53576",
         "source": "스타트업투데이"
-      },
-      {
-        "date": "2026-11-25",
-        "company": "아보메드",
-        "fundingAmount": "153억 원",
-        "fundingStage": "시리즈D",
-        "industry": null,
-        "overseas": false,
-        "title": "아보메드, 153억 시리즈D 투자 유치…2027년 IPO 추진",
-        "url": "https://wowtale.net/2026/11/25/268641/",
-        "source": "와우테일"
       }
     ],
     "previous": {
-      "articleCount": 69,
-      "dealCount": 11,
+      "articleCount": 72,
+      "dealCount": 9,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-11-04",
-    "to": "2026-12-03",
+    "from": "2026-11-05",
+    "to": "2026-12-04",
     "briefingDays": 30,
-    "articleCount": 282,
-    "domesticCount": 254,
-    "overseasCount": 28,
-    "dealCount": 52,
-    "disclosedKrwDealCount": 19,
-    "disclosedKrwTotalEok": 6140,
+    "articleCount": 287,
+    "domesticCount": 260,
+    "overseasCount": 27,
+    "dealCount": 54,
+    "disclosedKrwDealCount": 20,
+    "disclosedKrwTotalEok": 6440,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 106
+        "count": 109
       },
       {
         "label": "TIPS / LIPS",
-        "count": 60
+        "count": 57
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 48
+        "count": 49
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 35
+        "count": 36
       },
       {
         "label": "해외 VC",
-        "count": 28
+        "count": 27
       },
       {
         "label": "세컨더리 / 구주매각",
-        "count": 5
+        "count": 9
       }
     ],
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 140
+        "count": 141
       },
       {
         "label": "선정",
@@ -397,7 +453,7 @@
       },
       {
         "label": "지원사업",
-        "count": 9
+        "count": 10
       },
       {
         "label": "협약",
@@ -405,7 +461,7 @@
       },
       {
         "label": "펀드결성",
-        "count": 4
+        "count": 5
       },
       {
         "label": "세컨더리",
@@ -423,11 +479,11 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 93
+        "count": 97
       },
       {
         "label": "바이오·헬스케어",
-        "count": 16
+        "count": 15
       },
       {
         "label": "로봇",
@@ -435,19 +491,23 @@
       },
       {
         "label": "반도체",
-        "count": 6
+        "count": 5
       },
       {
         "label": "농식품",
         "count": 3
       },
       {
-        "label": "우주항공",
+        "label": "핀테크",
         "count": 2
       },
       {
-        "label": "핀테크",
-        "count": 2
+        "label": "사이버보안",
+        "count": 1
+      },
+      {
+        "label": "우주항공",
+        "count": 1
       }
     ],
     "byStage": [
@@ -465,7 +525,7 @@
       },
       {
         "label": "프리시리즈A",
-        "count": 3
+        "count": 4
       },
       {
         "label": "시리즈C",
@@ -499,27 +559,27 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 52
+        "count": 53
       },
       {
         "label": "머니투데이",
-        "count": 26
+        "count": 27
       },
       {
         "label": "파이낸셜뉴스",
-        "count": 20
+        "count": 21
       },
       {
         "label": "스타트업투데이",
-        "count": 19
-      },
-      {
-        "label": "아시아경제",
-        "count": 18
+        "count": 20
       },
       {
         "label": "TechCrunch",
         "count": 18
+      },
+      {
+        "label": "아시아경제",
+        "count": 17
       },
       {
         "label": "연합뉴스",
@@ -531,11 +591,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-04",
-        "total": 14,
-        "overseas": 3
-      },
       {
         "date": "2026-11-05",
         "total": 13,
@@ -680,9 +735,25 @@
         "date": "2026-12-03",
         "total": 15,
         "overseas": 2
+      },
+      {
+        "date": "2026-12-04",
+        "total": 14,
+        "overseas": 3
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-04",
+        "company": "Baseten",
+        "fundingAmount": "$3B",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": true,
+        "title": "Inference startup Baseten raises $3B at $30B valuation",
+        "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+        "source": "TechCrunch"
+      },
       {
         "date": "2026-12-03",
         "company": "Discovery Loop",
@@ -693,6 +764,50 @@
         "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
         "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
         "source": "TechCrunch"
+      },
+      {
+        "date": "2026-12-03",
+        "company": "플랜엑스",
+        "fundingAmount": null,
+        "fundingStage": "프리시리즈A",
+        "industry": null,
+        "overseas": false,
+        "title": "플랜엑스, 프리시리즈A 투자유치…3D 계측 고도화",
+        "url": "https://wowtale.net/2026/12/03/269029/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-03",
+        "company": "Aikido Security",
+        "fundingAmount": "€342 million",
+        "fundingStage": "Series C",
+        "industry": "사이버보안",
+        "overseas": true,
+        "title": "Cybersecurity unicorn Aikido Security raises €342 million at a €3.6 billion valuation",
+        "url": "https://www.eu-startups.com/2026/12/belgian-cybersecurity-unicorn-aikido-security-raises-e342-million-at-a-e3-6-billion-valuation/",
+        "source": "EU-Startups"
+      },
+      {
+        "date": "2026-12-03",
+        "company": "채널코퍼레이션",
+        "fundingAmount": "300억 원",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": false,
+        "title": "채널코퍼레이션, 300억 원 투자 유치∙∙∙마케팅·세일즈로 사업 영역 확대",
+        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53619",
+        "source": "스타트업투데이"
+      },
+      {
+        "date": "2026-12-03",
+        "company": "로커스",
+        "fundingAmount": "100억 원",
+        "fundingStage": null,
+        "industry": "AI",
+        "overseas": false,
+        "title": "로커스, 100억 원 신규 투자 유치∙∙∙인공지능 애니메이션 제작 고도화",
+        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53620",
+        "source": "스타트업투데이"
       },
       {
         "date": "2026-12-02",
@@ -847,66 +962,11 @@
         "title": "웨어러블에이아이, 30억원 규모 프리A 투자유치",
         "url": "https://wowtale.net/2026/11/24/268571/",
         "source": "와우테일"
-      },
-      {
-        "date": "2026-11-24",
-        "company": "엠보",
-        "fundingAmount": null,
-        "fundingStage": "시드 투자",
-        "industry": "로봇",
-        "overseas": false,
-        "title": "엠보, 1.1억 달러 시드 투자유치…월드 모델로 로봇 두뇌 만든다",
-        "url": "https://wowtale.net/2026/11/24/268547/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-11-24",
-        "company": "Supertake",
-        "fundingAmount": "$20M",
-        "fundingStage": "seed",
-        "industry": "AI",
-        "overseas": true,
-        "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-        "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-        "source": "TechCrunch"
-      },
-      {
-        "date": "2026-11-24",
-        "company": "쓰리브룩스테라퓨틱스",
-        "fundingAmount": "75억 원",
-        "fundingStage": "프리시리즈A",
-        "industry": null,
-        "overseas": false,
-        "title": "쓰리브룩스테라퓨틱스, 75억원 프리시리즈A 투자유치",
-        "url": "https://wowtale.net/2026/11/24/268596/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-11-20",
-        "company": "링크",
-        "fundingAmount": null,
-        "fundingStage": "시리즈B",
-        "industry": "AI",
-        "overseas": false,
-        "title": "AI 에이전트 메시징 링크, 9천만 달러 시리즈B 투자유치",
-        "url": "https://wowtale.net/2026/11/20/268380/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-11-20",
-        "company": "Everful",
-        "fundingAmount": "$48.5M",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": true,
-        "title": "Former Alibaba exec’s Everful raises $48.5M to connect retailers with Chinese factories",
-        "url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
-        "source": "TechCrunch"
       }
     ],
     "previous": {
-      "articleCount": 287,
-      "dealCount": 53,
+      "articleCount": 292,
+      "dealCount": 58,
       "briefingDays": 30
     }
   }
