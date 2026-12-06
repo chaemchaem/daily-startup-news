@@ -1,36 +1,20 @@
 {
-  "generatedAt": "2026-12-05T09:00:00+09:00",
-  "collectedAt": "2026-12-05T09:11:27+09:00",
+  "generatedAt": "2026-12-06T09:00:00+09:00",
+  "collectedAt": "2026-12-06T09:11:34+09:00",
   "range": {
-    "from": "2026-12-03T09:00:00+09:00",
-    "to": "2026-12-05T09:00:00+09:00"
+    "from": "2026-12-04T09:00:00+09:00",
+    "to": "2026-12-06T09:00:00+09:00"
   },
-  "totalCount": 15,
+  "totalCount": 14,
   "categoryCounts": {
     "VC / AC": 5,
     "TIPS / LIPS": 5,
-    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 2,
-    "스타트업 / 벤처기업 / 초기창업": 0,
-    "세컨더리 / 구주매각": 3,
-    "해외 VC": 0
+    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 0,
+    "스타트업 / 벤처기업 / 초기창업": 2,
+    "세컨더리 / 구주매각": 1,
+    "해외 VC": 1
   },
   "items": [
-    {
-      "id": "b86fb47f7f6ad437",
-      "category": "VC / AC",
-      "title": "플랜엑스, 프리시리즈A 투자유치…3D 계측 고도화",
-      "publishedAt": "2026-12-03",
-      "summary": "플랜엑스, 프리시리즈A 투자유치…3D 계측 고도화 광학 원천기술 기업 플랜엑스 (PlanX)가 프리시리즈A 투자를 유치했다고 3일 밝혔다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/03/269029/",
-      "resolvedUrl": null,
-      "company": "플랜엑스",
-      "fundingStage": "프리시리즈A",
-      "eventType": "투자유치",
-      "score": 84
-    },
     {
       "id": "f61739cac6769608",
       "category": "VC / AC",
@@ -45,20 +29,23 @@
       "company": "링크플릭스",
       "fundingStage": "프리시리즈B",
       "eventType": "투자유치",
-      "score": 82
+      "score": 80
     },
     {
-      "id": "d46aece0f7b3c700",
-      "category": "TIPS / LIPS",
-      "title": "중기부, 창업기획자 중심 벤처스튜디오 활성화...전용펀드-팁스 지원 허용",
-      "publishedAt": "2026-12-03",
-      "summary": "팁스는 창업기획자, 초기투자 전문 벤처캐피탈 등 민간 투자사가 유망 창업기업을 발굴·투자하고 추천하면 정부가 기술개발 및 사업화 자금 등을 연계 지원하는 프로그램이다.",
+      "id": "eeee77d9b76822dd",
+      "category": "VC / AC",
+      "title": "AI 기반 미국 건강보험사 안티도트헬스, 2억 달러 시리즈B 투자유치",
+      "publishedAt": "2026-12-06",
+      "summary": "보험 가입과 주치의 진료를 한 상품에 묶어 이 문제를 풀겠다는 미국 건강보험사 안티도트헬스 가 2억 달러 규모 시리즈B 투자를 유치했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
       "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/03/269034/",
+      "url": "https://wowtale.net/2026/12/06/269124/",
       "resolvedUrl": null,
-      "score": 80
+      "fundingStage": "시리즈B",
+      "eventType": "투자유치",
+      "industry": "AI",
+      "score": 75
     },
     {
       "id": "dad390e598e84b09",
@@ -73,7 +60,7 @@
       "resolvedUrl": null,
       "eventType": "투자유치",
       "industry": "바이오·헬스케어",
-      "score": 77
+      "score": 75
     },
     {
       "id": "10e4db6756f422fc",
@@ -88,22 +75,52 @@
       "resolvedUrl": null,
       "company": "신지게임즈",
       "eventType": "TIPS·LIPS 선정",
-      "score": 76
+      "score": 74
     },
     {
       "id": "944f129c9091b806",
       "category": "TIPS / LIPS",
       "title": "인천경제청, K-바이오랩허브 멤버십 기업 81개사로 확대...글로벌 바이오 창업생태계 조성",
       "publishedAt": "2026-12-04",
-      "summary": "평화경제특구·규제 완화 총력 전문기관의 정부지원사업 소개와 강연을 통해 참여기업들의 연구개발(R&D) 및 투자 연계 방안을 공유했다.",
+      "summary": "인천광역시-경기도-강원특별자치도, '평화지대 상생발전 업무협약' 체결 전문기관의 정부지원사업 소개와 강연을 통해 참여기업들의 연구개발(R&D) 및 투자 연계 방안을 공유했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
       "source": "아주경제",
       "url": "https://www.ajunews.com/view/20261204174850366",
       "resolvedUrl": null,
-      "eventType": "지원사업",
+      "eventType": "협약",
       "industry": "바이오·헬스케어",
-      "score": 74
+      "score": 72
+    },
+    {
+      "id": "ca11c409acfc30b4",
+      "category": "해외 VC",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "publishedAt": "2026-12-04",
+      "summary": "Price raised $880M.",
+      "summarySource": "structured_overseas",
+      "summaryType": "structured_overseas",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "resolvedUrl": null,
+      "company": "T. Rowe Price",
+      "fundingAmount": "$880M",
+      "eventType": "투자유치",
+      "score": 72
+    },
+    {
+      "id": "4c0a3cc332e3b2be",
+      "category": "VC / AC",
+      "title": "자율 보안 수정 아이키도, 3.7억달러 투자유치…밸류 40억달러",
+      "publishedAt": "2026-12-06",
+      "summary": "해외뉴스(Global News) 자율 보안 수정 아이키도, 3.7억달러 투자유치…밸류 40억달러 소프트웨어를 만드는 회사라면 누구나 보안 취약점 목록을 받아 든 경험이 있다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "와우테일",
+      "url": "https://wowtale.net/2026/12/06/269129/",
+      "resolvedUrl": null,
+      "eventType": "투자유치",
+      "score": 71
     },
     {
       "id": "6a3086692b9f53ff",
@@ -117,22 +134,7 @@
       "url": "https://www.joongang.co.kr/article/25484703",
       "resolvedUrl": null,
       "eventType": "지원사업",
-      "score": 73
-    },
-    {
-      "id": "a3d7eda22707fd97",
-      "category": "VC / AC",
-      "title": "규제자유특구 실증성과, 투자유치로 이어진다",
-      "publishedAt": "2026-12-03",
-      "summary": "특히, 올해는 투자유치 가능성, 사업화 가능성 및 성장성 등을 종합적으로 고려해 참여기업을 공개 모집했으며, 한국벤처투자가 추천한 투자심사역의 심사를 거쳐 최종 9개사를 선정했다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "중소벤처기업부",
-      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073037",
-      "resolvedUrl": null,
-      "company": "실증성과",
-      "eventType": "투자유치",
-      "score": 73
+      "score": 71
     },
     {
       "id": "9db1c3aeed0480df",
@@ -147,83 +149,22 @@
       "resolvedUrl": null,
       "eventType": "TIPS·LIPS 선정",
       "industry": "AI",
-      "score": 70
+      "score": 68
     },
     {
-      "id": "ac651ea9d3c0fd2e",
-      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-      "title": "충남도, 중소기업 AI 전환에 1조 원대 성장펀드 조성",
-      "publishedAt": "2026-12-04",
-      "summary": "충남도, 내년 국비 13조5722억 원 확보…박수현 지사 \"신규 사업 역대 최대\" 박수현 충남도지사는 이날 중소기업의 AI 전환 필요성과 기업 간 도입 역량의 격차에 주목했다.",
+      "id": "8fe3ca6f3a19eb58",
+      "category": "TIPS / LIPS",
+      "title": "부산연합기술지주, 중기부 장관 표창…지역 초기 창업기업 육성 공로",
+      "publishedAt": "2026-12-05",
+      "summary": "투자기업의 사업화와 후속 투자 유치를 돕는 등 지역 창업기업이 초기 성장 단계에서 필요한 지원체계를 운영하고 있다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "아주경제",
-      "url": "https://www.ajunews.com/view/20261204101131022",
+      "source": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2657225",
       "resolvedUrl": null,
-      "industry": "AI",
-      "score": 70
-    },
-    {
-      "id": "0c35bcf202599fcf",
-      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-      "title": "퀄컴, 아태지역 AI 스타트업 글로벌 진출 지원…韓 5개사 참여",
-      "publishedAt": "2026-12-03",
-      "summary": "퀄컴 제공 퀄컴이 아시아태평양 지역 인공지능(AI) 스타트업의 기술 상용화와 글로벌 시장 진출을 지원한다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612031958045073",
-      "resolvedUrl": null,
-      "company": "퀄컴",
-      "eventType": "지원사업",
-      "industry": "AI",
-      "score": 66
-    },
-    {
-      "id": "34bbe10107d1e38a",
-      "category": "세컨더리 / 구주매각",
-      "title": "채널코퍼레이션, 300억 원 투자 유치∙∙∙마케팅·세일즈로 사업 영역 확대",
-      "publishedAt": "2026-12-03",
-      "summary": "고객 AI 플랫폼 ‘채널톡’ 운영사 채널코퍼레이션(대표 최시원)이 300억 원의 투자를 유치했다고 3일 밝혔다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "스타트업투데이",
-      "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53619",
-      "resolvedUrl": null,
-      "company": "채널코퍼레이션",
-      "fundingAmount": "300억 원",
+      "fundingStage": "후속 투자",
       "eventType": "투자유치",
-      "score": 61
-    },
-    {
-      "id": "d7ead71cc292b52c",
-      "category": "세컨더리 / 구주매각",
-      "title": "로커스, 100억 원 신규 투자 유치∙∙∙인공지능 애니메이션 제작 고도화",
-      "publishedAt": "2026-12-03",
-      "summary": "순천만 애니메이션 클러스터 로커스 스튜디오 본사 ( 애니메이션 테크 스튜디오 로커스(대표 홍성호)가 100억 원 규모의 신규 투자를 유치했다고 3일 밝혔다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "스타트업투데이",
-      "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53620",
-      "resolvedUrl": null,
-      "company": "로커스",
-      "fundingAmount": "100억 원",
-      "eventType": "투자유치",
-      "industry": "AI",
-      "score": 59
-    },
-    {
-      "id": "8528a3efc0bd3a3f",
-      "category": "VC / AC",
-      "title": "전 구글 수석 과학자 제프 딘, RSI 스타트업으로 시드 투자 1.6조 유치",
-      "publishedAt": "2026-12-03",
-      "summary": "디스커버리 루프는 2일(현지시간) 공식 블로그 를 통해 12억달러 규모의 시드 투자 라운드를 마무리했다고 밝혔다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218064",
-      "resolvedUrl": null,
-      "score": 58
+      "score": 62
     },
     {
       "id": "bf5824dbe99b5ec4",
@@ -237,7 +178,47 @@
       "url": "https://www.mt.co.kr/policy/2026/12/04/2026120416541390753",
       "resolvedUrl": null,
       "eventType": "투자유치",
-      "score": 53
+      "score": 51
+    },
+    {
+      "id": "81b3f9e2dd19ab4a",
+      "category": "VC / AC",
+      "title": "리벤처스, 여성특화 액셀러레이팅 데모데이 개최…여성 창업기업 8개사 성과 공유",
+      "publishedAt": "2026-12-04",
+      "summary": "액셀러레이터 리벤처스(대표 김나경)는 지난 11월 30일 대전에서 '2026 여성특화 액셀러레이팅 프로그램 데모데이'를 개최했다고 밝혔다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "세계일보",
+      "url": "https://www.segye.com/newsView/20261204505628",
+      "resolvedUrl": null,
+      "score": 51
+    },
+    {
+      "id": "85faa9530f840e96",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "부산지식산업센터 에코델타점 입주기업 모집",
+      "publishedAt": "2026-12-05",
+      "summary": "부산지식산업센터 에코델타점은 부산시가 지원하고 진흥원이 운영하는 공공 임대형 기업지원시설이다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204039300051",
+      "resolvedUrl": null,
+      "eventType": "모집",
+      "score": 47
+    },
+    {
+      "id": "8737813d41dcf534",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "중기연, 日과 로컬 스타트업 육성 정책 공동연구",
+      "publishedAt": "2026-12-04",
+      "summary": "중기연, 日과 로컬 스타트업 육성 정책 공동연구 중소벤처기업연구원이 일본의 대표적인 민간 싱크탱크인 일본종합연구소(JRI)와 협력해 로컬 스타트업 육성을 위한 정책연구를 강화한다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "서울경제",
+      "url": "https://www.sedaily.com/article/20122896",
+      "resolvedUrl": null,
+      "score": 34
     }
   ]
 }
