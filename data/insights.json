@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T00:11:33.027Z",
-  "latestDate": "2026-12-07",
+  "generatedAt": "2026-12-08T00:11:40.613Z",
+  "latestDate": "2026-12-08",
   "weekly": {
-    "from": "2026-12-01",
-    "to": "2026-12-07",
+    "from": "2026-12-02",
+    "to": "2026-12-08",
     "briefingDays": 7,
     "articleCount": 73,
     "domesticCount": 65,
     "overseasCount": 8,
-    "dealCount": 16,
+    "dealCount": 18,
     "disclosedKrwDealCount": 5,
-    "disclosedKrwTotalEok": 4477,
+    "disclosedKrwTotalEok": 4507,
     "byCategory": [
       {
         "label": "VC / AC",
@@ -19,15 +19,11 @@
       },
       {
         "label": "TIPS / LIPS",
-        "count": 15
-      },
-      {
-        "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 9
+        "count": 18
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 8
+        "count": 11
       },
       {
         "label": "해외 VC",
@@ -35,37 +31,37 @@
       },
       {
         "label": "세컨더리 / 구주매각",
-        "count": 7
+        "count": 6
+      },
+      {
+        "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
+        "count": 4
       }
     ],
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 35
-      },
-      {
-        "label": "선정",
-        "count": 8
+        "count": 36
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 8
+        "count": 10
       },
       {
         "label": "모집",
         "count": 4
       },
       {
+        "label": "선정",
+        "count": 4
+      },
+      {
         "label": "실증·PoC",
-        "count": 3
+        "count": 4
       },
       {
         "label": "지원사업",
         "count": 3
-      },
-      {
-        "label": "세컨더리",
-        "count": 1
       },
       {
         "label": "펀드결성",
@@ -75,23 +71,15 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 19
+        "count": 20
       },
       {
         "label": "바이오·헬스케어",
-        "count": 8
+        "count": 6
       },
       {
         "label": "로봇",
         "count": 2
-      },
-      {
-        "label": "우주항공",
-        "count": 2
-      },
-      {
-        "label": "농식품",
-        "count": 1
       },
       {
         "label": "반도체",
@@ -100,16 +88,20 @@
       {
         "label": "사이버보안",
         "count": 1
+      },
+      {
+        "label": "우주항공",
+        "count": 1
       }
     ],
     "byStage": [
       {
         "label": "시드 투자",
-        "count": 1
+        "count": 2
       },
       {
         "label": "시리즈B",
-        "count": 1
+        "count": 2
       },
       {
         "label": "프리시리즈A",
@@ -124,6 +116,10 @@
         "count": 1
       },
       {
+        "label": "Series A",
+        "count": 1
+      },
+      {
         "label": "Series C",
         "count": 1
       }
@@ -131,43 +127,38 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 12
+        "count": 15
       },
       {
         "label": "머니투데이",
-        "count": 8
+        "count": 7
       },
       {
         "label": "TechCrunch",
         "count": 7
       },
       {
-        "label": "매일경제",
-        "count": 4
-      },
-      {
         "label": "스타트업투데이",
-        "count": 4
+        "count": 5
       },
       {
         "label": "연합뉴스",
-        "count": 4
+        "count": 5
       },
       {
         "label": "파이낸셜뉴스",
+        "count": 5
+      },
+      {
+        "label": "아주경제",
         "count": 4
       },
       {
-        "label": "뉴시스",
-        "count": 3
+        "label": "AI타임스",
+        "count": 4
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-01",
-        "total": 15,
-        "overseas": 1
-      },
       {
         "date": "2026-12-02",
         "total": 12,
@@ -197,9 +188,47 @@
         "date": "2026-12-07",
         "total": 12,
         "overseas": 1
+      },
+      {
+        "date": "2026-12-08",
+        "total": 15,
+        "overseas": 1
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-08",
+        "company": "빅터",
+        "fundingAmount": null,
+        "fundingStage": "시리즈B",
+        "industry": "AI",
+        "overseas": false,
+        "title": "AI 직원 빅터, 1억 달러 시리즈B 투자유치…가치 20억 달러",
+        "url": "https://wowtale.net/2026/12/08/269207/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "어사이드",
+        "fundingAmount": "80억 원",
+        "fundingStage": "시드 투자",
+        "industry": "AI",
+        "overseas": false,
+        "title": "AI 브라우저 '어사이드', 80억 규모 시드 투자 유치",
+        "url": "https://wowtale.net/2026/12/07/269158/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "QIZ Security",
+        "fundingAmount": "$19M",
+        "fundingStage": "Series A",
+        "industry": null,
+        "overseas": true,
+        "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+        "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+        "source": "TechCrunch"
+      },
       {
         "date": "2026-12-04",
         "company": "Baseten",
@@ -356,17 +385,6 @@
       },
       {
         "date": "2026-11-30",
-        "company": "벽산엔지니어링",
-        "fundingAmount": "50억 원",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": false,
-        "title": "벽산엔지니어링, 50억 원 규모 유상증자 투자 유치",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500193",
-        "source": "서울신문"
-      },
-      {
-        "date": "2026-11-30",
         "company": "Astrobase",
         "fundingAmount": "$75M",
         "fundingStage": null,
@@ -384,15 +402,15 @@
     }
   },
   "monthly": {
-    "from": "2026-11-08",
-    "to": "2026-12-07",
+    "from": "2026-11-09",
+    "to": "2026-12-08",
     "briefingDays": 30,
-    "articleCount": 286,
-    "domesticCount": 263,
-    "overseasCount": 23,
-    "dealCount": 48,
+    "articleCount": 288,
+    "domesticCount": 264,
+    "overseasCount": 24,
+    "dealCount": 50,
     "disclosedKrwDealCount": 16,
-    "disclosedKrwTotalEok": 6247,
+    "disclosedKrwTotalEok": 5927,
     "byCategory": [
       {
         "label": "VC / AC",
@@ -400,19 +418,19 @@
       },
       {
         "label": "TIPS / LIPS",
-        "count": 58
+        "count": 59
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 46
+        "count": 44
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 41
+        "count": 43
       },
       {
         "label": "해외 VC",
-        "count": 23
+        "count": 24
       },
       {
         "label": "세컨더리 / 구주매각",
@@ -422,19 +440,19 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 135
-      },
-      {
-        "label": "선정",
-        "count": 25
+        "count": 136
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 25
+        "count": 28
+      },
+      {
+        "label": "선정",
+        "count": 24
       },
       {
         "label": "실증·PoC",
-        "count": 18
+        "count": 20
       },
       {
         "label": "모집",
@@ -442,7 +460,7 @@
       },
       {
         "label": "지원사업",
-        "count": 12
+        "count": 11
       },
       {
         "label": "협약",
@@ -459,20 +477,16 @@
       {
         "label": "인수·M&A",
         "count": 1
-      },
-      {
-        "label": "출시·상용화",
-        "count": 1
       }
     ],
     "byIndustry": [
       {
         "label": "AI",
-        "count": 96
+        "count": 98
       },
       {
         "label": "바이오·헬스케어",
-        "count": 19
+        "count": 18
       },
       {
         "label": "로봇",
@@ -502,14 +516,14 @@
     "byStage": [
       {
         "label": "시리즈B",
-        "count": 6
-      },
-      {
-        "label": "시리즈A",
-        "count": 5
+        "count": 7
       },
       {
         "label": "시드 투자",
+        "count": 5
+      },
+      {
+        "label": "시리즈A",
         "count": 4
       },
       {
@@ -541,6 +555,10 @@
         "count": 1
       },
       {
+        "label": "Series A",
+        "count": 1
+      },
+      {
         "label": "Series C",
         "count": 1
       }
@@ -556,18 +574,18 @@
       },
       {
         "label": "파이낸셜뉴스",
-        "count": 21
-      },
-      {
-        "label": "스타트업투데이",
-        "count": 18
+        "count": 22
       },
       {
         "label": "연합뉴스",
-        "count": 18
+        "count": 19
       },
       {
         "label": "TechCrunch",
+        "count": 19
+      },
+      {
+        "label": "스타트업투데이",
         "count": 18
       },
       {
@@ -576,15 +594,10 @@
       },
       {
         "label": "아주경제",
-        "count": 14
+        "count": 15
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-08",
-        "total": 11,
-        "overseas": 0
-      },
       {
         "date": "2026-11-09",
         "total": 10,
@@ -729,9 +742,47 @@
         "date": "2026-12-07",
         "total": 12,
         "overseas": 1
+      },
+      {
+        "date": "2026-12-08",
+        "total": 15,
+        "overseas": 1
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-08",
+        "company": "빅터",
+        "fundingAmount": null,
+        "fundingStage": "시리즈B",
+        "industry": "AI",
+        "overseas": false,
+        "title": "AI 직원 빅터, 1억 달러 시리즈B 투자유치…가치 20억 달러",
+        "url": "https://wowtale.net/2026/12/08/269207/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "어사이드",
+        "fundingAmount": "80억 원",
+        "fundingStage": "시드 투자",
+        "industry": "AI",
+        "overseas": false,
+        "title": "AI 브라우저 '어사이드', 80억 규모 시드 투자 유치",
+        "url": "https://wowtale.net/2026/12/07/269158/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "QIZ Security",
+        "fundingAmount": "$19M",
+        "fundingStage": "Series A",
+        "industry": null,
+        "overseas": true,
+        "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+        "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+        "source": "TechCrunch"
+      },
       {
         "date": "2026-12-04",
         "company": "Baseten",
@@ -918,44 +969,11 @@
         "title": "나트륨이온 배터리 피크에너지, 1.57억 달러 시리즈B 투자유치 확대",
         "url": "https://wowtale.net/2026/11/28/268788/",
         "source": "와우테일"
-      },
-      {
-        "date": "2026-11-27",
-        "company": "SPCTR",
-        "fundingAmount": "€2.8 million",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": true,
-        "title": "Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin assessment to cancer surgery",
-        "url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
-        "source": "EU-Startups"
-      },
-      {
-        "date": "2026-11-26",
-        "company": "엔크레더블",
-        "fundingAmount": null,
-        "fundingStage": "시드 투자",
-        "industry": null,
-        "overseas": false,
-        "title": "식품제조 AX '엔크레더블', 시드 투자 유치…'모두첵' 고도화",
-        "url": "https://wowtale.net/2026/11/26/268674/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-11-25",
-        "company": "Maple",
-        "fundingAmount": "$5.3M",
-        "fundingStage": null,
-        "industry": "AI",
-        "overseas": true,
-        "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-        "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-        "source": "TechCrunch"
       }
     ],
     "previous": {
-      "articleCount": 290,
-      "dealCount": 57,
+      "articleCount": 284,
+      "dealCount": 54,
       "briefingDays": 30
     }
   }
