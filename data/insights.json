@@ -1,29 +1,29 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T00:11:51.322Z",
-  "latestDate": "2026-12-09",
+  "generatedAt": "2026-12-10T00:11:50.448Z",
+  "latestDate": "2026-12-10",
   "weekly": {
-    "from": "2026-12-03",
-    "to": "2026-12-09",
+    "from": "2026-12-04",
+    "to": "2026-12-10",
     "briefingDays": 7,
-    "articleCount": 74,
-    "domesticCount": 66,
+    "articleCount": 68,
+    "domesticCount": 60,
     "overseasCount": 8,
-    "dealCount": 15,
+    "dealCount": 14,
     "disclosedKrwDealCount": 3,
     "disclosedKrwTotalEok": 480,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 27
+        "count": 26
       },
       {
         "label": "TIPS / LIPS",
-        "count": 17
+        "count": 12
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 12
+        "count": 11
       },
       {
         "label": "해외 VC",
@@ -35,29 +35,25 @@
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 4
+        "count": 5
       }
     ],
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 34
+        "count": 32
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 10
+        "count": 7
       },
       {
         "label": "실증·PoC",
         "count": 5
       },
       {
-        "label": "모집",
-        "count": 4
-      },
-      {
         "label": "선정",
-        "count": 4
+        "count": 3
       },
       {
         "label": "지원사업",
@@ -65,25 +61,25 @@
       },
       {
         "label": "펀드결성",
+        "count": 3
+      },
+      {
+        "label": "모집",
         "count": 2
       }
     ],
     "byIndustry": [
       {
         "label": "AI",
-        "count": 20
+        "count": 18
       },
       {
         "label": "바이오·헬스케어",
-        "count": 5
+        "count": 4
       },
       {
         "label": "로봇",
-        "count": 3
-      },
-      {
-        "label": "반도체",
-        "count": 1
+        "count": 2
       },
       {
         "label": "사이버보안",
@@ -97,7 +93,7 @@
     "byStage": [
       {
         "label": "시드 투자",
-        "count": 2
+        "count": 1
       },
       {
         "label": "시리즈B",
@@ -109,6 +105,10 @@
       },
       {
         "label": "프리시리즈B",
+        "count": 1
+      },
+      {
+        "label": "프리A",
         "count": 1
       },
       {
@@ -127,11 +127,7 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 15
-      },
-      {
-        "label": "머니투데이",
-        "count": 7
+        "count": 14
       },
       {
         "label": "TechCrunch",
@@ -139,6 +135,14 @@
       },
       {
         "label": "스타트업투데이",
+        "count": 6
+      },
+      {
+        "label": "머니투데이",
+        "count": 5
+      },
+      {
+        "label": "아주경제",
         "count": 5
       },
       {
@@ -150,20 +154,11 @@
         "count": 5
       },
       {
-        "label": "아주경제",
-        "count": 4
-      },
-      {
-        "label": "AI타임스",
-        "count": 4
+        "label": "뉴시스",
+        "count": 3
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-03",
-        "total": 15,
-        "overseas": 2
-      },
       {
         "date": "2026-12-04",
         "total": 14,
@@ -193,9 +188,36 @@
         "date": "2026-12-09",
         "total": 12,
         "overseas": 2
+      },
+      {
+        "date": "2026-12-10",
+        "total": 11,
+        "overseas": 2
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-10",
+        "company": "시놀",
+        "fundingAmount": null,
+        "fundingStage": "프리A",
+        "industry": null,
+        "overseas": false,
+        "title": "시놀, 프리A 투자유치…5060 관계 플랫폼 고도화",
+        "url": "https://wowtale.net/2026/12/10/269362/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-10",
+        "company": "Exa",
+        "fundingAmount": "$500M",
+        "fundingStage": null,
+        "industry": "AI",
+        "overseas": true,
+        "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+        "source": "TechCrunch"
+      },
       {
         "date": "2026-12-09",
         "company": "Mecka",
@@ -275,17 +297,6 @@
       },
       {
         "date": "2026-12-03",
-        "company": "Discovery Loop",
-        "fundingAmount": "$1.2B",
-        "fundingStage": "seed",
-        "industry": null,
-        "overseas": true,
-        "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-        "source": "TechCrunch"
-      },
-      {
-        "date": "2026-12-03",
         "company": "플랜엑스",
         "fundingAmount": null,
         "fundingStage": "프리시리즈A",
@@ -294,6 +305,17 @@
         "title": "플랜엑스, 프리시리즈A 투자유치…3D 계측 고도화",
         "url": "https://wowtale.net/2026/12/03/269029/",
         "source": "와우테일"
+      },
+      {
+        "date": "2026-12-03",
+        "company": "Discovery Loop",
+        "fundingAmount": "$1.2B",
+        "fundingStage": "seed",
+        "industry": null,
+        "overseas": true,
+        "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+        "source": "TechCrunch"
       },
       {
         "date": "2026-12-03",
@@ -327,69 +349,36 @@
         "title": "로커스, 100억 원 신규 투자 유치∙∙∙인공지능 애니메이션 제작 고도화",
         "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53620",
         "source": "스타트업투데이"
-      },
-      {
-        "date": "2026-12-02",
-        "company": "Eon",
-        "fundingAmount": "$250M",
-        "fundingStage": null,
-        "industry": "AI",
-        "overseas": true,
-        "title": "AI data startup Eon raises $250M at $7B valuation",
-        "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-        "source": "TechCrunch"
-      },
-      {
-        "date": "2026-12-01",
-        "company": "아르토에이아이",
-        "fundingAmount": null,
-        "fundingStage": "시드 투자",
-        "industry": "AI",
-        "overseas": false,
-        "title": "아르토에이아이, 산업용 온디바이스 '음성 AI'로 시드 투자 유치",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=217973",
-        "source": "AI타임스"
-      },
-      {
-        "date": "2026-12-01",
-        "company": "오픈AI",
-        "fundingAmount": "약 26조5280억 원",
-        "fundingStage": null,
-        "industry": "AI",
-        "overseas": false,
-        "title": "오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218001",
-        "source": "AI타임스"
       }
     ],
     "previous": {
-      "articleCount": 69,
+      "articleCount": 66,
       "dealCount": 13,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-11-10",
-    "to": "2026-12-09",
+    "from": "2026-11-11",
+    "to": "2026-12-10",
     "briefingDays": 30,
-    "articleCount": 286,
-    "domesticCount": 261,
+    "articleCount": 282,
+    "domesticCount": 257,
     "overseasCount": 25,
-    "dealCount": 51,
+    "dealCount": 53,
     "disclosedKrwDealCount": 16,
     "disclosedKrwTotalEok": 5927,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 107
+        "count": 106
       },
       {
         "label": "TIPS / LIPS",
-        "count": 59
+        "count": 57
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 44
+        "count": 43
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
@@ -407,11 +396,11 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 137
+        "count": 138
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 29
+        "count": 27
       },
       {
         "label": "선정",
@@ -423,7 +412,7 @@
       },
       {
         "label": "모집",
-        "count": 13
+        "count": 11
       },
       {
         "label": "지원사업",
@@ -435,7 +424,7 @@
       },
       {
         "label": "펀드결성",
-        "count": 4
+        "count": 5
       },
       {
         "label": "세컨더리",
@@ -445,23 +434,23 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 96
+        "count": 92
       },
       {
         "label": "바이오·헬스케어",
-        "count": 17
+        "count": 16
       },
       {
         "label": "로봇",
-        "count": 6
-      },
-      {
-        "label": "농식품",
-        "count": 3
+        "count": 7
       },
       {
         "label": "반도체",
         "count": 3
+      },
+      {
+        "label": "농식품",
+        "count": 2
       },
       {
         "label": "우주항공",
@@ -498,6 +487,10 @@
         "count": 2
       },
       {
+        "label": "프리A",
+        "count": 2
+      },
+      {
         "label": "seed",
         "count": 2
       },
@@ -507,10 +500,6 @@
       },
       {
         "label": "프리시리즈B",
-        "count": 1
-      },
-      {
-        "label": "프리A",
         "count": 1
       },
       {
@@ -529,15 +518,15 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 53
+        "count": 52
       },
       {
         "label": "머니투데이",
-        "count": 28
+        "count": 27
       },
       {
         "label": "파이낸셜뉴스",
-        "count": 22
+        "count": 20
       },
       {
         "label": "TechCrunch",
@@ -545,7 +534,7 @@
       },
       {
         "label": "스타트업투데이",
-        "count": 18
+        "count": 19
       },
       {
         "label": "연합뉴스",
@@ -553,19 +542,14 @@
       },
       {
         "label": "아시아경제",
-        "count": 15
+        "count": 16
       },
       {
         "label": "아주경제",
-        "count": 14
+        "count": 15
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-10",
-        "total": 12,
-        "overseas": 1
-      },
       {
         "date": "2026-11-11",
         "total": 10,
@@ -710,9 +694,36 @@
         "date": "2026-12-09",
         "total": 12,
         "overseas": 2
+      },
+      {
+        "date": "2026-12-10",
+        "total": 11,
+        "overseas": 2
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-10",
+        "company": "시놀",
+        "fundingAmount": null,
+        "fundingStage": "프리A",
+        "industry": null,
+        "overseas": false,
+        "title": "시놀, 프리A 투자유치…5060 관계 플랫폼 고도화",
+        "url": "https://wowtale.net/2026/12/10/269362/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-10",
+        "company": "Exa",
+        "fundingAmount": "$500M",
+        "fundingStage": null,
+        "industry": "AI",
+        "overseas": true,
+        "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+        "source": "TechCrunch"
+      },
       {
         "date": "2026-12-09",
         "company": "Mecka",
@@ -910,33 +921,11 @@
         "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
         "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
         "source": "TechCrunch"
-      },
-      {
-        "date": "2026-11-30",
-        "company": "DHP",
-        "fundingAmount": "27억 원",
-        "fundingStage": null,
-        "industry": "바이오·헬스케어",
-        "overseas": false,
-        "title": "DHP, 디지털 헬스케어 초기기업 11곳 육성...참여사 27억 투자유치",
-        "url": "https://www.mt.co.kr/future/2026/11/30/2026113014063787992",
-        "source": "머니투데이"
-      },
-      {
-        "date": "2026-11-30",
-        "company": "벽산엔지니어링",
-        "fundingAmount": "50억 원",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": false,
-        "title": "벽산엔지니어링, 50억 원 규모 유상증자 투자 유치",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500193",
-        "source": "서울신문"
       }
     ],
     "previous": {
-      "articleCount": 281,
-      "dealCount": 54,
+      "articleCount": 277,
+      "dealCount": 53,
       "briefingDays": 30
     }
   }

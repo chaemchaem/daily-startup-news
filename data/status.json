@@ -1,39 +1,23 @@
 {
-  "lastRunAt": "2026-12-09T00:11:51.263Z",
+  "lastRunAt": "2026-12-10T00:11:50.388Z",
   "success": true,
-  "rawArticleCount": 10005,
+  "rawArticleCount": 10680,
   "candidateArticleCount": 30,
-  "finalArticleCount": 12,
-  "sourceSuccessCount": 36,
-  "sourceFailureCount": 7,
-  "lastSuccessfulRunAt": "2026-12-09T00:11:51.263Z",
-  "briefingDate": "2026-12-09",
+  "finalArticleCount": 11,
+  "sourceSuccessCount": 40,
+  "sourceFailureCount": 3,
+  "lastSuccessfulRunAt": "2026-12-10T00:11:50.388Z",
+  "briefingDate": "2026-12-10",
   "range": {
-    "from": "2026-12-07T09:00:00+09:00",
-    "to": "2026-12-09T09:00:00+09:00"
+    "from": "2026-12-08T09:00:00+09:00",
+    "to": "2026-12-10T09:00:00+09:00"
   },
-  "domesticCount": 10,
+  "domesticCount": 9,
   "overseasCount": 2,
-  "runDurationMs": 75505,
+  "runDurationMs": 64760,
   "failedSources": [
     {
       "name": "동아일보 경제",
-      "error": "Request timed out after 10000ms"
-    },
-    {
-      "name": "한국경제 경제",
-      "error": "Status code 403"
-    },
-    {
-      "name": "한국경제 IT",
-      "error": "Status code 403"
-    },
-    {
-      "name": "중소벤처기업부 RSS 86",
-      "error": "Request timed out after 10000ms"
-    },
-    {
-      "name": "중소벤처기업부 RSS 310",
       "error": "Request timed out after 10000ms"
     },
     {
@@ -47,6 +31,29 @@
   ],
   "sources": [
     {
+      "name": "아시아경제",
+      "source": "아시아경제",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 100,
+      "entries": 702,
+      "inRange": 479,
+      "keywordPassed": 245,
+      "passed": 235,
+      "buffered": 602,
+      "candidates": 3,
+      "extracted": 3,
+      "final": 2,
+      "skipped": {
+        "newerThanRange": 21,
+        "olderThanRange": 202
+      }
+    },
+    {
       "name": "와우테일",
       "source": "와우테일",
       "type": "html_list",
@@ -56,40 +63,17 @@
       "ok": true,
       "error": null,
       "fetched": 20,
-      "entries": 18,
+      "entries": 16,
       "inRange": 8,
       "keywordPassed": 8,
       "passed": 8,
       "buffered": 0,
-      "candidates": 6,
-      "extracted": 6,
-      "final": 3,
-      "skipped": {
-        "olderThanRange": 10,
-        "keywordMissing": 2
-      }
-    },
-    {
-      "name": "파이낸셜뉴스",
-      "source": "파이낸셜뉴스",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": true,
-      "error": null,
-      "fetched": 115,
-      "entries": 1350,
-      "inRange": 990,
-      "keywordPassed": 536,
-      "passed": 491,
-      "buffered": 1235,
-      "candidates": 2,
-      "extracted": 2,
+      "candidates": 5,
+      "extracted": 5,
       "final": 2,
       "skipped": {
-        "newerThanRange": 5,
-        "olderThanRange": 355
+        "olderThanRange": 8,
+        "keywordMissing": 4
       }
     },
     {
@@ -102,153 +86,40 @@
       "ok": true,
       "error": null,
       "fetched": 250,
-      "entries": 1182,
-      "inRange": 959,
-      "keywordPassed": 559,
-      "passed": 506,
-      "buffered": 932,
+      "entries": 1463,
+      "inRange": 990,
+      "keywordPassed": 571,
+      "passed": 525,
+      "buffered": 1213,
       "candidates": 1,
       "extracted": 1,
       "final": 1,
       "skipped": {
-        "newerThanRange": 10,
-        "olderThanRange": 213
+        "newerThanRange": 6,
+        "olderThanRange": 467
       }
     },
     {
-      "name": "머니투데이",
-      "source": "머니투데이",
+      "name": "파이낸셜뉴스",
+      "source": "파이낸셜뉴스",
       "type": "rss",
       "region": "domestic",
       "priority": "primary",
       "candidate": false,
       "ok": true,
       "error": null,
-      "fetched": 100,
-      "entries": 809,
-      "inRange": 487,
-      "keywordPassed": 217,
-      "passed": 190,
-      "buffered": 709,
+      "fetched": 133,
+      "entries": 1348,
+      "inRange": 786,
+      "keywordPassed": 427,
+      "passed": 383,
+      "buffered": 1215,
       "candidates": 2,
       "extracted": 2,
       "final": 1,
       "skipped": {
-        "newerThanRange": 13,
-        "olderThanRange": 309
-      }
-    },
-    {
-      "name": "동아일보 경제",
-      "source": "동아일보",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": false,
-      "error": "Request timed out after 10000ms",
-      "fetched": 0,
-      "entries": 224,
-      "inRange": 165,
-      "keywordPassed": 101,
-      "passed": 92,
-      "buffered": 224,
-      "candidates": 1,
-      "extracted": 1,
-      "final": 1,
-      "skipped": {
-        "olderThanRange": 59
-      }
-    },
-    {
-      "name": "AI타임스",
-      "source": "AI타임스",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": true,
-      "error": null,
-      "fetched": 50,
-      "entries": 92,
-      "inRange": 76,
-      "keywordPassed": 72,
-      "passed": 72,
-      "buffered": 42,
-      "candidates": 3,
-      "extracted": 3,
-      "final": 1,
-      "skipped": {
-        "olderThanRange": 16
-      }
-    },
-    {
-      "name": "헤럴드경제 경제",
-      "source": "헤럴드경제",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": true,
-      "error": null,
-      "fetched": 60,
-      "entries": 112,
-      "inRange": 93,
-      "keywordPassed": 62,
-      "passed": 57,
-      "buffered": 52,
-      "candidates": 1,
-      "extracted": 1,
-      "final": 1,
-      "skipped": {
-        "newerThanRange": 2,
-        "olderThanRange": 17
-      }
-    },
-    {
-      "name": "아시아경제",
-      "source": "아시아경제",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": true,
-      "error": null,
-      "fetched": 100,
-      "entries": 620,
-      "inRange": 486,
-      "keywordPassed": 237,
-      "passed": 226,
-      "buffered": 520,
-      "candidates": 3,
-      "extracted": 3,
-      "final": 0,
-      "skipped": {
-        "newerThanRange": 14,
-        "olderThanRange": 120
-      }
-    },
-    {
-      "name": "연합뉴스 산업",
-      "source": "연합뉴스",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": true,
-      "error": null,
-      "fetched": 120,
-      "entries": 645,
-      "inRange": 526,
-      "keywordPassed": 200,
-      "passed": 196,
-      "buffered": 525,
-      "candidates": 1,
-      "extracted": 1,
-      "final": 0,
-      "skipped": {
-        "newerThanRange": 7,
-        "olderThanRange": 112
+        "newerThanRange": 18,
+        "olderThanRange": 544
       }
     },
     {
@@ -261,17 +132,107 @@
       "ok": true,
       "error": null,
       "fetched": 120,
-      "entries": 496,
-      "inRange": 403,
-      "keywordPassed": 164,
-      "passed": 149,
-      "buffered": 376,
+      "entries": 619,
+      "inRange": 389,
+      "keywordPassed": 146,
+      "passed": 135,
+      "buffered": 499,
+      "candidates": 1,
+      "extracted": 1,
+      "final": 1,
+      "skipped": {
+        "newerThanRange": 7,
+        "olderThanRange": 223
+      }
+    },
+    {
+      "name": "헤럴드경제 경제",
+      "source": "헤럴드경제",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 60,
+      "entries": 163,
+      "inRange": 118,
+      "keywordPassed": 79,
+      "passed": 77,
+      "buffered": 103,
+      "candidates": 1,
+      "extracted": 1,
+      "final": 1,
+      "skipped": {
+        "olderThanRange": 45
+      }
+    },
+    {
+      "name": "스타트업투데이",
+      "source": "스타트업투데이",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 50,
+      "entries": 50,
+      "inRange": 10,
+      "keywordPassed": 10,
+      "passed": 10,
+      "buffered": 0,
+      "candidates": 1,
+      "extracted": 1,
+      "final": 1,
+      "skipped": {
+        "olderThanRange": 40
+      }
+    },
+    {
+      "name": "머니투데이",
+      "source": "머니투데이",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 100,
+      "entries": 674,
+      "inRange": 465,
+      "keywordPassed": 217,
+      "passed": 195,
+      "buffered": 574,
+      "candidates": 1,
+      "extracted": 1,
+      "final": 0,
+      "skipped": {
+        "newerThanRange": 6,
+        "olderThanRange": 203
+      }
+    },
+    {
+      "name": "연합뉴스 산업",
+      "source": "연합뉴스",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 120,
+      "entries": 759,
+      "inRange": 506,
+      "keywordPassed": 199,
+      "passed": 194,
+      "buffered": 639,
       "candidates": 0,
       "extracted": 0,
       "final": 0,
       "skipped": {
-        "newerThanRange": 3,
-        "olderThanRange": 90
+        "newerThanRange": 13,
+        "olderThanRange": 240
       }
     },
     {
@@ -284,39 +245,17 @@
       "ok": true,
       "error": null,
       "fetched": 100,
-      "entries": 553,
-      "inRange": 389,
-      "keywordPassed": 158,
-      "passed": 139,
-      "buffered": 453,
+      "entries": 523,
+      "inRange": 354,
+      "keywordPassed": 132,
+      "passed": 121,
+      "buffered": 423,
       "candidates": 0,
       "extracted": 0,
       "final": 0,
       "skipped": {
-        "newerThanRange": 5,
-        "olderThanRange": 159
-      }
-    },
-    {
-      "name": "뉴시스 경제",
-      "source": "뉴시스",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": true,
-      "error": null,
-      "fetched": 35,
-      "entries": 227,
-      "inRange": 167,
-      "keywordPassed": 122,
-      "passed": 106,
-      "buffered": 192,
-      "candidates": 0,
-      "extracted": 0,
-      "final": 0,
-      "skipped": {
-        "olderThanRange": 60
+        "newerThanRange": 6,
+        "olderThanRange": 163
       }
     },
     {
@@ -329,17 +268,17 @@
       "ok": true,
       "error": null,
       "fetched": 35,
-      "entries": 250,
-      "inRange": 174,
-      "keywordPassed": 110,
-      "passed": 103,
-      "buffered": 215,
+      "entries": 236,
+      "inRange": 162,
+      "keywordPassed": 109,
+      "passed": 104,
+      "buffered": 201,
       "candidates": 0,
       "extracted": 0,
       "final": 0,
       "skipped": {
-        "newerThanRange": 1,
-        "olderThanRange": 75
+        "newerThanRange": 2,
+        "olderThanRange": 72
       }
     },
     {
@@ -352,16 +291,16 @@
       "ok": true,
       "error": null,
       "fetched": 50,
-      "entries": 193,
-      "inRange": 159,
-      "keywordPassed": 103,
-      "passed": 98,
-      "buffered": 143,
+      "entries": 243,
+      "inRange": 151,
+      "keywordPassed": 109,
+      "passed": 103,
+      "buffered": 193,
       "candidates": 1,
       "extracted": 0,
       "final": 0,
       "skipped": {
-        "olderThanRange": 34
+        "olderThanRange": 92
       }
     },
     {
@@ -374,62 +313,17 @@
       "ok": true,
       "error": null,
       "fetched": 30,
-      "entries": 180,
-      "inRange": 138,
+      "entries": 192,
+      "inRange": 131,
       "keywordPassed": 100,
       "passed": 98,
-      "buffered": 150,
-      "candidates": 0,
-      "extracted": 0,
-      "final": 0,
-      "skipped": {
-        "olderThanRange": 42
-      }
-    },
-    {
-      "name": "조선비즈",
-      "source": "조선비즈",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": true,
-      "error": null,
-      "fetched": 100,
-      "entries": 835,
-      "inRange": 489,
-      "keywordPassed": 78,
-      "passed": 75,
-      "buffered": 735,
+      "buffered": 162,
       "candidates": 1,
       "extracted": 1,
       "final": 0,
       "skipped": {
-        "newerThanRange": 9,
-        "olderThanRange": 337
-      }
-    },
-    {
-      "name": "이투데이",
-      "source": "이투데이",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": true,
-      "error": null,
-      "fetched": 60,
-      "entries": 318,
-      "inRange": 174,
-      "keywordPassed": 75,
-      "passed": 73,
-      "buffered": 258,
-      "candidates": 1,
-      "extracted": 1,
-      "final": 0,
-      "skipped": {
-        "newerThanRange": 13,
-        "olderThanRange": 131
+        "newerThanRange": 1,
+        "olderThanRange": 60
       }
     },
     {
@@ -442,38 +336,106 @@
       "ok": true,
       "error": null,
       "fetched": 50,
-      "entries": 138,
-      "inRange": 106,
-      "keywordPassed": 73,
-      "passed": 70,
-      "buffered": 88,
+      "entries": 182,
+      "inRange": 132,
+      "keywordPassed": 96,
+      "passed": 94,
+      "buffered": 132,
       "candidates": 0,
       "extracted": 0,
       "final": 0,
       "skipped": {
-        "olderThanRange": 32
+        "olderThanRange": 50
       }
     },
     {
-      "name": "벤처스퀘어",
-      "source": "벤처스퀘어",
+      "name": "뉴시스 경제",
+      "source": "뉴시스",
       "type": "rss",
       "region": "domestic",
       "priority": "primary",
       "candidate": false,
       "ok": true,
       "error": null,
-      "fetched": 30,
-      "entries": 83,
-      "inRange": 81,
-      "keywordPassed": 65,
-      "passed": 64,
-      "buffered": 53,
+      "fetched": 35,
+      "entries": 216,
+      "inRange": 145,
+      "keywordPassed": 101,
+      "passed": 89,
+      "buffered": 181,
+      "candidates": 0,
+      "extracted": 0,
+      "final": 0,
+      "skipped": {
+        "newerThanRange": 1,
+        "olderThanRange": 70
+      }
+    },
+    {
+      "name": "동아일보 경제",
+      "source": "동아일보",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": false,
+      "error": "Request timed out after 10000ms",
+      "fetched": 0,
+      "entries": 217,
+      "inRange": 114,
+      "keywordPassed": 80,
+      "passed": 77,
+      "buffered": 217,
       "candidates": 1,
       "extracted": 1,
       "final": 0,
       "skipped": {
-        "newerThanRange": 2
+        "olderThanRange": 103
+      }
+    },
+    {
+      "name": "AI타임스",
+      "source": "AI타임스",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 50,
+      "entries": 112,
+      "inRange": 77,
+      "keywordPassed": 74,
+      "passed": 74,
+      "buffered": 62,
+      "candidates": 0,
+      "extracted": 0,
+      "final": 0,
+      "skipped": {
+        "olderThanRange": 35
+      }
+    },
+    {
+      "name": "이투데이",
+      "source": "이투데이",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 60,
+      "entries": 285,
+      "inRange": 200,
+      "keywordPassed": 79,
+      "passed": 71,
+      "buffered": 225,
+      "candidates": 0,
+      "extracted": 0,
+      "final": 0,
+      "skipped": {
+        "newerThanRange": 17,
+        "olderThanRange": 68
       }
     },
     {
@@ -486,16 +448,16 @@
       "ok": true,
       "error": null,
       "fetched": 35,
-      "entries": 126,
-      "inRange": 111,
-      "keywordPassed": 63,
+      "entries": 159,
+      "inRange": 104,
+      "keywordPassed": 64,
       "passed": 61,
-      "buffered": 91,
+      "buffered": 124,
       "candidates": 0,
       "extracted": 0,
       "final": 0,
       "skipped": {
-        "olderThanRange": 15
+        "olderThanRange": 55
       }
     },
     {
@@ -508,16 +470,62 @@
       "ok": true,
       "error": null,
       "fetched": 50,
-      "entries": 130,
-      "inRange": 97,
-      "keywordPassed": 64,
-      "passed": 55,
-      "buffered": 80,
+      "entries": 159,
+      "inRange": 108,
+      "keywordPassed": 62,
+      "passed": 56,
+      "buffered": 109,
       "candidates": 0,
       "extracted": 0,
       "final": 0,
       "skipped": {
-        "olderThanRange": 33
+        "newerThanRange": 1,
+        "olderThanRange": 50
+      }
+    },
+    {
+      "name": "벤처스퀘어",
+      "source": "벤처스퀘어",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 30,
+      "entries": 120,
+      "inRange": 68,
+      "keywordPassed": 57,
+      "passed": 56,
+      "buffered": 90,
+      "candidates": 2,
+      "extracted": 2,
+      "final": 0,
+      "skipped": {
+        "olderThanRange": 52
+      }
+    },
+    {
+      "name": "조선비즈",
+      "source": "조선비즈",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 100,
+      "entries": 686,
+      "inRange": 470,
+      "keywordPassed": 56,
+      "passed": 54,
+      "buffered": 586,
+      "candidates": 0,
+      "extracted": 0,
+      "final": 0,
+      "skipped": {
+        "newerThanRange": 8,
+        "olderThanRange": 208
       }
     },
     {
@@ -530,104 +538,17 @@
       "ok": true,
       "error": null,
       "fetched": 50,
-      "entries": 232,
-      "inRange": 180,
-      "keywordPassed": 50,
-      "passed": 47,
-      "buffered": 182,
-      "candidates": 0,
-      "extracted": 0,
+      "entries": 252,
+      "inRange": 148,
+      "keywordPassed": 52,
+      "passed": 49,
+      "buffered": 202,
+      "candidates": 1,
+      "extracted": 1,
       "final": 0,
       "skipped": {
-        "olderThanRange": 52
-      }
-    },
-    {
-      "name": "서울신문 경제",
-      "source": "서울신문",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": true,
-      "error": null,
-      "fetched": 24,
-      "entries": 121,
-      "inRange": 93,
-      "keywordPassed": 60,
-      "passed": 47,
-      "buffered": 97,
-      "candidates": 0,
-      "extracted": 0,
-      "final": 0,
-      "skipped": {
-        "olderThanRange": 28
-      }
-    },
-    {
-      "name": "전자신문",
-      "source": "전자신문",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": true,
-      "error": null,
-      "fetched": 30,
-      "entries": 142,
-      "inRange": 96,
-      "keywordPassed": 50,
-      "passed": 46,
-      "buffered": 112,
-      "candidates": 0,
-      "extracted": 0,
-      "final": 0,
-      "skipped": {
-        "olderThanRange": 46
-      }
-    },
-    {
-      "name": "세계일보 경제",
-      "source": "세계일보",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": true,
-      "error": null,
-      "fetched": 20,
-      "entries": 145,
-      "inRange": 100,
-      "keywordPassed": 50,
-      "passed": 45,
-      "buffered": 125,
-      "candidates": 0,
-      "extracted": 0,
-      "final": 0,
-      "skipped": {
-        "olderThanRange": 45
-      }
-    },
-    {
-      "name": "한국경제 경제",
-      "source": "한국경제",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": false,
-      "error": "Status code 403",
-      "fetched": 0,
-      "entries": 247,
-      "inRange": 168,
-      "keywordPassed": 47,
-      "passed": 44,
-      "buffered": 247,
-      "candidates": 0,
-      "extracted": 0,
-      "final": 0,
-      "skipped": {
-        "olderThanRange": 79
+        "newerThanRange": 3,
+        "olderThanRange": 101
       }
     },
     {
@@ -640,16 +561,105 @@
       "ok": true,
       "error": null,
       "fetched": 50,
-      "entries": 62,
-      "inRange": 55,
-      "keywordPassed": 32,
-      "passed": 32,
-      "buffered": 12,
+      "entries": 101,
+      "inRange": 78,
+      "keywordPassed": 49,
+      "passed": 49,
+      "buffered": 51,
+      "candidates": 1,
+      "extracted": 0,
+      "final": 0,
+      "skipped": {
+        "olderThanRange": 23
+      }
+    },
+    {
+      "name": "서울신문 경제",
+      "source": "서울신문",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 27,
+      "entries": 135,
+      "inRange": 90,
+      "keywordPassed": 61,
+      "passed": 46,
+      "buffered": 108,
       "candidates": 0,
       "extracted": 0,
       "final": 0,
       "skipped": {
-        "olderThanRange": 7
+        "olderThanRange": 45
+      }
+    },
+    {
+      "name": "전자신문",
+      "source": "전자신문",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 30,
+      "entries": 136,
+      "inRange": 88,
+      "keywordPassed": 48,
+      "passed": 45,
+      "buffered": 106,
+      "candidates": 0,
+      "extracted": 0,
+      "final": 0,
+      "skipped": {
+        "olderThanRange": 48
+      }
+    },
+    {
+      "name": "한국경제 경제",
+      "source": "한국경제",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 50,
+      "entries": 289,
+      "inRange": 181,
+      "keywordPassed": 46,
+      "passed": 44,
+      "buffered": 239,
+      "candidates": 0,
+      "extracted": 0,
+      "final": 0,
+      "skipped": {
+        "newerThanRange": 3,
+        "olderThanRange": 105
+      }
+    },
+    {
+      "name": "세계일보 경제",
+      "source": "세계일보",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 20,
+      "entries": 122,
+      "inRange": 82,
+      "keywordPassed": 42,
+      "passed": 38,
+      "buffered": 102,
+      "candidates": 0,
+      "extracted": 0,
+      "final": 0,
+      "skipped": {
+        "olderThanRange": 40
       }
     },
     {
@@ -659,19 +669,19 @@
       "region": "domestic",
       "priority": "primary",
       "candidate": false,
-      "ok": false,
-      "error": "Status code 403",
-      "fetched": 0,
-      "entries": 90,
-      "inRange": 69,
-      "keywordPassed": 32,
-      "passed": 32,
-      "buffered": 90,
+      "ok": true,
+      "error": null,
+      "fetched": 50,
+      "entries": 110,
+      "inRange": 64,
+      "keywordPassed": 23,
+      "passed": 22,
+      "buffered": 60,
       "candidates": 0,
       "extracted": 0,
       "final": 0,
       "skipped": {
-        "olderThanRange": 21
+        "olderThanRange": 46
       }
     },
     {
@@ -684,11 +694,11 @@
       "ok": true,
       "error": null,
       "fetched": 11,
-      "entries": 68,
-      "inRange": 47,
-      "keywordPassed": 20,
+      "entries": 65,
+      "inRange": 44,
+      "keywordPassed": 18,
       "passed": 16,
-      "buffered": 57,
+      "buffered": 54,
       "candidates": 0,
       "extracted": 0,
       "final": 0,
@@ -706,16 +716,17 @@
       "ok": true,
       "error": null,
       "fetched": 29,
-      "entries": 92,
-      "inRange": 76,
+      "entries": 104,
+      "inRange": 62,
       "keywordPassed": 18,
       "passed": 16,
-      "buffered": 63,
+      "buffered": 75,
       "candidates": 0,
       "extracted": 0,
       "final": 0,
       "skipped": {
-        "olderThanRange": 16
+        "newerThanRange": 8,
+        "olderThanRange": 34
       }
     },
     {
@@ -729,35 +740,15 @@
       "error": null,
       "fetched": 30,
       "entries": 30,
-      "inRange": 30,
-      "keywordPassed": 15,
-      "passed": 15,
+      "inRange": 29,
+      "keywordPassed": 13,
+      "passed": 12,
       "buffered": 0,
       "candidates": 0,
       "extracted": 0,
       "final": 0,
-      "skipped": {}
-    },
-    {
-      "name": "스타트업투데이",
-      "source": "스타트업투데이",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": true,
-      "error": null,
-      "fetched": 50,
-      "entries": 50,
-      "inRange": 11,
-      "keywordPassed": 11,
-      "passed": 11,
-      "buffered": 0,
-      "candidates": 1,
-      "extracted": 1,
-      "final": 0,
       "skipped": {
-        "olderThanRange": 39
+        "newerThanRange": 1
       }
     },
     {
@@ -770,38 +761,40 @@
       "ok": true,
       "error": null,
       "fetched": 50,
-      "entries": 76,
-      "inRange": 59,
+      "entries": 86,
+      "inRange": 61,
       "keywordPassed": 10,
-      "passed": 9,
-      "buffered": 26,
+      "passed": 8,
+      "buffered": 36,
+      "candidates": 1,
+      "extracted": 1,
+      "final": 0,
+      "skipped": {
+        "newerThanRange": 1,
+        "olderThanRange": 24
+      }
+    },
+    {
+      "name": "중앙일보 경제 목록",
+      "source": "중앙일보",
+      "type": "html_list",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 25,
+      "entries": 3,
+      "inRange": 3,
+      "keywordPassed": 3,
+      "passed": 3,
+      "buffered": 0,
       "candidates": 0,
       "extracted": 0,
       "final": 0,
       "skipped": {
-        "newerThanRange": 1,
-        "olderThanRange": 16
+        "keywordMissing": 22
       }
-    },
-    {
-      "name": "중소벤처기업부 RSS 86",
-      "source": "중소벤처기업부",
-      "type": "rss",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": false,
-      "error": "Request timed out after 10000ms",
-      "fetched": 0,
-      "entries": 3,
-      "inRange": 3,
-      "keywordPassed": 2,
-      "passed": 2,
-      "buffered": 3,
-      "candidates": 0,
-      "extracted": 0,
-      "final": 0,
-      "skipped": {}
     },
     {
       "name": "바이라인네트워크",
@@ -827,37 +820,17 @@
       }
     },
     {
-      "name": "중소벤처기업부 RSS 310",
+      "name": "중소벤처기업부 RSS 86",
       "source": "중소벤처기업부",
       "type": "rss",
       "region": "domestic",
       "priority": "primary",
       "candidate": false,
-      "ok": false,
-      "error": "Request timed out after 10000ms",
-      "fetched": 0,
-      "entries": 1,
-      "inRange": 1,
-      "keywordPassed": 1,
-      "passed": 1,
-      "buffered": 1,
-      "candidates": 0,
-      "extracted": 0,
-      "final": 0,
-      "skipped": {}
-    },
-    {
-      "name": "중앙일보 경제 목록",
-      "source": "중앙일보",
-      "type": "html_list",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
       "ok": true,
       "error": null,
-      "fetched": 25,
-      "entries": 1,
-      "inRange": 1,
+      "fetched": 20,
+      "entries": 20,
+      "inRange": 3,
       "keywordPassed": 1,
       "passed": 1,
       "buffered": 0,
@@ -865,7 +838,51 @@
       "extracted": 0,
       "final": 0,
       "skipped": {
-        "keywordMissing": 24
+        "olderThanRange": 17
+      }
+    },
+    {
+      "name": "플래텀",
+      "source": "플래텀",
+      "type": "html_list",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 5,
+      "entries": 5,
+      "inRange": 2,
+      "keywordPassed": 1,
+      "passed": 1,
+      "buffered": 0,
+      "candidates": 0,
+      "extracted": 0,
+      "final": 0,
+      "skipped": {
+        "olderThanRange": 3
+      }
+    },
+    {
+      "name": "중소벤처기업부 RSS 310",
+      "source": "중소벤처기업부",
+      "type": "rss",
+      "region": "domestic",
+      "priority": "primary",
+      "candidate": false,
+      "ok": true,
+      "error": null,
+      "fetched": 20,
+      "entries": 20,
+      "inRange": 0,
+      "keywordPassed": 0,
+      "passed": 0,
+      "buffered": 0,
+      "candidates": 0,
+      "extracted": 0,
+      "final": 0,
+      "skipped": {
+        "olderThanRange": 20
       }
     },
     {
@@ -892,29 +909,6 @@
       }
     },
     {
-      "name": "플래텀",
-      "source": "플래텀",
-      "type": "html_list",
-      "region": "domestic",
-      "priority": "primary",
-      "candidate": false,
-      "ok": true,
-      "error": null,
-      "fetched": 5,
-      "entries": 4,
-      "inRange": 0,
-      "keywordPassed": 0,
-      "passed": 0,
-      "buffered": 0,
-      "candidates": 0,
-      "extracted": 0,
-      "final": 0,
-      "skipped": {
-        "olderThanRange": 4,
-        "keywordMissing": 1
-      }
-    },
-    {
       "name": "TechCrunch",
       "source": "TechCrunch",
       "type": "rss",
@@ -924,16 +918,16 @@
       "ok": true,
       "error": null,
       "fetched": 20,
-      "entries": 49,
-      "inRange": 42,
-      "keywordPassed": 29,
-      "passed": 28,
-      "buffered": 29,
-      "candidates": 5,
-      "extracted": 5,
+      "entries": 67,
+      "inRange": 49,
+      "keywordPassed": 36,
+      "passed": 34,
+      "buffered": 47,
+      "candidates": 7,
+      "extracted": 7,
       "final": 2,
       "skipped": {
-        "olderThanRange": 7
+        "olderThanRange": 18
       }
     },
     {
