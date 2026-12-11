@@ -1,47 +1,50 @@
 {
-  "generatedAt": "2026-12-10T09:00:00+09:00",
-  "collectedAt": "2026-12-10T09:11:50+09:00",
+  "generatedAt": "2026-12-11T09:00:00+09:00",
+  "collectedAt": "2026-12-11T09:11:35+09:00",
   "range": {
-    "from": "2026-12-08T09:00:00+09:00",
-    "to": "2026-12-10T09:00:00+09:00"
+    "from": "2026-12-09T09:00:00+09:00",
+    "to": "2026-12-11T09:00:00+09:00"
   },
-  "totalCount": 11,
+  "totalCount": 13,
   "categoryCounts": {
     "VC / AC": 5,
     "TIPS / LIPS": 0,
-    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 2,
-    "스타트업 / 벤처기업 / 초기창업": 2,
+    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 3,
+    "스타트업 / 벤처기업 / 초기창업": 3,
     "세컨더리 / 구주매각": 0,
     "해외 VC": 2
   },
   "items": [
     {
-      "id": "34b672290a0ff571",
+      "id": "a32130a84782f076",
       "category": "VC / AC",
-      "title": "충남도, 벤처투자 유치 100억 달성…목표치 2배",
-      "publishedAt": "2026-12-08",
-      "summary": "특히 기업과 투자자가 비공개로 만나 밀도 있는 상담을 진행하는 개별 투자유치 설명회(클로즈드 IR)는 당초 계획보다 2회 늘어난 총 12회 개최되며 실질적인 투자 성사를 견인했다.",
+      "title": "에이티넘인베, 국내 VC 역대 최대규모 1조펀드 결성",
+      "publishedAt": "2026-12-10",
+      "summary": "에이티넘이 공동 리드한 엑시나는 지난 6월 1억3500만달러(약 2000억원) 규모 시리즈B를 유치하며 5억7000만달러(약 8600억원)의 기업가치를 인정받았다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612080844119549",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/business/12231157",
       "resolvedUrl": null,
-      "score": 90
+      "company": "에이티넘인베",
+      "fundingAmount": "1조 원",
+      "eventType": "펀드결성",
+      "score": 91
     },
     {
-      "id": "8ac6c7b1f0688c52",
+      "id": "96cfacc5763ea9ce",
       "category": "VC / AC",
-      "title": "에이티넘인베, 1조원 규모 펀드 결성…국내 VC 역대 최대",
+      "title": "에이티넘인베스트먼트, 1조 원 신규 벤처펀드 결성∙∙∙초대형 자본력으로 스케일업 주도",
       "publishedAt": "2026-12-10",
-      "summary": "2023년 당시 업계 최대 규모였던 8600억원 펀드 결성에 이어 3년 만에 다시 기록을 경신한 것이다.",
+      "summary": "에이티넘인베스트먼트(대표 맹두진)가 국내 벤처캐피탈(VC) 역사상 최대 규모인 1조 원의 신규 벤처펀드 ‘에이티넘성장투자조합2026’ 결성을 마무리했다고 10일 밝혔다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026121008222669612",
+      "source": "스타트업투데이",
+      "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53666",
       "resolvedUrl": null,
       "fundingAmount": "1조 원",
       "eventType": "펀드결성",
-      "score": 88
+      "score": 89
     },
     {
       "id": "fe78f3d35b22ccd3",
@@ -57,7 +60,24 @@
       "company": "시놀",
       "fundingStage": "프리A",
       "eventType": "투자유치",
-      "score": 86
+      "score": 84
+    },
+    {
+      "id": "ca37941c0eadcfe8",
+      "category": "VC / AC",
+      "title": "월드 메카닉스, 3,000만달러 프리시드 투자유치…피지컬 AI의 블랙박스 연다",
+      "publishedAt": "2026-12-10",
+      "summary": "마션(Martian) 은 모델 내부를 지도처럼 그려내는 ‘모델 매핑’으로 AI 모델 라우터를 만들어 900만 달러 시드를 받았다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "와우테일",
+      "url": "https://wowtale.net/2026/12/10/269412/",
+      "resolvedUrl": null,
+      "company": "메카닉스",
+      "fundingStage": "시드 투자",
+      "eventType": "투자유치",
+      "industry": "AI",
+      "score": 83
     },
     {
       "id": "84a6ee6f5fb2fae7",
@@ -74,7 +94,7 @@
       "fundingStage": "프리A",
       "eventType": "투자유치",
       "industry": "AI",
-      "score": 84
+      "score": 82
     },
     {
       "id": "dcdced363751b1cf",
@@ -89,54 +109,22 @@
       "resolvedUrl": null,
       "company": "엠와이소셜컴퍼니",
       "eventType": "투자유치",
-      "score": 84
+      "score": 82
     },
     {
-      "id": "29f779d5e883fa5f",
-      "category": "VC / AC",
-      "title": "로봇학습 데이터 기업 메카, 1.2억달러 시리즈C 투자 유치",
-      "publishedAt": "2026-12-10",
-      "summary": "로봇학습 데이터 기업 메카, 1.2억달러 시리즈C 투자 유치 SBVA는 메카의 이번 시리즈 C 투자 라운드에 참여했다고 10일 밝혔다.",
+      "id": "a50e17868774a6ef",
+      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
+      "title": "신흥국서 기회 찾는 K-AI·AX 스타트업…14개국 실증·계약 21건",
+      "publishedAt": "2026-12-11",
+      "summary": "이날 행사에서는 지난해부터 추진해 온 'DNA(데이터·네트워크·AI) 융합 제품·서비스 해외진출 지원사업'의 성과도 함께 발표됐다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026121008351435536",
-      "resolvedUrl": null,
-      "fundingStage": "시리즈C",
-      "eventType": "투자유치",
-      "industry": "로봇",
-      "score": 76
-    },
-    {
-      "id": "cbf31f80dca24e60",
-      "category": "해외 VC",
-      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "publishedAt": "2026-12-09",
-      "summary": "Mecka raised $126M.",
-      "summarySource": "structured_overseas",
-      "summaryType": "structured_overseas",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      "resolvedUrl": null,
-      "company": "Mecka",
-      "fundingAmount": "$126M",
-      "eventType": "투자유치",
-      "industry": "로봇",
-      "score": 74
-    },
-    {
-      "id": "1fa886c5c7d404fe",
-      "category": "스타트업 / 벤처기업 / 초기창업",
-      "title": "지재처, ‘2026 스타트업 오픈이노베이션 지역실증’ 개최",
-      "publishedAt": "2026-12-08",
-      "summary": "지식재산처는 조달청, 디캠프(은행권청년창업재단)와 함께 8일 프론트원(서울 마포구)에서 ‘2026 스타트업 오픈이노베이션 지역실증’ 행사를 개최했다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "헤럴드경제",
-      "url": "https://biz.heraldcorp.com/article/10962204",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/future/2026/12/11/2026121008353779008",
       "resolvedUrl": null,
       "eventType": "실증·PoC",
-      "score": 74
+      "industry": "AI",
+      "score": 73
     },
     {
       "id": "9a9b248eea42e827",
@@ -153,7 +141,23 @@
       "fundingAmount": "$500M",
       "eventType": "투자유치",
       "industry": "AI",
-      "score": 73
+      "score": 71
+    },
+    {
+      "id": "4f5fcf8b258a54c4",
+      "category": "해외 VC",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "publishedAt": "2026-12-10",
+      "summary": "With the latest investment, Hercules has raised $46 million in total, Falk told TechCrunch.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "resolvedUrl": null,
+      "company": "Amazon",
+      "fundingAmount": "$41M",
+      "eventType": "투자유치",
+      "score": 69
     },
     {
       "id": "cd6031bd802c64ab",
@@ -167,7 +171,21 @@
       "url": "https://www.yna.co.kr/view/AKR20261209041300030",
       "resolvedUrl": null,
       "eventType": "선정",
-      "score": 68
+      "score": 66
+    },
+    {
+      "id": "2a104ad8723f2bb2",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "네팔 빙하 관측 나선 K-스타트업, 연구·협력 함께할 파트너 모집",
+      "publishedAt": "2026-12-10",
+      "summary": "건설·재난 현장의 지형 변화를 드론과 디지털 트윈으로 관측하는 엔젤스윙 이 네팔 빙하와 주변 지형을 함께 관측할 협력 파트너를 모집한다고 10일 밝혔다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/future/2026/12/10/2026121011142174486",
+      "resolvedUrl": null,
+      "eventType": "모집",
+      "score": 47
     },
     {
       "id": "2fd85a5db78e5edd",
@@ -180,7 +198,20 @@
       "source": "아주경제",
       "url": "https://www.ajunews.com/view/20261209101248028",
       "resolvedUrl": null,
-      "score": 48
+      "score": 46
+    },
+    {
+      "id": "cedf4e35776d1c67",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "APEC 스타트업 100여곳, 국내외 대기업과 기술·투자 협력 모색",
+      "publishedAt": "2026-12-10",
+      "summary": "미국 한인 창업가 네트워크인 UKF도 국내외 한인 창업가와 투자자 등 100여명이 참석한 행사에서 현지 시장 개척 경험과 성장 사례를 공유했다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261210041300030",
+      "resolvedUrl": null,
+      "score": 44
     }
   ]
 }

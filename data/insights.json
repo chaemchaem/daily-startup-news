@@ -1,55 +1,63 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T00:11:50.448Z",
-  "latestDate": "2026-12-10",
+  "generatedAt": "2026-12-11T00:11:35.948Z",
+  "latestDate": "2026-12-11",
   "weekly": {
-    "from": "2026-12-04",
-    "to": "2026-12-10",
+    "from": "2026-12-05",
+    "to": "2026-12-11",
     "briefingDays": 7,
-    "articleCount": 68,
-    "domesticCount": 60,
-    "overseasCount": 8,
-    "dealCount": 14,
+    "articleCount": 67,
+    "domesticCount": 61,
+    "overseasCount": 6,
+    "dealCount": 13,
     "disclosedKrwDealCount": 3,
     "disclosedKrwTotalEok": 480,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 26
+        "count": 27
+      },
+      {
+        "label": "스타트업 / 벤처기업 / 초기창업",
+        "count": 12
       },
       {
         "label": "TIPS / LIPS",
         "count": 12
       },
       {
-        "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 11
-      },
-      {
-        "label": "해외 VC",
-        "count": 8
-      },
-      {
-        "label": "세컨더리 / 구주매각",
+        "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
         "count": 6
       },
       {
-        "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 5
+        "label": "해외 VC",
+        "count": 6
+      },
+      {
+        "label": "세컨더리 / 구주매각",
+        "count": 4
       }
     ],
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 32
-      },
-      {
-        "label": "TIPS·LIPS 선정",
-        "count": 7
+        "count": 29
       },
       {
         "label": "실증·PoC",
-        "count": 5
+        "count": 6
+      },
+      {
+        "label": "TIPS·LIPS 선정",
+        "count": 6
+      },
+      {
+        "label": "펀드결성",
+        "count": 4
+      },
+      {
+        "label": "모집",
+        "count": 3
       },
       {
         "label": "선정",
@@ -58,14 +66,6 @@
       {
         "label": "지원사업",
         "count": 3
-      },
-      {
-        "label": "펀드결성",
-        "count": 3
-      },
-      {
-        "label": "모집",
-        "count": 2
       }
     ],
     "byIndustry": [
@@ -82,10 +82,6 @@
         "count": 2
       },
       {
-        "label": "사이버보안",
-        "count": 1
-      },
-      {
         "label": "우주항공",
         "count": 1
       }
@@ -93,7 +89,7 @@
     "byStage": [
       {
         "label": "시드 투자",
-        "count": 1
+        "count": 2
       },
       {
         "label": "시리즈B",
@@ -112,41 +108,33 @@
         "count": 1
       },
       {
-        "label": "seed",
-        "count": 1
-      },
-      {
         "label": "Series A",
-        "count": 1
-      },
-      {
-        "label": "Series C",
         "count": 1
       }
     ],
     "topSources": [
       {
         "label": "와우테일",
-        "count": 14
+        "count": 13
       },
       {
-        "label": "TechCrunch",
-        "count": 7
+        "label": "머니투데이",
+        "count": 6
       },
       {
         "label": "스타트업투데이",
         "count": 6
       },
       {
-        "label": "머니투데이",
-        "count": 5
+        "label": "연합뉴스",
+        "count": 6
+      },
+      {
+        "label": "TechCrunch",
+        "count": 6
       },
       {
         "label": "아주경제",
-        "count": 5
-      },
-      {
-        "label": "연합뉴스",
         "count": 5
       },
       {
@@ -159,11 +147,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-04",
-        "total": 14,
-        "overseas": 3
-      },
       {
         "date": "2026-12-05",
         "total": 15,
@@ -193,6 +176,11 @@
         "date": "2026-12-10",
         "total": 11,
         "overseas": 2
+      },
+      {
+        "date": "2026-12-11",
+        "total": 13,
+        "overseas": 2
       }
     ],
     "deals": [
@@ -216,6 +204,28 @@
         "overseas": true,
         "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
         "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+        "source": "TechCrunch"
+      },
+      {
+        "date": "2026-12-10",
+        "company": "메카닉스",
+        "fundingAmount": null,
+        "fundingStage": "시드 투자",
+        "industry": "AI",
+        "overseas": false,
+        "title": "월드 메카닉스, 3,000만달러 프리시드 투자유치…피지컬 AI의 블랙박스 연다",
+        "url": "https://wowtale.net/2026/12/10/269412/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-10",
+        "company": "Amazon",
+        "fundingAmount": "$41M",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": true,
+        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
         "source": "TechCrunch"
       },
       {
@@ -264,17 +274,6 @@
       },
       {
         "date": "2026-12-04",
-        "company": "Baseten",
-        "fundingAmount": "$3B",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": true,
-        "title": "Inference startup Baseten raises $3B at $30B valuation",
-        "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-        "source": "TechCrunch"
-      },
-      {
-        "date": "2026-12-04",
         "company": "링크플릭스",
         "fundingAmount": null,
         "fundingStage": "프리시리즈B",
@@ -308,28 +307,6 @@
       },
       {
         "date": "2026-12-03",
-        "company": "Discovery Loop",
-        "fundingAmount": "$1.2B",
-        "fundingStage": "seed",
-        "industry": null,
-        "overseas": true,
-        "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-        "source": "TechCrunch"
-      },
-      {
-        "date": "2026-12-03",
-        "company": "Aikido Security",
-        "fundingAmount": "€342 million",
-        "fundingStage": "Series C",
-        "industry": "사이버보안",
-        "overseas": true,
-        "title": "Cybersecurity unicorn Aikido Security raises €342 million at a €3.6 billion valuation",
-        "url": "https://www.eu-startups.com/2026/12/belgian-cybersecurity-unicorn-aikido-security-raises-e342-million-at-a-e3-6-billion-valuation/",
-        "source": "EU-Startups"
-      },
-      {
-        "date": "2026-12-03",
         "company": "채널코퍼레이션",
         "fundingAmount": "300억 원",
         "fundingStage": null,
@@ -352,25 +329,25 @@
       }
     ],
     "previous": {
-      "articleCount": 66,
-      "dealCount": 13,
+      "articleCount": 71,
+      "dealCount": 17,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-11-11",
-    "to": "2026-12-10",
+    "from": "2026-11-12",
+    "to": "2026-12-11",
     "briefingDays": 30,
-    "articleCount": 282,
-    "domesticCount": 257,
-    "overseasCount": 25,
-    "dealCount": 53,
+    "articleCount": 286,
+    "domesticCount": 260,
+    "overseasCount": 26,
+    "dealCount": 54,
     "disclosedKrwDealCount": 16,
     "disclosedKrwTotalEok": 5927,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 106
+        "count": 108
       },
       {
         "label": "TIPS / LIPS",
@@ -382,11 +359,11 @@
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 42
+        "count": 43
       },
       {
         "label": "해외 VC",
-        "count": 25
+        "count": 26
       },
       {
         "label": "세컨더리 / 구주매각",
@@ -396,7 +373,7 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 138
+        "count": 139
       },
       {
         "label": "TIPS·LIPS 선정",
@@ -412,19 +389,19 @@
       },
       {
         "label": "모집",
-        "count": 11
+        "count": 12
       },
       {
         "label": "지원사업",
-        "count": 11
+        "count": 10
+      },
+      {
+        "label": "펀드결성",
+        "count": 7
       },
       {
         "label": "협약",
         "count": 7
-      },
-      {
-        "label": "펀드결성",
-        "count": 5
       },
       {
         "label": "세컨더리",
@@ -434,7 +411,7 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 92
+        "count": 91
       },
       {
         "label": "바이오·헬스케어",
@@ -472,11 +449,11 @@
       },
       {
         "label": "시드 투자",
-        "count": 5
+        "count": 6
       },
       {
         "label": "시리즈A",
-        "count": 4
+        "count": 3
       },
       {
         "label": "시리즈C",
@@ -522,27 +499,27 @@
       },
       {
         "label": "머니투데이",
-        "count": 27
+        "count": 29
+      },
+      {
+        "label": "TechCrunch",
+        "count": 21
+      },
+      {
+        "label": "스타트업투데이",
+        "count": 20
       },
       {
         "label": "파이낸셜뉴스",
         "count": 20
       },
       {
-        "label": "TechCrunch",
-        "count": 20
-      },
-      {
-        "label": "스타트업투데이",
+        "label": "연합뉴스",
         "count": 19
       },
       {
-        "label": "연합뉴스",
-        "count": 18
-      },
-      {
         "label": "아시아경제",
-        "count": 16
+        "count": 15
       },
       {
         "label": "아주경제",
@@ -550,11 +527,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-11",
-        "total": 10,
-        "overseas": 1
-      },
       {
         "date": "2026-11-12",
         "total": 14,
@@ -699,6 +671,11 @@
         "date": "2026-12-10",
         "total": 11,
         "overseas": 2
+      },
+      {
+        "date": "2026-12-11",
+        "total": 13,
+        "overseas": 2
       }
     ],
     "deals": [
@@ -722,6 +699,28 @@
         "overseas": true,
         "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
         "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+        "source": "TechCrunch"
+      },
+      {
+        "date": "2026-12-10",
+        "company": "메카닉스",
+        "fundingAmount": null,
+        "fundingStage": "시드 투자",
+        "industry": "AI",
+        "overseas": false,
+        "title": "월드 메카닉스, 3,000만달러 프리시드 투자유치…피지컬 AI의 블랙박스 연다",
+        "url": "https://wowtale.net/2026/12/10/269412/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-10",
+        "company": "Amazon",
+        "fundingAmount": "$41M",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": true,
+        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
         "source": "TechCrunch"
       },
       {
@@ -899,33 +898,11 @@
         "title": "HD하이드로젠, 국민성장펀드 4,000억원 투자유치...수소 분야 1호 선정",
         "url": "https://wowtale.net/2026/12/01/268895/",
         "source": "와우테일"
-      },
-      {
-        "date": "2026-11-30",
-        "company": "뮤즈엠",
-        "fundingAmount": null,
-        "fundingStage": "시리즈B",
-        "industry": null,
-        "overseas": false,
-        "title": "뮤즈엠, 시리즈B 투자 유치…교보증권 IPO 주관사 선정",
-        "url": "https://www.joongang.co.kr/article/25483091",
-        "source": "중앙일보"
-      },
-      {
-        "date": "2026-11-30",
-        "company": "Astrobase",
-        "fundingAmount": "$75M",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": true,
-        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-        "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-        "source": "TechCrunch"
       }
     ],
     "previous": {
-      "articleCount": 277,
-      "dealCount": 53,
+      "articleCount": 278,
+      "dealCount": 55,
       "briefingDays": 30
     }
   }
