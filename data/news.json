@@ -1,67 +1,32 @@
 {
-  "generatedAt": "2026-12-12T09:00:00+09:00",
-  "collectedAt": "2026-12-12T09:11:38+09:00",
+  "generatedAt": "2026-12-13T09:00:00+09:00",
+  "collectedAt": "2026-12-13T09:11:38+09:00",
   "range": {
-    "from": "2026-12-10T09:00:00+09:00",
-    "to": "2026-12-12T09:00:00+09:00"
+    "from": "2026-12-11T09:00:00+09:00",
+    "to": "2026-12-13T09:00:00+09:00"
   },
-  "totalCount": 12,
+  "totalCount": 14,
   "categoryCounts": {
     "VC / AC": 5,
-    "TIPS / LIPS": 0,
-    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 2,
-    "스타트업 / 벤처기업 / 초기창업": 3,
+    "TIPS / LIPS": 2,
+    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 3,
+    "스타트업 / 벤처기업 / 초기창업": 2,
     "세컨더리 / 구주매각": 0,
     "해외 VC": 2
   },
   "items": [
     {
-      "id": "a32130a84782f076",
-      "category": "VC / AC",
-      "title": "에이티넘인베, 국내 VC 역대 최대규모 1조펀드 결성",
-      "publishedAt": "2026-12-10",
-      "summary": "에이티넘이 공동 리드한 엑시나는 지난 6월 1억3500만달러(약 2000억원) 규모 시리즈B를 유치하며 5억7000만달러(약 8600억원)의 기업가치를 인정받았다.",
+      "id": "81b42f00debedecf",
+      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
+      "title": "4대 금융 VC 수장 모두 재신임…벤처펀드 성장 속 안정에 방점",
+      "publishedAt": "2026-12-13",
+      "summary": "하나벤처스는 5월 소재·부품·장비(소부장) 펀드를 정책 출자금 없이 400억원 규모로 결성했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/business/12231157",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/future/2026/12/13/2026121016474672459",
       "resolvedUrl": null,
-      "company": "에이티넘인베",
-      "fundingAmount": "1조 원",
-      "eventType": "펀드결성",
-      "score": 89
-    },
-    {
-      "id": "96cfacc5763ea9ce",
-      "category": "VC / AC",
-      "title": "에이티넘인베스트먼트, 1조 원 신규 벤처펀드 결성∙∙∙초대형 자본력으로 스케일업 주도",
-      "publishedAt": "2026-12-10",
-      "summary": "에이티넘인베스트먼트(대표 맹두진)가 국내 벤처캐피탈(VC) 역사상 최대 규모인 1조 원의 신규 벤처펀드 ‘에이티넘성장투자조합2026’ 결성을 마무리했다고 10일 밝혔다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "스타트업투데이",
-      "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53666",
-      "resolvedUrl": null,
-      "fundingAmount": "1조 원",
-      "eventType": "펀드결성",
-      "score": 87
-    },
-    {
-      "id": "e180c1cf3a343dcb",
-      "category": "VC / AC",
-      "title": "로봇 학습 데이터 기업 메카, 1억2600만달러 시리즈 C 투자 유치",
-      "publishedAt": "2026-12-10",
-      "summary": "2:11 로봇 학습 데이터 기업 메카가 1억2600만달러(약 1700억원) 규모의 시리즈 C 투자를 유치했다고 10일 밝혔다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/business/12231262",
-      "resolvedUrl": null,
-      "fundingAmount": "약 1700억 원",
-      "fundingStage": "시리즈C",
-      "eventType": "투자유치",
-      "industry": "로봇",
-      "score": 78
+      "score": 80
     },
     {
       "id": "e3563cac67f5a620",
@@ -75,7 +40,7 @@
       "url": "https://www.ajunews.com/view/20261211144634036",
       "resolvedUrl": null,
       "eventType": "투자유치",
-      "score": 77
+      "score": 75
     },
     {
       "id": "7b4de68c4225ddfe",
@@ -91,23 +56,64 @@
       "fundingStage": "시리즈B",
       "eventType": "투자유치",
       "industry": "AI",
-      "score": 74
+      "score": 72
     },
     {
-      "id": "0e6b9183c9af0b85",
-      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-      "title": "라프디, 엔비디아 인셉션 선정…인플루언서 매칭 AI 고도화",
-      "publishedAt": "2026-12-10",
-      "summary": "라프디는 올해 중소벤처기업부의 창업도약패키지와 신용보증기금의 스타트업 네스트 19기에 선정됐다.",
+      "id": "e9d8e51bdb62aa50",
+      "category": "VC / AC",
+      "title": "부산은행, '썸 인큐베이터 11기 데모데이'...스타트업 성장 성과 공유",
+      "publishedAt": "2026-12-11",
+      "summary": "부산은행은 앞으로 센텀스타트업금융센터의 스타트업 전담 금융지원 체계와 썸 인큐베이터를 연계해 유망 기업 발굴부터 육성, 투자유치, 금융지원까지 성장 단계별 지원을 강화할 방침이다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612111014588458",
+      "resolvedUrl": null,
+      "eventType": "투자유치",
+      "score": 71
+    },
+    {
+      "id": "bf94dfebee96ef86",
+      "category": "TIPS / LIPS",
+      "title": "보육 넘어 직접투자까지…씨엔티테크, 청창사 운영평가 '전국 1위'",
+      "publishedAt": "2026-12-13",
+      "summary": "이를 바탕으로 입교기업에 직접투자와 팁스 연계, VC(벤처캐피탈)와의 네트워킹, 후속투자 유치, 대기업과의 사업 협력을 연결하고 있다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
       "source": "머니투데이",
-      "url": "https://www.mt.co.kr/future/2026/12/10/2026121014235762259",
+      "url": "https://www.mt.co.kr/future/2026/12/13/2026121118020974355",
       "resolvedUrl": null,
-      "company": "라프디",
-      "eventType": "선정",
+      "fundingStage": "후속투자",
+      "eventType": "투자유치",
+      "score": 64
+    },
+    {
+      "id": "a937c6ff87a9e911",
+      "category": "VC / AC",
+      "title": "더벤처스, 중기부 장관 표창…AI로 투자 검토 하루 만에",
+      "publishedAt": "2026-12-11",
+      "summary": "2월에는 글로벌 빅테크 3곳과 파트너십을 맺어 초기 기업에 거대언어모델(LLM) 크레디트를 지원했고, '모두의 창업' 프로젝트에는 1·2기 연속 운영기관으로 참여했다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "블로터",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681184",
+      "resolvedUrl": null,
       "industry": "AI",
-      "score": 69
+      "score": 64
+    },
+    {
+      "id": "a93fdb8d7e54da55",
+      "category": "TIPS / LIPS",
+      "title": "투자·보육 결합한 씨엔티테크, 청년창업사관학교 운영평가 1위",
+      "publishedAt": "2026-12-11",
+      "summary": "그해 경기북부 청년창업사관학교 보육기업 중 12개사를 팁스(TIPS)에 추천해 모두 선정됐으며, 보육기업에 대한 누적 직접투자액은 26억원을 기록했다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612111058130958",
+      "resolvedUrl": null,
+      "eventType": "TIPS·LIPS 선정",
+      "score": 62
     },
     {
       "id": "d268da1ca6c920ce",
@@ -120,7 +126,50 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261211069600051",
       "resolvedUrl": null,
-      "score": 61
+      "score": 59
+    },
+    {
+      "id": "5c32b18a7d07377d",
+      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
+      "title": "언커먼랩, 신용보증기금 ‘퍼스트펭귄’ 기업 선정…스마트항만 사업 확대 추진",
+      "publishedAt": "2026-12-11",
+      "summary": "언커먼랩은 제8회 B-스타트업챌린지에서 445개 참가 기업 가운데 은상을 수상했다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "세계일보",
+      "url": "https://www.segye.com/newsView/20261211510474",
+      "resolvedUrl": null,
+      "company": "언커먼랩",
+      "eventType": "선정",
+      "score": 59
+    },
+    {
+      "id": "628352f9a157f088",
+      "category": "VC / AC",
+      "title": "‘연환산 매출 14배’ 평가받은 美 메카, SBVA 투자로 韓 로봇 생태계 접점 넓힐까",
+      "publishedAt": "2026-12-11",
+      "summary": "SBVA가 1월 밝힌 2025년 실적을 보면 17곳에 1,267억 원을 투자했으며, 이 가운데 로봇 분야 비중은 27%에 달했다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "스타트업투데이",
+      "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53672",
+      "resolvedUrl": null,
+      "industry": "로봇",
+      "score": 59
+    },
+    {
+      "id": "a237421e8e7084b1",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "AI 도입하고 채용 늘린 스타트업, 어떤 인재를 뽑나",
+      "publishedAt": "2026-12-11",
+      "summary": "구글 검색에서 바이라인네트워크 선호 AI 도입하고 채용 늘린 스타트업, 어떤 인재를 뽑나 AI를 도입하면서 오히려 채용을 늘리는 스타트업들이 있다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "바이라인네트워크",
+      "url": "https://byline.network/2026/12/3984028430284/",
+      "resolvedUrl": null,
+      "industry": "AI",
+      "score": 54
     },
     {
       "id": "6d7286f709ac4b26",
@@ -134,34 +183,7 @@
       "url": "https://www.ajunews.com/view/20261211093046058",
       "resolvedUrl": null,
       "industry": "핀테크",
-      "score": 55
-    },
-    {
-      "id": "2a104ad8723f2bb2",
-      "category": "스타트업 / 벤처기업 / 초기창업",
-      "title": "네팔 빙하 관측 나선 K-스타트업, 연구·협력 함께할 파트너 모집",
-      "publishedAt": "2026-12-10",
-      "summary": "건설·재난 현장의 지형 변화를 드론과 디지털 트윈으로 관측하는 엔젤스윙 이 네팔 빙하와 주변 지형을 함께 관측할 협력 파트너를 모집한다고 10일 밝혔다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "머니투데이",
-      "url": "https://www.mt.co.kr/future/2026/12/10/2026121011142174486",
-      "resolvedUrl": null,
-      "eventType": "모집",
-      "score": 45
-    },
-    {
-      "id": "cedf4e35776d1c67",
-      "category": "스타트업 / 벤처기업 / 초기창업",
-      "title": "APEC 스타트업 100여곳, 국내외 대기업과 기술·투자 협력 모색",
-      "publishedAt": "2026-12-10",
-      "summary": "미국 한인 창업가 네트워크인 UKF도 국내외 한인 창업가와 투자자 등 100여명이 참석한 행사에서 현지 시장 개척 경험과 성장 사례를 공유했다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210041300030",
-      "resolvedUrl": null,
-      "score": 42
+      "score": 53
     },
     {
       "id": "968ffce335d278e6",
@@ -176,21 +198,20 @@
       "resolvedUrl": null,
       "fundingAmount": "$320M",
       "eventType": "투자유치",
-      "score": 52
+      "score": 50
     },
     {
-      "id": "f1e00f7476b7b7f1",
+      "id": "4ec43908bb683a8f",
       "category": "해외 VC",
-      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
       "publishedAt": "2026-12-11",
       "summary": null,
       "summarySource": "unavailable",
       "summaryType": "unavailable",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
       "resolvedUrl": null,
-      "industry": "AI",
-      "score": 39
+      "score": 33
     }
   ]
 }
