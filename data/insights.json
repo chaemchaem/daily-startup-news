@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T00:11:38.453Z",
-  "latestDate": "2026-12-13",
+  "generatedAt": "2026-12-14T00:11:25.695Z",
+  "latestDate": "2026-12-14",
   "weekly": {
-    "from": "2026-12-07",
-    "to": "2026-12-13",
+    "from": "2026-12-08",
+    "to": "2026-12-14",
     "briefingDays": 7,
-    "articleCount": 63,
+    "articleCount": 62,
     "domesticCount": 55,
-    "overseasCount": 8,
+    "overseasCount": 7,
     "dealCount": 8,
     "disclosedKrwDealCount": 1,
     "disclosedKrwTotalEok": 80,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 26
-      },
-      {
-        "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 12
+        "count": 27
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 8
+        "count": 10
       },
       {
-        "label": "해외 VC",
-        "count": 8
+        "label": "스타트업 / 벤처기업 / 초기창업",
+        "count": 9
       },
       {
         "label": "TIPS / LIPS",
         "count": 8
+      },
+      {
+        "label": "해외 VC",
+        "count": 7
       },
       {
         "label": "세컨더리 / 구주매각",
@@ -41,19 +41,19 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 25
+        "count": 26
       },
       {
         "label": "실증·PoC",
-        "count": 6
-      },
-      {
-        "label": "선정",
         "count": 5
       },
       {
         "label": "TIPS·LIPS 선정",
         "count": 5
+      },
+      {
+        "label": "선정",
+        "count": 4
       },
       {
         "label": "펀드결성",
@@ -62,12 +62,16 @@
       {
         "label": "모집",
         "count": 2
+      },
+      {
+        "label": "지원사업",
+        "count": 1
       }
     ],
     "byIndustry": [
       {
         "label": "AI",
-        "count": 18
+        "count": 17
       },
       {
         "label": "로봇",
@@ -76,10 +80,6 @@
       {
         "label": "바이오·헬스케어",
         "count": 2
-      },
-      {
-        "label": "우주항공",
-        "count": 1
       },
       {
         "label": "핀테크",
@@ -107,19 +107,15 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 10
-      },
-      {
-        "label": "TechCrunch",
-        "count": 8
+        "count": 12
       },
       {
         "label": "머니투데이",
-        "count": 7
+        "count": 8
       },
       {
-        "label": "파이낸셜뉴스",
-        "count": 6
+        "label": "TechCrunch",
+        "count": 7
       },
       {
         "label": "아주경제",
@@ -130,20 +126,19 @@
         "count": 5
       },
       {
+        "label": "파이낸셜뉴스",
+        "count": 5
+      },
+      {
         "label": "스타트업투데이",
         "count": 4
       },
       {
-        "label": "뉴시스",
+        "label": "아시아경제",
         "count": 3
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-07",
-        "total": 12,
-        "overseas": 1
-      },
       {
         "date": "2026-12-08",
         "total": 15,
@@ -173,6 +168,11 @@
         "date": "2026-12-13",
         "total": 14,
         "overseas": 2
+      },
+      {
+        "date": "2026-12-14",
+        "total": 8,
+        "overseas": 0
       }
     ],
     "deals": [
@@ -266,25 +266,25 @@
       }
     ],
     "previous": {
-      "articleCount": 69,
+      "articleCount": 73,
       "dealCount": 16,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-11-14",
-    "to": "2026-12-13",
+    "from": "2026-11-15",
+    "to": "2026-12-14",
     "briefingDays": 30,
-    "articleCount": 285,
-    "domesticCount": 257,
+    "articleCount": 284,
+    "domesticCount": 256,
     "overseasCount": 28,
-    "dealCount": 52,
+    "dealCount": 51,
     "disclosedKrwDealCount": 16,
     "disclosedKrwTotalEok": 5927,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 107
+        "count": 110
       },
       {
         "label": "TIPS / LIPS",
@@ -292,11 +292,11 @@
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 44
+        "count": 42
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 42
+        "count": 40
       },
       {
         "label": "해외 VC",
@@ -310,26 +310,26 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 139
-      },
-      {
-        "label": "선정",
-        "count": 25
+        "count": 141
       },
       {
         "label": "TIPS·LIPS 선정",
         "count": 24
       },
       {
+        "label": "선정",
+        "count": 23
+      },
+      {
         "label": "실증·PoC",
         "count": 15
       },
       {
-        "label": "모집",
-        "count": 10
+        "label": "지원사업",
+        "count": 11
       },
       {
-        "label": "지원사업",
+        "label": "모집",
         "count": 10
       },
       {
@@ -338,7 +338,7 @@
       },
       {
         "label": "협약",
-        "count": 7
+        "count": 6
       },
       {
         "label": "세컨더리",
@@ -348,11 +348,11 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 85
+        "count": 86
       },
       {
         "label": "바이오·헬스케어",
-        "count": 16
+        "count": 15
       },
       {
         "label": "로봇",
@@ -393,10 +393,6 @@
         "count": 2
       },
       {
-        "label": "시리즈C",
-        "count": 2
-      },
-      {
         "label": "프리시리즈A",
         "count": 2
       },
@@ -407,6 +403,10 @@
       {
         "label": "seed",
         "count": 2
+      },
+      {
+        "label": "시리즈C",
+        "count": 1
       },
       {
         "label": "시리즈D",
@@ -432,11 +432,11 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 49
+        "count": 52
       },
       {
         "label": "머니투데이",
-        "count": 30
+        "count": 31
       },
       {
         "label": "TechCrunch",
@@ -444,31 +444,26 @@
       },
       {
         "label": "스타트업투데이",
-        "count": 20
-      },
-      {
-        "label": "연합뉴스",
-        "count": 18
-      },
-      {
-        "label": "파이낸셜뉴스",
-        "count": 18
+        "count": 19
       },
       {
         "label": "아주경제",
+        "count": 18
+      },
+      {
+        "label": "연합뉴스",
+        "count": 17
+      },
+      {
+        "label": "파이낸셜뉴스",
         "count": 17
       },
       {
         "label": "아시아경제",
-        "count": 14
+        "count": 13
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-14",
-        "total": 15,
-        "overseas": 0
-      },
       {
         "date": "2026-11-15",
         "total": 12,
@@ -613,6 +608,11 @@
         "date": "2026-12-13",
         "total": 14,
         "overseas": 2
+      },
+      {
+        "date": "2026-12-14",
+        "total": 8,
+        "overseas": 0
       }
     ],
     "deals": [
@@ -838,8 +838,8 @@
       }
     ],
     "previous": {
-      "articleCount": 272,
-      "dealCount": 51,
+      "articleCount": 271,
+      "dealCount": 50,
       "briefingDays": 30
     }
   }
