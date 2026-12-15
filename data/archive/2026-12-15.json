@@ -1,17 +1,17 @@
 {
   "generatedAt": "2026-12-15T09:00:00+09:00",
-  "collectedAt": "2026-12-15T09:11:36+09:00",
+  "collectedAt": "2026-12-16T04:29:12+09:00",
   "range": {
     "from": "2026-12-13T09:00:00+09:00",
     "to": "2026-12-15T09:00:00+09:00"
   },
-  "totalCount": 13,
+  "totalCount": 12,
   "categoryCounts": {
     "VC / AC": 5,
-    "TIPS / LIPS": 3,
-    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 2,
+    "TIPS / LIPS": 2,
+    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 3,
     "스타트업 / 벤처기업 / 초기창업": 0,
-    "세컨더리 / 구주매각": 1,
+    "세컨더리 / 구주매각": 0,
     "해외 VC": 2
   },
   "items": [
@@ -128,20 +128,6 @@
       "score": 75
     },
     {
-      "id": "11fcde679b08f553",
-      "category": "TIPS / LIPS",
-      "title": "음압 피부 패치 '미메틱스', 스케일업 팁스 선정…40억 자금 확보",
-      "publishedAt": "2026-12-15",
-      "summary": "미메틱스는 정부지원금 30억 원과 민간부담금 10억 원을 합친 총 40억 원을 유효성분 담지형 음압 피부 패치의 상용화 기술 개발에 투입한다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/15/269670/",
-      "resolvedUrl": null,
-      "eventType": "TIPS·LIPS 선정",
-      "score": 74
-    },
-    {
       "id": "f8bc937dd19cce3a",
       "category": "VC / AC",
       "title": "왓챠 품은 키노라이츠, 카카오벤처스 등으로부터 시리즈B 투자 유치",
@@ -204,18 +190,18 @@
       "score": 62
     },
     {
-      "id": "e8e3474d22195614",
-      "category": "세컨더리 / 구주매각",
-      "title": "모태펀드도 초기기업 투자 위축…청산 지연에 2조원 넘게 묶여",
-      "publishedAt": "2026-12-15",
-      "summary": "아울러 펀드 운용사 선정 시 창업초기 분야의 특성을 반영한 평가체계를 도입하고 초기기업 투자 목표와 실적에 따른 운용사 우대 조치도 확대한다.",
+      "id": "7a5aaecbce764151",
+      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
+      "title": "[위클리 인텔리전스 #33] 컴업 2026과 정책 발표가 겹친 주, 스타트업 투자는 7건…블루 오리진 100억 달러",
+      "publishedAt": "2026-12-13",
+      "summary": "우승 상금은 3억 원에서 5억 원으로 올랐고, 수상 20개 팀 모두 초기창업패키지 등 지원사업 우선선정 대상이 됐다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214153900030",
+      "source": "와우테일",
+      "url": "https://wowtale.net/2026/12/13/269512/",
       "resolvedUrl": null,
       "eventType": "선정",
-      "score": 57
+      "score": 58
     }
   ]
 }
