@@ -1,35 +1,66 @@
 {
-  "generatedAt": "2026-12-15T09:00:00+09:00",
-  "collectedAt": "2026-12-16T04:29:12+09:00",
+  "generatedAt": "2026-12-16T09:00:00+09:00",
+  "collectedAt": "2026-12-16T09:11:37+09:00",
   "range": {
-    "from": "2026-12-13T09:00:00+09:00",
-    "to": "2026-12-15T09:00:00+09:00"
+    "from": "2026-12-14T09:00:00+09:00",
+    "to": "2026-12-16T09:00:00+09:00"
   },
-  "totalCount": 12,
+  "totalCount": 14,
   "categoryCounts": {
     "VC / AC": 5,
-    "TIPS / LIPS": 2,
-    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 3,
-    "스타트업 / 벤처기업 / 초기창업": 0,
+    "TIPS / LIPS": 4,
+    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 1,
+    "스타트업 / 벤처기업 / 초기창업": 2,
     "세컨더리 / 구주매각": 0,
     "해외 VC": 2
   },
   "items": [
     {
-      "id": "194ca4145f2ea045",
-      "category": "VC / AC",
-      "title": "국제물류 AI '올리브랩스', 카카오벤처스·베이스벤처스 시드 투자유치",
+      "id": "d5c779fd5177e23b",
+      "category": "TIPS / LIPS",
+      "title": "엘에스바이오, 프리A 1차 투자유치 완료…'화깨수' 유통·혈당 제품 확대",
       "publishedAt": "2026-12-15",
-      "summary": "올리브랩스는 이번 투자유치를 계기로 올리브의 업무 수행 범위를 국제물류 운영 전반으로 확대하고 기술 고도화에 속도를 낼 계획이다.",
+      "summary": "엘에스바이오 (LSBio)는 젠엑시스와 씨엔티테크가 공동 운용하는 투자조합으로부터 프리시리즈A 1차 투자유치를 완료했다고 15일 밝혔다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/future/2026/12/15/2026121510461321767",
+      "resolvedUrl": null,
+      "company": "엘에스바이오",
+      "fundingStage": "프리A",
+      "eventType": "투자유치",
+      "industry": "바이오·헬스케어",
+      "score": 90
+    },
+    {
+      "id": "63c567a7844396d6",
+      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
+      "title": "신용한 지사, 기술 실증부터 사업 확장까지...창업기업 성장 단계별 해법 찾는다",
+      "publishedAt": "2026-12-15",
+      "summary": "도는 추진단을 중심으로 중소벤처기업부의 창업도시 조성 프로젝트 공모 선정에 역량을 모아 지역 창업기업의 투자 유치와 성장 기반을 강화할 계획이다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "아주경제",
+      "url": "https://www.ajunews.com/view/20261215161039872",
+      "resolvedUrl": null,
+      "company": "지사",
+      "eventType": "실증·PoC",
+      "score": 90
+    },
+    {
+      "id": "6b19ebd3e091c4f8",
+      "category": "TIPS / LIPS",
+      "title": "소프트먼트, 데일리파트너스서 시리즈A브릿지 투자유치",
+      "publishedAt": "2026-12-16",
+      "summary": "소프트먼트는 앞서 스파크랩, CJ인베스트먼트, 마그나인베스트먼트, 효성벤처스 등으로부터 투자를 유치했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
       "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/15/269676/",
+      "url": "https://wowtale.net/2026/12/16/269752/",
       "resolvedUrl": null,
-      "company": "올리브랩스",
-      "fundingStage": "시드 투자",
+      "company": "소프트먼트",
+      "fundingStage": "시리즈A",
       "eventType": "투자유치",
-      "industry": "AI",
       "score": 88
     },
     {
@@ -47,7 +78,23 @@
       "fundingAmount": "200억 원",
       "fundingStage": "시리즈D",
       "eventType": "투자유치",
-      "score": 85
+      "score": 83
+    },
+    {
+      "id": "7a4144baf00d4542",
+      "category": "VC / AC",
+      "title": "산업안전 피지컬 AI '슈어포인트', 엑스플로인베스트먼트로부터 시리즈A 투자유치",
+      "publishedAt": "2026-12-16",
+      "summary": "슈어포인트는 이번 시리즈A 투자금을 하드웨어 전문 인력 확보와 기술 고도화에 투입할 예정이다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "와우테일",
+      "url": "https://wowtale.net/2026/12/16/269742/",
+      "resolvedUrl": null,
+      "fundingStage": "시리즈A",
+      "eventType": "투자유치",
+      "industry": "AI",
+      "score": 82
     },
     {
       "id": "087572f73069015a",
@@ -63,21 +110,7 @@
       "company": "메디맵바이오",
       "eventType": "TIPS·LIPS 선정",
       "industry": "바이오·헬스케어",
-      "score": 80
-    },
-    {
-      "id": "66356a09c70c305e",
-      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-      "title": "중진공, 국내 VC·해외 전문가 연결…K-스타트업 글로벌 진출 지원",
-      "publishedAt": "2026-12-13",
-      "summary": "국내 스타트업의 글로벌 투자유치 역량을 강화하고 해외 현지 전문가와의 네트워크 구축을 지원하기 위해 마련됐다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "머니투데이",
-      "url": "https://www.mt.co.kr/future/2026/12/13/2026121311073841698",
-      "resolvedUrl": null,
-      "eventType": "지원사업",
-      "score": 80
+      "score": 78
     },
     {
       "id": "7486dffb3b1cd003",
@@ -94,7 +127,7 @@
       "fundingStage": "프리시리즈A",
       "eventType": "투자유치",
       "industry": "바이오·헬스케어",
-      "score": 79
+      "score": 77
     },
     {
       "id": "64476707d48843a9",
@@ -111,36 +144,56 @@
       "fundingAmount": "200억 원",
       "fundingStage": "시리즈B",
       "eventType": "투자유치",
-      "score": 77
-    },
-    {
-      "id": "045934efc94276fd",
-      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-      "title": "중기부, 오픈이노베이션 지원 6배 확대…내년 3대 메가프로젝트 연계",
-      "publishedAt": "2026-12-14",
-      "summary": "민관협력 오픈이노베이션 지원사업은 대·중견기업, 공공기관 등 수요기업과 창업기업 간 협업에 기업당 최대 1억4000만원을 지원하는 사업이다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261214000264",
-      "resolvedUrl": null,
-      "eventType": "지원사업",
       "score": 75
     },
     {
-      "id": "f8bc937dd19cce3a",
+      "id": "15343b993fec79e7",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "코트라, 어플라이드 벤처스와 스타트업 글로벌 진출 지원",
+      "publishedAt": "2026-12-16",
+      "summary": "모집은 반도체 제조 기술과 에너지 효율 컴퓨팅, 반도체 관련 인공지능(AI) 및 생성형 AI 응용 등 첨단 분야 기술을 보유한 국내 혁신기업을 대상으로 진행됐다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026121607535648375",
+      "resolvedUrl": null,
+      "company": "코트라",
+      "eventType": "지원사업",
+      "score": 74
+    },
+    {
+      "id": "c0cc4131bc82940f",
       "category": "VC / AC",
-      "title": "왓챠 품은 키노라이츠, 카카오벤처스 등으로부터 시리즈B 투자 유치",
-      "publishedAt": "2026-12-14",
-      "summary": "콘텐츠 데이터 플랫폼 키노라이츠가 시리즈B 투자 유치와 함께 토종 온라인동영상서비스(OTT) ‘왓챠’ 인수를 최종 마무리했다.",
+      "title": "AI가 복잡한 국제물류도 척척…올리브랩스, 시드투자 유치",
+      "publishedAt": "2026-12-15",
+      "summary": "이메일과 문서를 분석해 복잡한 국제물류 포워딩 업무를 직접 처리하는 AI 스타트업 올리브랩스(OliveLabs)가 카카오벤처스와 베이스벤처스로부터 시드 투자를 유치했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/it/12233617",
+      "url": "https://www.mk.co.kr/news/it/12234431",
       "resolvedUrl": null,
-      "fundingStage": "시리즈B",
+      "company": "올리브랩스",
+      "fundingStage": "시드투자",
       "eventType": "투자유치",
-      "score": 72
+      "industry": "AI",
+      "score": 74
+    },
+    {
+      "id": "3ae4643f8d9f0cdc",
+      "category": "해외 VC",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "publishedAt": "2026-12-15",
+      "summary": "Freebuff raised $15M.",
+      "summarySource": "structured_overseas",
+      "summaryType": "structured_overseas",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "resolvedUrl": null,
+      "company": "Freebuff",
+      "fundingAmount": "$15M",
+      "eventType": "투자유치",
+      "industry": "AI",
+      "score": 68
     },
     {
       "id": "6bb497c47dedaf13",
@@ -156,25 +209,7 @@
       "company": "ClickHouse",
       "fundingAmount": "$500M",
       "eventType": "투자유치",
-      "score": 69
-    },
-    {
-      "id": "8a744bdd087a3d3a",
-      "category": "해외 VC",
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "publishedAt": "2026-12-15",
-      "summary": "The company just raised an $8.2 million seed round to pull heat off AI computing chips with diamond.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "resolvedUrl": null,
-      "company": "Kara",
-      "fundingAmount": "$8.2M",
-      "fundingStage": "seed",
-      "eventType": "투자유치",
-      "industry": "AI",
-      "score": 65
+      "score": 67
     },
     {
       "id": "3151eb6faf1a80df",
@@ -187,21 +222,22 @@
       "source": "파이낸셜뉴스",
       "url": "https://www.fnnews.com/news/202612141032250795",
       "resolvedUrl": null,
-      "score": 62
+      "score": 60
     },
     {
-      "id": "7a5aaecbce764151",
-      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-      "title": "[위클리 인텔리전스 #33] 컴업 2026과 정책 발표가 겹친 주, 스타트업 투자는 7건…블루 오리진 100억 달러",
-      "publishedAt": "2026-12-13",
-      "summary": "우승 상금은 3억 원에서 5억 원으로 올랐고, 수상 20개 팀 모두 초기창업패키지 등 지원사업 우선선정 대상이 됐다.",
+      "id": "b99fe5ca450f8775",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "\"스타트업 지원사업 알려줘\"…'모두의AI' 응답은?",
+      "publishedAt": "2026-12-15",
+      "summary": "이 관계자는 이날 모두아이에 '콘텐츠 제작을 지원받을 수 있는 지원사업에 대해 당사 규모 및 상황, 포지션별로 정리해주세요'를 주문했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/13/269512/",
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261215_0003909498",
       "resolvedUrl": null,
-      "eventType": "선정",
-      "score": 58
+      "eventType": "지원사업",
+      "industry": "AI",
+      "score": 55
     }
   ]
 }
