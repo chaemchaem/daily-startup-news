@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T00:11:36.175Z",
-  "latestDate": "2026-12-20",
+  "generatedAt": "2026-12-21T00:11:36.463Z",
+  "latestDate": "2026-12-21",
   "weekly": {
-    "from": "2026-12-14",
-    "to": "2026-12-20",
+    "from": "2026-12-15",
+    "to": "2026-12-21",
     "briefingDays": 7,
-    "articleCount": 66,
-    "domesticCount": 61,
+    "articleCount": 67,
+    "domesticCount": 62,
     "overseasCount": 5,
-    "dealCount": 15,
-    "disclosedKrwDealCount": 5,
-    "disclosedKrwTotalEok": 2242,
+    "dealCount": 17,
+    "disclosedKrwDealCount": 6,
+    "disclosedKrwTotalEok": 2445,
     "byCategory": [
       {
         "label": "VC / AC",
@@ -22,12 +22,12 @@
         "count": 12
       },
       {
-        "label": "TIPS / LIPS",
+        "label": "스타트업 / 벤처기업 / 초기창업",
         "count": 12
       },
       {
-        "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 11
+        "label": "TIPS / LIPS",
+        "count": 12
       },
       {
         "label": "해외 VC",
@@ -37,11 +37,11 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 35
+        "count": 36
       },
       {
         "label": "지원사업",
-        "count": 7
+        "count": 8
       },
       {
         "label": "선정",
@@ -49,7 +49,7 @@
       },
       {
         "label": "실증·PoC",
-        "count": 4
+        "count": 3
       },
       {
         "label": "협약",
@@ -57,7 +57,7 @@
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 2
+        "count": 3
       },
       {
         "label": "펀드결성",
@@ -67,14 +67,18 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 19
+        "count": 17
       },
       {
         "label": "바이오·헬스케어",
-        "count": 4
+        "count": 5
       },
       {
         "label": "농식품",
+        "count": 1
+      },
+      {
+        "label": "로봇",
         "count": 1
       },
       {
@@ -89,7 +93,7 @@
     "byStage": [
       {
         "label": "시리즈A",
-        "count": 3
+        "count": 4
       },
       {
         "label": "시드 투자",
@@ -131,7 +135,11 @@
       },
       {
         "label": "머니투데이",
-        "count": 8
+        "count": 9
+      },
+      {
+        "label": "파이낸셜뉴스",
+        "count": 6
       },
       {
         "label": "TechCrunch",
@@ -152,18 +160,9 @@
       {
         "label": "연합뉴스",
         "count": 4
-      },
-      {
-        "label": "파이낸셜뉴스",
-        "count": 4
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-14",
-        "total": 8,
-        "overseas": 0
-      },
       {
         "date": "2026-12-15",
         "total": 12,
@@ -193,9 +192,36 @@
         "date": "2026-12-20",
         "total": 12,
         "overseas": 0
+      },
+      {
+        "date": "2026-12-21",
+        "total": 9,
+        "overseas": 0
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-21",
+        "company": "에니아이",
+        "fundingAmount": "약 203억 원",
+        "fundingStage": "시리즈A",
+        "industry": "로봇",
+        "overseas": false,
+        "title": "조리로봇 에니아이, 1500만 달러 시리즈A 투자유치…DI로보틱스 설립",
+        "url": "https://wowtale.net/2026/12/21/269972/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-20",
+        "company": "경북",
+        "fundingAmount": "12조9656억 원",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": false,
+        "title": "경북, 올해 투자유치 12조9656억원…대형 투자사업 착공·준공 본격화",
+        "url": "https://www.ajunews.com/view/20261220005059569",
+        "source": "아주경제"
+      },
       {
         "date": "2026-12-18",
         "company": "Crux",
@@ -363,25 +389,25 @@
       }
     ],
     "previous": {
-      "articleCount": 63,
+      "articleCount": 62,
       "dealCount": 8,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-11-21",
-    "to": "2026-12-20",
+    "from": "2026-11-22",
+    "to": "2026-12-21",
     "briefingDays": 30,
-    "articleCount": 283,
-    "domesticCount": 258,
-    "overseasCount": 25,
+    "articleCount": 281,
+    "domesticCount": 257,
+    "overseasCount": 24,
     "dealCount": 50,
-    "disclosedKrwDealCount": 14,
-    "disclosedKrwTotalEok": 7057,
+    "disclosedKrwDealCount": 15,
+    "disclosedKrwTotalEok": 7260,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 109
+        "count": 110
       },
       {
         "label": "TIPS / LIPS",
@@ -389,15 +415,15 @@
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 44
+        "count": 43
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 40
+        "count": 39
       },
       {
         "label": "해외 VC",
-        "count": 25
+        "count": 24
       },
       {
         "label": "세컨더리 / 구주매각",
@@ -415,7 +441,7 @@
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 23
+        "count": 24
       },
       {
         "label": "실증·PoC",
@@ -423,19 +449,19 @@
       },
       {
         "label": "지원사업",
-        "count": 14
+        "count": 15
       },
       {
         "label": "모집",
-        "count": 7
-      },
-      {
-        "label": "협약",
-        "count": 7
+        "count": 6
       },
       {
         "label": "펀드결성",
         "count": 6
+      },
+      {
+        "label": "협약",
+        "count": 5
       },
       {
         "label": "세컨더리",
@@ -445,15 +471,15 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 73
+        "count": 72
       },
       {
         "label": "바이오·헬스케어",
-        "count": 18
+        "count": 19
       },
       {
         "label": "로봇",
-        "count": 8
+        "count": 9
       },
       {
         "label": "핀테크",
@@ -482,12 +508,12 @@
         "count": 7
       },
       {
-        "label": "시리즈B",
-        "count": 5
+        "label": "시리즈A",
+        "count": 4
       },
       {
-        "label": "시리즈A",
-        "count": 3
+        "label": "시리즈B",
+        "count": 4
       },
       {
         "label": "프리시리즈A",
@@ -525,31 +551,31 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 54
+        "count": 56
       },
       {
         "label": "머니투데이",
-        "count": 32
+        "count": 34
       },
       {
         "label": "TechCrunch",
-        "count": 22
-      },
-      {
-        "label": "스타트업투데이",
         "count": 21
       },
       {
         "label": "아주경제",
+        "count": 20
+      },
+      {
+        "label": "파이낸셜뉴스",
+        "count": 20
+      },
+      {
+        "label": "스타트업투데이",
         "count": 19
       },
       {
         "label": "연합뉴스",
-        "count": 18
-      },
-      {
-        "label": "파이낸셜뉴스",
-        "count": 18
+        "count": 17
       },
       {
         "label": "아시아경제",
@@ -557,11 +583,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-21",
-        "total": 14,
-        "overseas": 1
-      },
       {
         "date": "2026-11-22",
         "total": 12,
@@ -706,9 +727,36 @@
         "date": "2026-12-20",
         "total": 12,
         "overseas": 0
+      },
+      {
+        "date": "2026-12-21",
+        "total": 9,
+        "overseas": 0
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-21",
+        "company": "에니아이",
+        "fundingAmount": "약 203억 원",
+        "fundingStage": "시리즈A",
+        "industry": "로봇",
+        "overseas": false,
+        "title": "조리로봇 에니아이, 1500만 달러 시리즈A 투자유치…DI로보틱스 설립",
+        "url": "https://wowtale.net/2026/12/21/269972/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-20",
+        "company": "경북",
+        "fundingAmount": "12조9656억 원",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": false,
+        "title": "경북, 올해 투자유치 12조9656억원…대형 투자사업 착공·준공 본격화",
+        "url": "https://www.ajunews.com/view/20261220005059569",
+        "source": "아주경제"
+      },
       {
         "date": "2026-12-18",
         "company": "Crux",
@@ -906,33 +954,11 @@
         "title": "월드 메카닉스, 3,000만달러 프리시드 투자유치…피지컬 AI의 블랙박스 연다",
         "url": "https://wowtale.net/2026/12/10/269412/",
         "source": "와우테일"
-      },
-      {
-        "date": "2026-12-10",
-        "company": "Amazon",
-        "fundingAmount": "$41M",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": true,
-        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-        "source": "TechCrunch"
-      },
-      {
-        "date": "2026-12-09",
-        "company": "Mecka",
-        "fundingAmount": "$126M",
-        "fundingStage": null,
-        "industry": "로봇",
-        "overseas": true,
-        "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-        "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-        "source": "TechCrunch"
       }
     ],
     "previous": {
-      "articleCount": 284,
-      "dealCount": 57,
+      "articleCount": 288,
+      "dealCount": 56,
       "briefingDays": 30
     }
   }
