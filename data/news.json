@@ -1,38 +1,20 @@
 {
-  "generatedAt": "2026-12-22T09:00:00+09:00",
-  "collectedAt": "2026-12-22T09:11:58+09:00",
+  "generatedAt": "2026-12-23T09:00:00+09:00",
+  "collectedAt": "2026-12-23T09:12:02+09:00",
   "range": {
-    "from": "2026-12-20T09:00:00+09:00",
-    "to": "2026-12-22T09:00:00+09:00"
+    "from": "2026-12-21T09:00:00+09:00",
+    "to": "2026-12-23T09:00:00+09:00"
   },
-  "totalCount": 9,
+  "totalCount": 12,
   "categoryCounts": {
     "VC / AC": 5,
     "TIPS / LIPS": 1,
     "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 1,
-    "스타트업 / 벤처기업 / 초기창업": 1,
+    "스타트업 / 벤처기업 / 초기창업": 3,
     "세컨더리 / 구주매각": 0,
-    "해외 VC": 1
+    "해외 VC": 2
   },
   "items": [
-    {
-      "id": "eff513931809d4d6",
-      "category": "VC / AC",
-      "title": "동물용 벡터백신 '바이오드', 34억 프리A 브릿지 투자유치",
-      "publishedAt": "2026-12-22",
-      "summary": "바이오드는 이번에 확보한 투자금을 주요 파이프라인 인허가 및 제품화, AI 기반 백신 R&D 고도화, 자체 연구·생산 인프라 구축, 글로벌 시장 진출 등에 집중 투입할 계획이다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/22/270028/",
-      "resolvedUrl": null,
-      "company": "바이오드",
-      "fundingAmount": "34억 원",
-      "fundingStage": "프리A",
-      "eventType": "투자유치",
-      "industry": "바이오·헬스케어",
-      "score": 88
-    },
     {
       "id": "ea10f87576fbf549",
       "category": "VC / AC",
@@ -48,25 +30,38 @@
       "fundingStage": "시리즈A",
       "eventType": "투자유치",
       "industry": "AI",
-      "score": 87
+      "score": 85
     },
     {
-      "id": "0187bdfd21e02b81",
+      "id": "1b4d24e8db5f7f67",
       "category": "VC / AC",
-      "title": "조리로봇 에니아이, 1500만 달러 시리즈A 투자유치…DI로보틱스 설립",
-      "publishedAt": "2026-12-21",
-      "summary": "에니아이는 DI동일로부터 약 1500만 달러(약 203억 원) 규모의 시리즈A 투자를 유치했다고 21일 밝혔다.",
+      "title": "AI 하네스 '파이' 개발사 에아렌딜, 2,500만 달러 시드 투자유치",
+      "publishedAt": "2026-12-22",
+      "summary": "이 하네스를 누구나 뜯어고칠 수 있게 공개해 온 회사가 대규모 투자를 받았다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
       "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/21/269972/",
+      "url": "https://wowtale.net/2026/12/22/270068/",
       "resolvedUrl": null,
-      "company": "에니아이",
-      "fundingAmount": "약 203억 원",
-      "fundingStage": "시리즈A",
+      "fundingStage": "시드 투자",
       "eventType": "투자유치",
-      "industry": "로봇",
-      "score": 85
+      "industry": "AI",
+      "score": 83
+    },
+    {
+      "id": "d3a692f317796903",
+      "category": "VC / AC",
+      "title": "피클, 국내외 VC로부터 누적 1000억 투자 유치...MAU 100만 돌파",
+      "publishedAt": "2026-12-22",
+      "summary": "이 알토스벤처스 (Altos Ventures) 및 국내외 투자사로부터 투자를 유치했다고 22일 밝혔다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "와우테일",
+      "url": "https://wowtale.net/2026/12/22/270064/",
+      "resolvedUrl": null,
+      "company": "피클",
+      "eventType": "투자유치",
+      "score": 82
     },
     {
       "id": "faa1a06564d13fc9",
@@ -80,7 +75,7 @@
       "url": "https://www.ajunews.com/view/20261221102029525",
       "resolvedUrl": null,
       "eventType": "투자유치",
-      "score": 81
+      "score": 79
     },
     {
       "id": "2e884b310491fb31",
@@ -96,22 +91,55 @@
       "company": "경과원",
       "fundingStage": "후속 투자",
       "eventType": "투자유치",
-      "score": 80
+      "score": 78
     },
     {
-      "id": "bf8c42af949a4e2b",
+      "id": "712219125f3ed4ba",
       "category": "VC / AC",
-      "title": "TS, 모빌리티 벤처 실증부터 투자유치까지…한국성장금융과 '맞손'",
+      "title": "에니아이, 1,500만 달러 시리즈 A 투자 유치∙∙∙DI동일과 로봇 양산 합작법인 설립",
       "publishedAt": "2026-12-21",
-      "summary": "TS 제 한국교통안전공단(TS)이 한국성장금융투자운용과 모빌리티 벤처기업의 기술 실증·사업화와 투자유치를 지원한다.",
+      "summary": "AI 조리로봇 기업 에니아이(대표 황건필)가 DI동일로부터 1,500만 달러(약 201억 원) 규모의 시리즈 A 투자를 유치했다고 21일 밝혔다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612211609374882",
+      "source": "스타트업투데이",
+      "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53723",
       "resolvedUrl": null,
-      "company": "TS",
+      "company": "에니아이",
+      "fundingAmount": "약 201억 원",
+      "fundingStage": "시리즈A",
       "eventType": "투자유치",
+      "industry": "로봇",
       "score": 76
+    },
+    {
+      "id": "aa3901d530846a02",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "지역 실증형 오픈이노베이션 ‘로그인로컬’, 7개 스타트업 IR 피칭 행사 개최",
+      "publishedAt": "2026-12-22",
+      "summary": "각 지역 창조경제혁신센터가 보유한 현장 네트워크로 과제를 도출하고 전국 단위 모집과 기관 간 협력을 결합했다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/business/12240212",
+      "resolvedUrl": null,
+      "eventType": "실증·PoC",
+      "score": 71
+    },
+    {
+      "id": "05ef9584a1e83e35",
+      "category": "해외 VC",
+      "title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
+      "publishedAt": "2026-12-22",
+      "summary": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "EU-Startups",
+      "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+      "resolvedUrl": null,
+      "company": "OASYS NOW",
+      "fundingAmount": "€3 million",
+      "eventType": "투자유치",
+      "score": 68
     },
     {
       "id": "e597e2257ffcf713",
@@ -124,7 +152,36 @@
       "source": "동아일보",
       "url": "https://www.donga.com/news/Society/article/all/20261221/135236262/1",
       "resolvedUrl": null,
-      "score": 69
+      "score": 67
+    },
+    {
+      "id": "84aa5eb27ed1ab4d",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "지역실증형 ‘로그인로컬’, 전국 7개 스타트업 오픈이노베이션 성과 공유",
+      "publishedAt": "2026-12-22",
+      "summary": "행사에는 6개 지역에서 약 3개월간 현장 실증을 수행한 스타트업 7개사가 참여해 기술 검증 과정과 성과, 향후 사업화 계획을 발표했다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612221423489492",
+      "resolvedUrl": null,
+      "eventType": "실증·PoC",
+      "score": 66
+    },
+    {
+      "id": "16f3acf7c869a4a7",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "씨엔티테크, 스타트업 CEO·투자심사역 교육프로그램 수강생 모집",
+      "publishedAt": "2026-12-22",
+      "summary": "22일 벤처업계에 따르면 양 기관은 내년 1월 5일까지 '스타트업 최고경영자(CEO) 및 투자심사역 과정 with CNTTECH' 14기 수강생을 모집한다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612220957358325",
+      "resolvedUrl": null,
+      "company": "씨엔티테크",
+      "eventType": "모집",
+      "score": 66
     },
     {
       "id": "713642a55a21d118",
@@ -139,20 +196,7 @@
       "resolvedUrl": null,
       "company": "TekSiC",
       "eventType": "투자유치",
-      "score": 67
-    },
-    {
-      "id": "ef8525c7d911a86a",
-      "category": "스타트업 / 벤처기업 / 초기창업",
-      "title": "[게시판] CJ제일제당, 스타트업 육성 프로그램 '프론티어랩스' 6기 시연회",
-      "publishedAt": "2026-12-21",
-      "summary": "jpg\" CJ제일제당은 최근 CJ인재원에서 스타트업 육성 프로그램 '프론티어랩스' 6기 시연회 열어 참여 기업 4곳과의 6개월간 사업 협력 성과를 공유했다고 21일 밝혔다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221025500030",
-      "resolvedUrl": null,
-      "score": 40
+      "score": 65
     }
   ]
 }

@@ -1,33 +1,33 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T00:11:58.166Z",
-  "latestDate": "2026-12-22",
+  "generatedAt": "2026-12-23T00:12:02.100Z",
+  "latestDate": "2026-12-23",
   "weekly": {
-    "from": "2026-12-16",
-    "to": "2026-12-22",
+    "from": "2026-12-17",
+    "to": "2026-12-23",
     "briefingDays": 7,
-    "articleCount": 69,
-    "domesticCount": 64,
+    "articleCount": 65,
+    "domesticCount": 60,
     "overseasCount": 5,
-    "dealCount": 18,
-    "disclosedKrwDealCount": 7,
-    "disclosedKrwTotalEok": 2479,
+    "dealCount": 15,
+    "disclosedKrwDealCount": 5,
+    "disclosedKrwTotalEok": 2079,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 28
+        "count": 27
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 13
+        "count": 14
       },
       {
         "label": "TIPS / LIPS",
-        "count": 13
+        "count": 10
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 10
+        "count": 9
       },
       {
         "label": "해외 VC",
@@ -37,11 +37,7 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 39
-      },
-      {
-        "label": "지원사업",
-        "count": 6
+        "count": 37
       },
       {
         "label": "선정",
@@ -49,7 +45,11 @@
       },
       {
         "label": "실증·PoC",
-        "count": 3
+        "count": 4
+      },
+      {
+        "label": "지원사업",
+        "count": 4
       },
       {
         "label": "협약",
@@ -57,7 +57,11 @@
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 3
+        "count": 2
+      },
+      {
+        "label": "모집",
+        "count": 1
       },
       {
         "label": "펀드결성",
@@ -67,18 +71,18 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 16
+        "count": 15
       },
       {
         "label": "바이오·헬스케어",
-        "count": 6
-      },
-      {
-        "label": "농식품",
-        "count": 1
+        "count": 4
       },
       {
         "label": "로봇",
+        "count": 2
+      },
+      {
+        "label": "농식품",
         "count": 1
       },
       {
@@ -93,7 +97,7 @@
     "byStage": [
       {
         "label": "시리즈A",
-        "count": 4
+        "count": 3
       },
       {
         "label": "프리A",
@@ -104,23 +108,15 @@
         "count": 2
       },
       {
+        "label": "브릿지 투자",
+        "count": 1
+      },
+      {
         "label": "시드 투자",
         "count": 1
       },
       {
         "label": "시드투자",
-        "count": 1
-      },
-      {
-        "label": "시리즈B",
-        "count": 1
-      },
-      {
-        "label": "시리즈D",
-        "count": 1
-      },
-      {
-        "label": "프리시리즈A",
         "count": 1
       },
       {
@@ -131,19 +127,19 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 16
+        "count": 15
       },
       {
         "label": "머니투데이",
-        "count": 9
+        "count": 8
       },
       {
         "label": "파이낸셜뉴스",
-        "count": 7
+        "count": 8
       },
       {
         "label": "아주경제",
-        "count": 6
+        "count": 5
       },
       {
         "label": "연합뉴스",
@@ -154,20 +150,15 @@
         "count": 4
       },
       {
-        "label": "TechCrunch",
-        "count": 4
+        "label": "매일경제",
+        "count": 3
       },
       {
-        "label": "매일경제",
+        "label": "중소벤처기업부",
         "count": 3
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-16",
-        "total": 14,
-        "overseas": 2
-      },
       {
         "date": "2026-12-17",
         "total": 15,
@@ -197,6 +188,11 @@
         "date": "2026-12-22",
         "total": 9,
         "overseas": 1
+      },
+      {
+        "date": "2026-12-23",
+        "total": 12,
+        "overseas": 2
       }
     ],
     "deals": [
@@ -210,6 +206,17 @@
         "title": "동물용 벡터백신 '바이오드', 34억 프리A 브릿지 투자유치",
         "url": "https://wowtale.net/2026/12/22/270028/",
         "source": "와우테일"
+      },
+      {
+        "date": "2026-12-22",
+        "company": "OASYS NOW",
+        "fundingAmount": "€3 million",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": true,
+        "title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
+        "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+        "source": "EU-Startups"
       },
       {
         "date": "2026-12-21",
@@ -301,17 +308,6 @@
       },
       {
         "date": "2026-12-16",
-        "company": "소프트먼트",
-        "fundingAmount": null,
-        "fundingStage": "시리즈A",
-        "industry": null,
-        "overseas": false,
-        "title": "소프트먼트, 데일리파트너스서 시리즈A브릿지 투자유치",
-        "url": "https://wowtale.net/2026/12/16/269752/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-12-16",
         "company": "제이제이앤컴퍼니스",
         "fundingAmount": "47억 원",
         "fundingStage": "시리즈A",
@@ -320,6 +316,17 @@
         "title": "제이제이앤컴퍼니스, 47억원 시리즈A 투자유치…美 진출 본격화",
         "url": "https://wowtale.net/2026/12/16/269779/",
         "source": "와우테일"
+      },
+      {
+        "date": "2026-12-16",
+        "company": "소프트먼트",
+        "fundingAmount": null,
+        "fundingStage": "브릿지 투자",
+        "industry": null,
+        "overseas": false,
+        "title": "소프트먼트, 데일리파트너스서 브릿지 투자 유치∙∙∙PG 인프라 기반 솔루션 고도화",
+        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53701",
+        "source": "스타트업투데이"
       },
       {
         "date": "2026-12-15",
@@ -331,17 +338,6 @@
         "title": "엘에스바이오, 프리A 1차 투자유치 완료…'화깨수' 유통·혈당 제품 확대",
         "url": "https://www.mt.co.kr/future/2026/12/15/2026121510461321767",
         "source": "머니투데이"
-      },
-      {
-        "date": "2026-12-15",
-        "company": "아크로멧",
-        "fundingAmount": "200억 원",
-        "fundingStage": "시리즈B",
-        "industry": null,
-        "overseas": false,
-        "title": "연자성 소재 '아크로멧', 200억 규모 시리즈B 투자 유치",
-        "url": "https://wowtale.net/2026/12/15/269661/",
-        "source": "와우테일"
       },
       {
         "date": "2026-12-15",
@@ -364,77 +360,44 @@
         "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
         "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
         "source": "TechCrunch"
-      },
-      {
-        "date": "2026-12-15",
-        "company": "ClickHouse",
-        "fundingAmount": "$500M",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": true,
-        "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-        "source": "TechCrunch"
-      },
-      {
-        "date": "2026-12-14",
-        "company": "딥엑스",
-        "fundingAmount": "200억 원",
-        "fundingStage": "시리즈D",
-        "industry": null,
-        "overseas": false,
-        "title": "딥엑스, 수은서 200억원 투자 유치…시리즈 D ‘순항’",
-        "url": "https://www.mk.co.kr/news/business/12233648",
-        "source": "매일경제"
-      },
-      {
-        "date": "2026-12-14",
-        "company": "엔바이오셀",
-        "fundingAmount": null,
-        "fundingStage": "프리시리즈A",
-        "industry": "바이오·헬스케어",
-        "overseas": false,
-        "title": "엔바이오셀, 프리 시리즈 A 투자 유치∙∙∙먹는 비만약 플랫폼 고도화",
-        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53681",
-        "source": "스타트업투데이"
       }
     ],
     "previous": {
-      "articleCount": 63,
-      "dealCount": 13,
+      "articleCount": 62,
+      "dealCount": 14,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-11-23",
-    "to": "2026-12-22",
+    "from": "2026-11-24",
+    "to": "2026-12-23",
     "briefingDays": 30,
-    "articleCount": 279,
-    "domesticCount": 254,
-    "overseasCount": 25,
-    "dealCount": 52,
+    "articleCount": 277,
+    "domesticCount": 251,
+    "overseasCount": 26,
+    "dealCount": 53,
     "disclosedKrwDealCount": 16,
     "disclosedKrwTotalEok": 7294,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 109
+        "count": 107
       },
       {
         "label": "TIPS / LIPS",
-        "count": 56
+        "count": 54
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 41
+        "count": 43
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 39
+        "count": 38
       },
       {
         "label": "해외 VC",
-        "count": 25
+        "count": 26
       },
       {
         "label": "세컨더리 / 구주매각",
@@ -444,7 +407,7 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 140
+        "count": 139
       },
       {
         "label": "TIPS·LIPS 선정",
@@ -452,19 +415,19 @@
       },
       {
         "label": "선정",
-        "count": 23
+        "count": 21
       },
       {
         "label": "실증·PoC",
-        "count": 16
+        "count": 18
       },
       {
         "label": "지원사업",
-        "count": 15
+        "count": 14
       },
       {
         "label": "모집",
-        "count": 6
+        "count": 7
       },
       {
         "label": "펀드결성",
@@ -486,15 +449,11 @@
       },
       {
         "label": "바이오·헬스케어",
-        "count": 18
+        "count": 16
       },
       {
         "label": "로봇",
-        "count": 8
-      },
-      {
-        "label": "핀테크",
-        "count": 4
+        "count": 9
       },
       {
         "label": "반도체",
@@ -510,6 +469,10 @@
       },
       {
         "label": "우주항공",
+        "count": 2
+      },
+      {
+        "label": "핀테크",
         "count": 2
       }
     ],
@@ -566,10 +529,10 @@
       },
       {
         "label": "머니투데이",
-        "count": 33
+        "count": 32
       },
       {
-        "label": "아주경제",
+        "label": "파이낸셜뉴스",
         "count": 21
       },
       {
@@ -577,28 +540,23 @@
         "count": 21
       },
       {
-        "label": "파이낸셜뉴스",
-        "count": 20
+        "label": "스타트업투데이",
+        "count": 19
       },
       {
-        "label": "스타트업투데이",
-        "count": 18
+        "label": "아주경제",
+        "count": 19
       },
       {
         "label": "연합뉴스",
         "count": 17
       },
       {
-        "label": "아시아경제",
+        "label": "매일경제",
         "count": 12
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-23",
-        "total": 12,
-        "overseas": 0
-      },
       {
         "date": "2026-11-24",
         "total": 14,
@@ -743,6 +701,11 @@
         "date": "2026-12-22",
         "total": 9,
         "overseas": 1
+      },
+      {
+        "date": "2026-12-23",
+        "total": 12,
+        "overseas": 2
       }
     ],
     "deals": [
@@ -756,6 +719,17 @@
         "title": "동물용 벡터백신 '바이오드', 34억 프리A 브릿지 투자유치",
         "url": "https://wowtale.net/2026/12/22/270028/",
         "source": "와우테일"
+      },
+      {
+        "date": "2026-12-22",
+        "company": "OASYS NOW",
+        "fundingAmount": "€3 million",
+        "fundingStage": null,
+        "industry": null,
+        "overseas": true,
+        "title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
+        "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+        "source": "EU-Startups"
       },
       {
         "date": "2026-12-21",
@@ -954,22 +928,11 @@
         "title": "엔바이오셀, 프리 시리즈 A 투자 유치∙∙∙먹는 비만약 플랫폼 고도화",
         "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53681",
         "source": "스타트업투데이"
-      },
-      {
-        "date": "2026-12-10",
-        "company": "시놀",
-        "fundingAmount": null,
-        "fundingStage": "프리A",
-        "industry": null,
-        "overseas": false,
-        "title": "시놀, 프리A 투자유치…5060 관계 플랫폼 고도화",
-        "url": "https://wowtale.net/2026/12/10/269362/",
-        "source": "와우테일"
       }
     ],
     "previous": {
       "articleCount": 286,
-      "dealCount": 54,
+      "dealCount": 49,
       "briefingDays": 30
     }
   }
