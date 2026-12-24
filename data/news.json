@@ -1,52 +1,36 @@
 {
-  "generatedAt": "2026-12-23T09:00:00+09:00",
-  "collectedAt": "2026-12-23T09:12:02+09:00",
+  "generatedAt": "2026-12-24T09:00:00+09:00",
+  "collectedAt": "2026-12-24T09:12:08+09:00",
   "range": {
-    "from": "2026-12-21T09:00:00+09:00",
-    "to": "2026-12-23T09:00:00+09:00"
+    "from": "2026-12-22T09:00:00+09:00",
+    "to": "2026-12-24T09:00:00+09:00"
   },
   "totalCount": 12,
   "categoryCounts": {
     "VC / AC": 5,
     "TIPS / LIPS": 1,
-    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 1,
-    "스타트업 / 벤처기업 / 초기창업": 3,
+    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 0,
+    "스타트업 / 벤처기업 / 초기창업": 5,
     "세컨더리 / 구주매각": 0,
-    "해외 VC": 2
+    "해외 VC": 1
   },
   "items": [
     {
-      "id": "ea10f87576fbf549",
+      "id": "41df7b46730ee16e",
       "category": "VC / AC",
-      "title": "'인간 행동 예측 AI모델' 달파, 470억 시리즈A 투자유치",
-      "publishedAt": "2026-12-21",
-      "summary": "소셜 AI(인공지능) 개발 스타트업 달파 가 470억원 규모의 시리즈A 투자를 유치했다고 밝혔다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "머니투데이",
-      "url": "https://www.mt.co.kr/future/2026/12/21/2026122111033853203",
-      "resolvedUrl": null,
-      "fundingAmount": "470억 원",
-      "fundingStage": "시리즈A",
-      "eventType": "투자유치",
-      "industry": "AI",
-      "score": 85
-    },
-    {
-      "id": "1b4d24e8db5f7f67",
-      "category": "VC / AC",
-      "title": "AI 하네스 '파이' 개발사 에아렌딜, 2,500만 달러 시드 투자유치",
-      "publishedAt": "2026-12-22",
-      "summary": "이 하네스를 누구나 뜯어고칠 수 있게 공개해 온 회사가 대규모 투자를 받았다.",
+      "title": "신선고, 17억 프리A 투자 유치…신보 '퍼스트펭귄' 선정",
+      "publishedAt": "2026-12-24",
+      "summary": "이에 따라 신선고는 누적 투자 유치액 20억원에 ‘퍼스트펭귄’ 보증 25억원을 더해 총 45억원 규모의 성장 재원을 마련했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
       "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/22/270068/",
+      "url": "https://wowtale.net/2026/12/24/270195/",
       "resolvedUrl": null,
-      "fundingStage": "시드 투자",
+      "company": "신선고",
+      "fundingAmount": "17억 원",
+      "fundingStage": "프리A",
       "eventType": "투자유치",
-      "industry": "AI",
-      "score": 83
+      "score": 86
     },
     {
       "id": "d3a692f317796903",
@@ -61,55 +45,54 @@
       "resolvedUrl": null,
       "company": "피클",
       "eventType": "투자유치",
-      "score": 82
+      "score": 80
     },
     {
-      "id": "faa1a06564d13fc9",
-      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-      "title": "LX공사, 공간정보 창업기업 육성 공로 중기부 장관 표창",
-      "publishedAt": "2026-12-21",
-      "summary": "판교 창업지원센터 통해 사무공간 무상 제공 국내외 판로 개척·투자유치 등 기업 성장 지원 21일 LX공사가 ‘2026 벤처창업진흥 유공’ 포상에서 중기부 장관 표창을 받았다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "아주경제",
-      "url": "https://www.ajunews.com/view/20261221102029525",
-      "resolvedUrl": null,
-      "eventType": "투자유치",
-      "score": 79
-    },
-    {
-      "id": "2e884b310491fb31",
+      "id": "ad4d637ad795b2e9",
       "category": "VC / AC",
-      "title": "경과원, 네이버페이와 손잡고 경기 혁신기업 투자유치 문 넓힌다",
-      "publishedAt": "2026-12-21",
-      "summary": "기업과 투자자를 연결하는 프로그램을 운영하고 기업 정보를 공유해 후속 투자유치와 사업 확장도 지원할 계획이다.",
+      "title": "시리즈벤처스, 포트폴리오 53개사 누적 후속투자 3595억 유치",
+      "publishedAt": "2026-12-22",
+      "summary": "22일 시리즈벤처스에 따르면, 올해 스타트업 20개사에 총 22건, 약 33억 5000만 원을 직접 투자했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "아주경제",
-      "url": "https://www.ajunews.com/view/20261221112130786",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612221028091145",
       "resolvedUrl": null,
-      "company": "경과원",
-      "fundingStage": "후속 투자",
+      "fundingAmount": "3595억 원",
+      "fundingStage": "후속투자",
       "eventType": "투자유치",
-      "score": 78
+      "score": 73
     },
     {
-      "id": "712219125f3ed4ba",
+      "id": "2b69f5588d8ce52c",
       "category": "VC / AC",
-      "title": "에니아이, 1,500만 달러 시리즈 A 투자 유치∙∙∙DI동일과 로봇 양산 합작법인 설립",
-      "publishedAt": "2026-12-21",
-      "summary": "AI 조리로봇 기업 에니아이(대표 황건필)가 DI동일로부터 1,500만 달러(약 201억 원) 규모의 시리즈 A 투자를 유치했다고 21일 밝혔다.",
+      "title": "해양바이오 소재 '신성바이오팜', 씨엔티테크-젠엑시스서 투자 유치",
+      "publishedAt": "2026-12-24",
+      "summary": "해양바이오 소재 ‘신성바이오팜’, 씨엔티테크-젠엑시스서 투자 유치 젠엑시스 는 수산 부산물로 고부가가치 바이오 소재를 개발·제조하는 신성바이오팜 에 투자한다고 24일 밝혔다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "스타트업투데이",
-      "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53723",
+      "source": "와우테일",
+      "url": "https://wowtale.net/2026/12/24/270190/",
       "resolvedUrl": null,
-      "company": "에니아이",
-      "fundingAmount": "약 201억 원",
-      "fundingStage": "시리즈A",
+      "company": "신성바이오팜",
       "eventType": "투자유치",
-      "industry": "로봇",
-      "score": 76
+      "industry": "바이오·헬스케어",
+      "score": 72
+    },
+    {
+      "id": "cc10b1c27ae56e5f",
+      "category": "TIPS / LIPS",
+      "title": "시리즈벤처스, 투자기업 누적 후속투자 '3595억' 유치 기록",
+      "publishedAt": "2026-12-22",
+      "summary": "동남권 특화 액셀러레이터 시리즈벤처스는 2017년 설립 이후 투자한 90개사 중 53개사가 누적 약 3595억원의 후속투자를 유치했다고 22일 밝혔다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/future/2026/12/22/2026122210243313446",
+      "resolvedUrl": null,
+      "fundingStage": "후속투자",
+      "eventType": "투자유치",
+      "score": 70
     },
     {
       "id": "aa3901d530846a02",
@@ -123,7 +106,22 @@
       "url": "https://www.mk.co.kr/news/business/12240212",
       "resolvedUrl": null,
       "eventType": "실증·PoC",
-      "score": 71
+      "score": 69
+    },
+    {
+      "id": "1dce34fd0b47203c",
+      "category": "VC / AC",
+      "title": "피클, 알토스벤처스 등서 투자 유치…누적 1000억원",
+      "publishedAt": "2026-12-22",
+      "summary": "초기 시드 투자 이후 누적 투자유치액은 총 약 7300만달러(약 1000억원) 규모에 달한다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218765",
+      "resolvedUrl": null,
+      "company": "피클",
+      "eventType": "투자유치",
+      "score": 68
     },
     {
       "id": "05ef9584a1e83e35",
@@ -139,20 +137,21 @@
       "company": "OASYS NOW",
       "fundingAmount": "€3 million",
       "eventType": "투자유치",
-      "score": 68
+      "score": 66
     },
     {
-      "id": "e597e2257ffcf713",
-      "category": "TIPS / LIPS",
-      "title": "호서대, 창업기업 386개사 육성… 누적 매출 5164억 원",
-      "publishedAt": "2026-12-21",
-      "summary": "교육·연구와 기술사업화 역량에 기술지주회사, 팁스(TIPS) 운영을 통한 투자 역량을 더해 창업 초기부터 시장 진입과 해외 진출까지 지원하는 방식이다.",
+      "id": "112975c0ebfd0bb0",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "경기도·경과원, 1조5000억원 G-펀드로 스타트업 투자유치 지원...233건 상담",
+      "publishedAt": "2026-12-23",
+      "summary": "투자유치 경험이 없는 초기 기업은 ‘시드업(SEED-UP) 트랙’을 통해 액셀러레이터와 함께 사업모델과 투자유치 전략을 점검했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "동아일보",
-      "url": "https://www.donga.com/news/Society/article/all/20261221/135236262/1",
+      "source": "아주경제",
+      "url": "https://www.ajunews.com/view/20261223105816818",
       "resolvedUrl": null,
-      "score": 67
+      "company": "경기도·경과원",
+      "score": 64
     },
     {
       "id": "84aa5eb27ed1ab4d",
@@ -166,37 +165,36 @@
       "url": "https://www.fnnews.com/news/202612221423489492",
       "resolvedUrl": null,
       "eventType": "실증·PoC",
-      "score": 66
+      "score": 64
     },
     {
-      "id": "16f3acf7c869a4a7",
+      "id": "0c50a188a220dc64",
       "category": "스타트업 / 벤처기업 / 초기창업",
-      "title": "씨엔티테크, 스타트업 CEO·투자심사역 교육프로그램 수강생 모집",
+      "title": "지역의 문제를 혁신의 기회로… ‘로그인로컬’, 전국 7개 스타트업과 지역실증형 오픈이노베이션 성과 공유",
       "publishedAt": "2026-12-22",
-      "summary": "22일 벤처업계에 따르면 양 기관은 내년 1월 5일까지 '스타트업 최고경영자(CEO) 및 투자심사역 과정 with CNTTECH' 14기 수강생을 모집한다.",
+      "summary": "이와 함께 실증 과제에 참여한 5개 스타트업은 '지역과 성장할 우수 실증상(디캠프·창조경제혁신센터협의회상)'을 수상했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612220957358325",
+      "source": "세계일보",
+      "url": "https://www.segye.com/newsView/20261222512399",
       "resolvedUrl": null,
-      "company": "씨엔티테크",
-      "eventType": "모집",
-      "score": 66
+      "company": "로그인로컬",
+      "eventType": "실증·PoC",
+      "score": 60
     },
     {
-      "id": "713642a55a21d118",
-      "category": "해외 VC",
-      "title": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
-      "publishedAt": "2026-12-21",
-      "summary": "Sweden Startups Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC.",
+      "id": "2b9c01616f9caf63",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "대전 오픈이노베이션 협업 본격화…기업 현장 과제·스타트업 기술 만났다",
+      "publishedAt": "2026-12-23",
+      "summary": "지역 창업기업의 혁신기술을 기업과 공공기관의 현장 수요에 연결하고, 기술검증(PoC)과 실증, 사업화까지 단계적으로 지원하는 것이 핵심이다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "EU-Startups",
-      "url": "https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261223000097",
       "resolvedUrl": null,
-      "company": "TekSiC",
-      "eventType": "투자유치",
-      "score": 65
+      "eventType": "실증·PoC",
+      "score": 56
     }
   ]
 }
