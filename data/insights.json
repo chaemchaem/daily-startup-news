@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T00:12:08.217Z",
-  "latestDate": "2026-12-24",
+  "generatedAt": "2026-12-25T00:12:07.054Z",
+  "latestDate": "2026-12-25",
   "weekly": {
-    "from": "2026-12-18",
-    "to": "2026-12-24",
+    "from": "2026-12-19",
+    "to": "2026-12-25",
     "briefingDays": 7,
-    "articleCount": 64,
-    "domesticCount": 60,
+    "articleCount": 66,
+    "domesticCount": 62,
     "overseasCount": 4,
-    "dealCount": 12,
+    "dealCount": 14,
     "disclosedKrwDealCount": 5,
     "disclosedKrwTotalEok": 2049,
     "byCategory": [
@@ -19,7 +19,7 @@
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 14
+        "count": 16
       },
       {
         "label": "TIPS / LIPS",
@@ -37,11 +37,11 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 37
+        "count": 36
       },
       {
         "label": "실증·PoC",
-        "count": 6
+        "count": 7
       },
       {
         "label": "선정",
@@ -49,15 +49,15 @@
       },
       {
         "label": "지원사업",
-        "count": 4
+        "count": 3
+      },
+      {
+        "label": "모집",
+        "count": 2
       },
       {
         "label": "TIPS·LIPS 선정",
         "count": 2
-      },
-      {
-        "label": "모집",
-        "count": 1
       },
       {
         "label": "펀드결성",
@@ -71,45 +71,29 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 11
+        "count": 13
+      },
+      {
+        "label": "로봇",
+        "count": 4
       },
       {
         "label": "바이오·헬스케어",
         "count": 4
-      },
-      {
-        "label": "로봇",
-        "count": 2
-      },
-      {
-        "label": "농식품",
-        "count": 1
-      },
-      {
-        "label": "사이버보안",
-        "count": 1
-      },
-      {
-        "label": "핀테크",
-        "count": 1
       }
     ],
     "byStage": [
       {
         "label": "시리즈A",
-        "count": 2
+        "count": 3
       },
       {
         "label": "프리A",
-        "count": 2
+        "count": 3
       },
       {
         "label": "후속 투자",
         "count": 2
-      },
-      {
-        "label": "브릿지 투자",
-        "count": 1
       },
       {
         "label": "시드 투자",
@@ -123,14 +107,14 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 15
-      },
-      {
-        "label": "파이낸셜뉴스",
-        "count": 9
+        "count": 14
       },
       {
         "label": "머니투데이",
+        "count": 9
+      },
+      {
+        "label": "파이낸셜뉴스",
         "count": 8
       },
       {
@@ -139,7 +123,7 @@
       },
       {
         "label": "스타트업투데이",
-        "count": 4
+        "count": 5
       },
       {
         "label": "연합뉴스",
@@ -150,16 +134,11 @@
         "count": 3
       },
       {
-        "label": "동아일보",
-        "count": 2
+        "label": "EU-Startups",
+        "count": 3
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-18",
-        "total": 15,
-        "overseas": 2
-      },
       {
         "date": "2026-12-19",
         "total": 15,
@@ -189,9 +168,25 @@
         "date": "2026-12-24",
         "total": 12,
         "overseas": 1
+      },
+      {
+        "date": "2026-12-25",
+        "total": 15,
+        "overseas": 1
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-25",
+        "company": "플라우드",
+        "fundingAmount": null,
+        "fundingStage": "시리즈A",
+        "industry": "AI",
+        "overseas": false,
+        "title": "AI 녹음기 플라우드, 7300만 달러 시리즈A 투자유치",
+        "url": "https://wowtale.net/2026/12/25/270236/",
+        "source": "와우테일"
+      },
       {
         "date": "2026-12-24",
         "company": "신선고",
@@ -202,6 +197,39 @@
         "title": "신선고, 17억 프리A 투자 유치…신보 '퍼스트펭귄' 선정",
         "url": "https://wowtale.net/2026/12/24/270195/",
         "source": "와우테일"
+      },
+      {
+        "date": "2026-12-24",
+        "company": "뉴타입인더스트리즈",
+        "fundingAmount": null,
+        "fundingStage": "프리A",
+        "industry": null,
+        "overseas": false,
+        "title": "뉴타입인더스트리즈, 프리A 투자유치…누적 투자 유치액 22억원",
+        "url": "https://wowtale.net/2026/12/24/270201/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-24",
+        "company": "바이오바이츠",
+        "fundingAmount": null,
+        "fundingStage": "후속 투자",
+        "industry": "AI",
+        "overseas": false,
+        "title": "춘천 바이오바이츠, AI 신약으로 바이오펀드 첫 투자 유치",
+        "url": "https://www.fnnews.com/news/202612241346285580",
+        "source": "파이낸셜뉴스"
+      },
+      {
+        "date": "2026-12-23",
+        "company": "BionIT Labs",
+        "fundingAmount": "€6.7 million",
+        "fundingStage": null,
+        "industry": "로봇",
+        "overseas": true,
+        "title": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots",
+        "url": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
+        "source": "EU-Startups"
       },
       {
         "date": "2026-12-22",
@@ -260,17 +288,6 @@
       },
       {
         "date": "2026-12-18",
-        "company": "Crux",
-        "fundingAmount": "$100M",
-        "fundingStage": "Series C",
-        "industry": "AI",
-        "overseas": true,
-        "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
-        "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
-        "source": "TechCrunch"
-      },
-      {
-        "date": "2026-12-18",
         "company": "리셀",
         "fundingAmount": "45억 원",
         "fundingStage": "시리즈A",
@@ -279,6 +296,17 @@
         "title": "리셀, 에너지 신산업 발전 및 투자유치 활성화 공로로 산업통상부 장관포상",
         "url": "https://www.mt.co.kr/industry/2026/12/18/2026121814071289695",
         "source": "머니투데이"
+      },
+      {
+        "date": "2026-12-18",
+        "company": "Crux",
+        "fundingAmount": "$100M",
+        "fundingStage": "Series C",
+        "industry": "AI",
+        "overseas": true,
+        "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+        "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+        "source": "TechCrunch"
       },
       {
         "date": "2026-12-18",
@@ -301,54 +329,32 @@
         "title": "네이서, 블루포인트파트너스 시드 투자 유치∙∙∙인니 팜유 부산물 자원화 본격화",
         "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53708",
         "source": "스타트업투데이"
-      },
-      {
-        "date": "2026-12-17",
-        "company": "밀리웨이",
-        "fundingAmount": null,
-        "fundingStage": "후속 투자",
-        "industry": null,
-        "overseas": false,
-        "title": "밀리웨이, MYSC 후속 투자 유치...스케일업 팁스 선정",
-        "url": "https://wowtale.net/2026/12/17/269781/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-12-16",
-        "company": "소프트먼트",
-        "fundingAmount": null,
-        "fundingStage": "브릿지 투자",
-        "industry": null,
-        "overseas": false,
-        "title": "소프트먼트, 데일리파트너스서 브릿지 투자 유치∙∙∙PG 인프라 기반 솔루션 고도화",
-        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53701",
-        "source": "스타트업투데이"
       }
     ],
     "previous": {
       "articleCount": 69,
-      "dealCount": 15,
+      "dealCount": 13,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-11-25",
-    "to": "2026-12-24",
+    "from": "2026-11-26",
+    "to": "2026-12-25",
     "briefingDays": 30,
-    "articleCount": 275,
-    "domesticCount": 249,
+    "articleCount": 278,
+    "domesticCount": 252,
     "overseasCount": 26,
-    "dealCount": 53,
-    "disclosedKrwDealCount": 17,
-    "disclosedKrwTotalEok": 7311,
+    "dealCount": 54,
+    "disclosedKrwDealCount": 15,
+    "disclosedKrwTotalEok": 7206,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 108
+        "count": 109
       },
       {
         "label": "TIPS / LIPS",
-        "count": 55
+        "count": 56
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
@@ -356,7 +362,7 @@
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 35
+        "count": 36
       },
       {
         "label": "해외 VC",
@@ -370,7 +376,7 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 138
+        "count": 139
       },
       {
         "label": "TIPS·LIPS 선정",
@@ -378,7 +384,7 @@
       },
       {
         "label": "선정",
-        "count": 21
+        "count": 20
       },
       {
         "label": "실증·PoC",
@@ -390,11 +396,11 @@
       },
       {
         "label": "모집",
-        "count": 6
+        "count": 7
       },
       {
         "label": "펀드결성",
-        "count": 6
+        "count": 7
       },
       {
         "label": "협약",
@@ -408,7 +414,7 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 67
+        "count": 69
       },
       {
         "label": "바이오·헬스케어",
@@ -416,14 +422,10 @@
       },
       {
         "label": "로봇",
-        "count": 8
+        "count": 10
       },
       {
         "label": "농식품",
-        "count": 2
-      },
-      {
-        "label": "반도체",
         "count": 2
       },
       {
@@ -437,6 +439,10 @@
       {
         "label": "핀테크",
         "count": 2
+      },
+      {
+        "label": "반도체",
+        "count": 1
       }
     ],
     "byStage": [
@@ -445,23 +451,19 @@
         "count": 6
       },
       {
-        "label": "프리A",
+        "label": "시리즈A",
         "count": 5
       },
       {
-        "label": "시리즈A",
-        "count": 4
+        "label": "프리A",
+        "count": 5
       },
       {
         "label": "시리즈B",
         "count": 4
       },
       {
-        "label": "프리시리즈A",
-        "count": 3
-      },
-      {
-        "label": "seed",
+        "label": "후속 투자",
         "count": 3
       },
       {
@@ -469,7 +471,11 @@
         "count": 2
       },
       {
-        "label": "후속 투자",
+        "label": "프리시리즈A",
+        "count": 2
+      },
+      {
+        "label": "seed",
         "count": 2
       },
       {
@@ -499,16 +505,16 @@
         "count": 22
       },
       {
-        "label": "TechCrunch",
-        "count": 21
+        "label": "스타트업투데이",
+        "count": 20
       },
       {
         "label": "아주경제",
         "count": 20
       },
       {
-        "label": "스타트업투데이",
-        "count": 19
+        "label": "TechCrunch",
+        "count": 20
       },
       {
         "label": "연합뉴스",
@@ -516,15 +522,10 @@
       },
       {
         "label": "매일경제",
-        "count": 12
+        "count": 13
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-25",
-        "total": 14,
-        "overseas": 2
-      },
       {
         "date": "2026-11-26",
         "total": 15,
@@ -669,9 +670,25 @@
         "date": "2026-12-24",
         "total": 12,
         "overseas": 1
+      },
+      {
+        "date": "2026-12-25",
+        "total": 15,
+        "overseas": 1
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-25",
+        "company": "플라우드",
+        "fundingAmount": null,
+        "fundingStage": "시리즈A",
+        "industry": "AI",
+        "overseas": false,
+        "title": "AI 녹음기 플라우드, 7300만 달러 시리즈A 투자유치",
+        "url": "https://wowtale.net/2026/12/25/270236/",
+        "source": "와우테일"
+      },
       {
         "date": "2026-12-24",
         "company": "신선고",
@@ -682,6 +699,39 @@
         "title": "신선고, 17억 프리A 투자 유치…신보 '퍼스트펭귄' 선정",
         "url": "https://wowtale.net/2026/12/24/270195/",
         "source": "와우테일"
+      },
+      {
+        "date": "2026-12-24",
+        "company": "뉴타입인더스트리즈",
+        "fundingAmount": null,
+        "fundingStage": "프리A",
+        "industry": null,
+        "overseas": false,
+        "title": "뉴타입인더스트리즈, 프리A 투자유치…누적 투자 유치액 22억원",
+        "url": "https://wowtale.net/2026/12/24/270201/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-24",
+        "company": "바이오바이츠",
+        "fundingAmount": null,
+        "fundingStage": "후속 투자",
+        "industry": "AI",
+        "overseas": false,
+        "title": "춘천 바이오바이츠, AI 신약으로 바이오펀드 첫 투자 유치",
+        "url": "https://www.fnnews.com/news/202612241346285580",
+        "source": "파이낸셜뉴스"
+      },
+      {
+        "date": "2026-12-23",
+        "company": "BionIT Labs",
+        "fundingAmount": "€6.7 million",
+        "fundingStage": null,
+        "industry": "로봇",
+        "overseas": true,
+        "title": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots",
+        "url": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
+        "source": "EU-Startups"
       },
       {
         "date": "2026-12-22",
@@ -847,55 +897,11 @@
         "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
         "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
         "source": "TechCrunch"
-      },
-      {
-        "date": "2026-12-15",
-        "company": "Kara",
-        "fundingAmount": "$8.2M",
-        "fundingStage": "seed",
-        "industry": "AI",
-        "overseas": true,
-        "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-        "source": "TechCrunch"
-      },
-      {
-        "date": "2026-12-15",
-        "company": "엘에스바이오",
-        "fundingAmount": null,
-        "fundingStage": "프리A",
-        "industry": "바이오·헬스케어",
-        "overseas": false,
-        "title": "엘에스바이오, 프리A 1차 투자유치 완료…'화깨수' 유통·혈당 제품 확대",
-        "url": "https://www.mt.co.kr/future/2026/12/15/2026121510461321767",
-        "source": "머니투데이"
-      },
-      {
-        "date": "2026-12-15",
-        "company": "Freebuff",
-        "fundingAmount": "$15M",
-        "fundingStage": null,
-        "industry": "AI",
-        "overseas": true,
-        "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-        "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-        "source": "TechCrunch"
-      },
-      {
-        "date": "2026-12-14",
-        "company": "딥엑스",
-        "fundingAmount": "200억 원",
-        "fundingStage": "시리즈D",
-        "industry": null,
-        "overseas": false,
-        "title": "딥엑스, 수은서 200억원 투자 유치…시리즈 D ‘순항’",
-        "url": "https://www.mk.co.kr/news/business/12233648",
-        "source": "매일경제"
       }
     ],
     "previous": {
-      "articleCount": 288,
-      "dealCount": 52,
+      "articleCount": 285,
+      "dealCount": 53,
       "briefingDays": 30
     }
   }
