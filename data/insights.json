@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T00:12:07.054Z",
-  "latestDate": "2026-12-25",
+  "generatedAt": "2026-12-26T00:11:45.193Z",
+  "latestDate": "2026-12-26",
   "weekly": {
-    "from": "2026-12-19",
-    "to": "2026-12-25",
+    "from": "2026-12-20",
+    "to": "2026-12-26",
     "briefingDays": 7,
-    "articleCount": 66,
-    "domesticCount": 62,
-    "overseasCount": 4,
-    "dealCount": 14,
-    "disclosedKrwDealCount": 5,
-    "disclosedKrwTotalEok": 2049,
+    "articleCount": 64,
+    "domesticCount": 61,
+    "overseasCount": 3,
+    "dealCount": 11,
+    "disclosedKrwDealCount": 4,
+    "disclosedKrwTotalEok": 299,
     "byCategory": [
       {
         "label": "VC / AC",
@@ -19,7 +19,7 @@
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 16
+        "count": 15
       },
       {
         "label": "TIPS / LIPS",
@@ -27,25 +27,25 @@
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 8
+        "count": 7
       },
       {
         "label": "해외 VC",
-        "count": 4
+        "count": 3
+      },
+      {
+        "label": "세컨더리 / 구주매각",
+        "count": 1
       }
     ],
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 36
+        "count": 33
       },
       {
         "label": "실증·PoC",
-        "count": 7
-      },
-      {
-        "label": "선정",
-        "count": 4
+        "count": 6
       },
       {
         "label": "지원사업",
@@ -56,22 +56,30 @@
         "count": 2
       },
       {
+        "label": "펀드결성",
+        "count": 2
+      },
+      {
         "label": "TIPS·LIPS 선정",
         "count": 2
       },
       {
-        "label": "펀드결성",
+        "label": "선정",
         "count": 1
       },
       {
-        "label": "협약",
+        "label": "인수·M&A",
+        "count": 1
+      },
+      {
+        "label": "출시·상용화",
         "count": 1
       }
     ],
     "byIndustry": [
       {
         "label": "AI",
-        "count": 13
+        "count": 12
       },
       {
         "label": "로봇",
@@ -94,28 +102,20 @@
       {
         "label": "후속 투자",
         "count": 2
-      },
-      {
-        "label": "시드 투자",
-        "count": 1
-      },
-      {
-        "label": "Series C",
-        "count": 1
       }
     ],
     "topSources": [
       {
         "label": "와우테일",
-        "count": 14
+        "count": 12
       },
       {
         "label": "머니투데이",
-        "count": 9
+        "count": 10
       },
       {
         "label": "파이낸셜뉴스",
-        "count": 8
+        "count": 9
       },
       {
         "label": "아주경제",
@@ -123,14 +123,14 @@
       },
       {
         "label": "스타트업투데이",
-        "count": 5
+        "count": 4
       },
       {
         "label": "연합뉴스",
         "count": 4
       },
       {
-        "label": "중소벤처기업부",
+        "label": "동아일보",
         "count": 3
       },
       {
@@ -139,11 +139,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-19",
-        "total": 15,
-        "overseas": 1
-      },
       {
         "date": "2026-12-20",
         "total": 12,
@@ -173,6 +168,11 @@
         "date": "2026-12-25",
         "total": 15,
         "overseas": 1
+      },
+      {
+        "date": "2026-12-26",
+        "total": 15,
+        "overseas": 0
       }
     ],
     "deals": [
@@ -296,55 +296,22 @@
         "title": "리셀, 에너지 신산업 발전 및 투자유치 활성화 공로로 산업통상부 장관포상",
         "url": "https://www.mt.co.kr/industry/2026/12/18/2026121814071289695",
         "source": "머니투데이"
-      },
-      {
-        "date": "2026-12-18",
-        "company": "Crux",
-        "fundingAmount": "$100M",
-        "fundingStage": "Series C",
-        "industry": "AI",
-        "overseas": true,
-        "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
-        "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
-        "source": "TechCrunch"
-      },
-      {
-        "date": "2026-12-18",
-        "company": "CJ포디플렉스",
-        "fundingAmount": "1,750억 원",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": false,
-        "title": "CJ포디플렉스, 1,750억 투자 유치...신규 사업 및 확장에 투입",
-        "url": "https://wowtale.net/2026/12/18/269915/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-12-17",
-        "company": "네이서",
-        "fundingAmount": null,
-        "fundingStage": "시드 투자",
-        "industry": null,
-        "overseas": false,
-        "title": "네이서, 블루포인트파트너스 시드 투자 유치∙∙∙인니 팜유 부산물 자원화 본격화",
-        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53708",
-        "source": "스타트업투데이"
       }
     ],
     "previous": {
-      "articleCount": 69,
-      "dealCount": 13,
+      "articleCount": 72,
+      "dealCount": 15,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-11-26",
-    "to": "2026-12-25",
+    "from": "2026-11-27",
+    "to": "2026-12-26",
     "briefingDays": 30,
-    "articleCount": 278,
-    "domesticCount": 252,
-    "overseasCount": 26,
-    "dealCount": 54,
+    "articleCount": 275,
+    "domesticCount": 250,
+    "overseasCount": 25,
+    "dealCount": 53,
     "disclosedKrwDealCount": 15,
     "disclosedKrwTotalEok": 7206,
     "byCategory": [
@@ -354,7 +321,7 @@
       },
       {
         "label": "TIPS / LIPS",
-        "count": 56
+        "count": 52
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
@@ -362,44 +329,44 @@
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 36
+        "count": 37
       },
       {
         "label": "해외 VC",
-        "count": 26
+        "count": 25
       },
       {
         "label": "세컨더리 / 구주매각",
-        "count": 8
+        "count": 9
       }
     ],
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 139
+        "count": 135
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 24
+        "count": 21
       },
       {
         "label": "선정",
-        "count": 20
+        "count": 19
       },
       {
         "label": "실증·PoC",
-        "count": 19
+        "count": 18
       },
       {
         "label": "지원사업",
         "count": 14
       },
       {
-        "label": "모집",
-        "count": 7
+        "label": "펀드결성",
+        "count": 8
       },
       {
-        "label": "펀드결성",
+        "label": "모집",
         "count": 7
       },
       {
@@ -409,16 +376,24 @@
       {
         "label": "세컨더리",
         "count": 1
+      },
+      {
+        "label": "인수·M&A",
+        "count": 1
+      },
+      {
+        "label": "출시·상용화",
+        "count": 1
       }
     ],
     "byIndustry": [
       {
         "label": "AI",
-        "count": 69
+        "count": 68
       },
       {
         "label": "바이오·헬스케어",
-        "count": 17
+        "count": 16
       },
       {
         "label": "로봇",
@@ -494,27 +469,27 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 56
+        "count": 53
       },
       {
         "label": "머니투데이",
-        "count": 31
+        "count": 33
       },
       {
         "label": "파이낸셜뉴스",
         "count": 22
       },
       {
+        "label": "아주경제",
+        "count": 21
+      },
+      {
         "label": "스타트업투데이",
         "count": 20
       },
       {
-        "label": "아주경제",
-        "count": 20
-      },
-      {
         "label": "TechCrunch",
-        "count": 20
+        "count": 19
       },
       {
         "label": "연합뉴스",
@@ -522,15 +497,10 @@
       },
       {
         "label": "매일경제",
-        "count": 13
+        "count": 12
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-26",
-        "total": 15,
-        "overseas": 1
-      },
       {
         "date": "2026-11-27",
         "total": 12,
@@ -675,6 +645,11 @@
         "date": "2026-12-25",
         "total": 15,
         "overseas": 1
+      },
+      {
+        "date": "2026-12-26",
+        "total": 15,
+        "overseas": 0
       }
     ],
     "deals": [
@@ -900,7 +875,7 @@
       }
     ],
     "previous": {
-      "articleCount": 285,
+      "articleCount": 283,
       "dealCount": 53,
       "briefingDays": 30
     }
