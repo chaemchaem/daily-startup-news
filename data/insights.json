@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T00:12:01.885Z",
-  "latestDate": "2026-12-27",
+  "generatedAt": "2026-12-28T00:11:42.465Z",
+  "latestDate": "2026-12-28",
   "weekly": {
-    "from": "2026-12-21",
-    "to": "2026-12-27",
+    "from": "2026-12-22",
+    "to": "2026-12-28",
     "briefingDays": 7,
-    "articleCount": 57,
-    "domesticCount": 54,
+    "articleCount": 59,
+    "domesticCount": 56,
     "overseasCount": 3,
     "dealCount": 10,
-    "disclosedKrwDealCount": 3,
-    "disclosedKrwTotalEok": 254,
+    "disclosedKrwDealCount": 4,
+    "disclosedKrwTotalEok": 588,
     "byCategory": [
       {
         "label": "VC / AC",
@@ -19,7 +19,7 @@
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 14
+        "count": 17
       },
       {
         "label": "TIPS / LIPS",
@@ -27,7 +27,7 @@
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 5
+        "count": 4
       },
       {
         "label": "해외 VC",
@@ -41,7 +41,7 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 28
+        "count": 25
       },
       {
         "label": "실증·PoC",
@@ -60,7 +60,7 @@
         "count": 2
       },
       {
-        "label": "TIPS·LIPS 선정",
+        "label": "출시·상용화",
         "count": 2
       },
       {
@@ -68,14 +68,14 @@
         "count": 1
       },
       {
-        "label": "출시·상용화",
+        "label": "TIPS·LIPS 선정",
         "count": 1
       }
     ],
     "byIndustry": [
       {
         "label": "AI",
-        "count": 10
+        "count": 13
       },
       {
         "label": "로봇",
@@ -83,7 +83,7 @@
       },
       {
         "label": "바이오·헬스케어",
-        "count": 3
+        "count": 2
       }
     ],
     "byStage": [
@@ -98,6 +98,10 @@
       {
         "label": "후속 투자",
         "count": 2
+      },
+      {
+        "label": "시드 투자",
+        "count": 1
       }
     ],
     "topSources": [
@@ -111,14 +115,14 @@
       },
       {
         "label": "파이낸셜뉴스",
-        "count": 9
-      },
-      {
-        "label": "아주경제",
-        "count": 6
+        "count": 7
       },
       {
         "label": "연합뉴스",
+        "count": 5
+      },
+      {
+        "label": "아주경제",
         "count": 4
       },
       {
@@ -126,20 +130,15 @@
         "count": 3
       },
       {
-        "label": "EU-Startups",
+        "label": "AI타임스",
         "count": 3
       },
       {
-        "label": "동아일보",
-        "count": 2
+        "label": "EU-Startups",
+        "count": 3
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-21",
-        "total": 9,
-        "overseas": 0
-      },
       {
         "date": "2026-12-22",
         "total": 9,
@@ -169,9 +168,25 @@
         "date": "2026-12-27",
         "total": 8,
         "overseas": 0
+      },
+      {
+        "date": "2026-12-28",
+        "total": 11,
+        "overseas": 0
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-27",
+        "company": "데저트앤트랩스",
+        "fundingAmount": "334억 원",
+        "fundingStage": "시드 투자",
+        "industry": "AI",
+        "overseas": false,
+        "title": "온디바이스 AI 데저트앤트랩스, 2100만 유로 시드 투자유치",
+        "url": "https://wowtale.net/2026/12/27/270252/",
+        "source": "와우테일"
+      },
       {
         "date": "2026-12-25",
         "company": "플라우드",
@@ -270,47 +285,36 @@
         "title": "경과원, 네이버페이와 손잡고 경기 혁신기업 투자유치 문 넓힌다",
         "url": "https://www.ajunews.com/view/20261221112130786",
         "source": "아주경제"
-      },
-      {
-        "date": "2026-12-20",
-        "company": "경북",
-        "fundingAmount": "12조9656억 원",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": false,
-        "title": "경북, 올해 투자유치 12조9656억원…대형 투자사업 착공·준공 본격화",
-        "url": "https://www.ajunews.com/view/20261220005059569",
-        "source": "아주경제"
       }
     ],
     "previous": {
-      "articleCount": 66,
-      "dealCount": 15,
+      "articleCount": 67,
+      "dealCount": 17,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-11-28",
-    "to": "2026-12-27",
+    "from": "2026-11-29",
+    "to": "2026-12-28",
     "briefingDays": 30,
-    "articleCount": 271,
-    "domesticCount": 246,
+    "articleCount": 277,
+    "domesticCount": 252,
     "overseasCount": 25,
     "dealCount": 52,
-    "disclosedKrwDealCount": 14,
-    "disclosedKrwTotalEok": 7053,
+    "disclosedKrwDealCount": 15,
+    "disclosedKrwTotalEok": 7387,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 108
-      },
-      {
-        "label": "TIPS / LIPS",
-        "count": 50
+        "count": 111
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 43
+        "count": 48
+      },
+      {
+        "label": "TIPS / LIPS",
+        "count": 48
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
@@ -328,7 +332,7 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 133
+        "count": 130
       },
       {
         "label": "TIPS·LIPS 선정",
@@ -344,7 +348,7 @@
       },
       {
         "label": "지원사업",
-        "count": 13
+        "count": 14
       },
       {
         "label": "펀드결성",
@@ -359,22 +363,22 @@
         "count": 4
       },
       {
+        "label": "출시·상용화",
+        "count": 2
+      },
+      {
         "label": "세컨더리",
         "count": 1
       },
       {
         "label": "인수·M&A",
         "count": 1
-      },
-      {
-        "label": "출시·상용화",
-        "count": 1
       }
     ],
     "byIndustry": [
       {
         "label": "AI",
-        "count": 69
+        "count": 71
       },
       {
         "label": "바이오·헬스케어",
@@ -454,11 +458,11 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 52
+        "count": 53
       },
       {
         "label": "머니투데이",
-        "count": 33
+        "count": 35
       },
       {
         "label": "파이낸셜뉴스",
@@ -469,15 +473,15 @@
         "count": 20
       },
       {
-        "label": "스타트업투데이",
-        "count": 19
-      },
-      {
         "label": "TechCrunch",
         "count": 19
       },
       {
         "label": "연합뉴스",
+        "count": 18
+      },
+      {
+        "label": "스타트업투데이",
         "count": 17
       },
       {
@@ -486,11 +490,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-28",
-        "total": 9,
-        "overseas": 0
-      },
       {
         "date": "2026-11-29",
         "total": 15,
@@ -635,9 +634,25 @@
         "date": "2026-12-27",
         "total": 8,
         "overseas": 0
+      },
+      {
+        "date": "2026-12-28",
+        "total": 11,
+        "overseas": 0
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-27",
+        "company": "데저트앤트랩스",
+        "fundingAmount": "334억 원",
+        "fundingStage": "시드 투자",
+        "industry": "AI",
+        "overseas": false,
+        "title": "온디바이스 AI 데저트앤트랩스, 2100만 유로 시드 투자유치",
+        "url": "https://wowtale.net/2026/12/27/270252/",
+        "source": "와우테일"
+      },
       {
         "date": "2026-12-25",
         "company": "플라우드",
@@ -846,22 +861,11 @@
         "title": "연자성 소재 '아크로멧', 200억 규모 시리즈B 투자 유치",
         "url": "https://wowtale.net/2026/12/15/269661/",
         "source": "와우테일"
-      },
-      {
-        "date": "2026-12-15",
-        "company": "ClickHouse",
-        "fundingAmount": "$500M",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": true,
-        "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-        "source": "TechCrunch"
       }
     ],
     "previous": {
-      "articleCount": 280,
-      "dealCount": 53,
+      "articleCount": 276,
+      "dealCount": 51,
       "briefingDays": 30
     }
   }
