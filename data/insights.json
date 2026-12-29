@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T00:11:42.465Z",
-  "latestDate": "2026-12-28",
+  "generatedAt": "2026-12-29T00:11:52.931Z",
+  "latestDate": "2026-12-29",
   "weekly": {
-    "from": "2026-12-22",
-    "to": "2026-12-28",
+    "from": "2026-12-23",
+    "to": "2026-12-29",
     "briefingDays": 7,
-    "articleCount": 59,
-    "domesticCount": 56,
+    "articleCount": 64,
+    "domesticCount": 61,
     "overseasCount": 3,
     "dealCount": 10,
     "disclosedKrwDealCount": 4,
-    "disclosedKrwTotalEok": 588,
+    "disclosedKrwTotalEok": 592,
     "byCategory": [
       {
         "label": "VC / AC",
@@ -19,15 +19,15 @@
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 17
+        "count": 19
       },
       {
         "label": "TIPS / LIPS",
-        "count": 8
+        "count": 10
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 4
+        "count": 5
       },
       {
         "label": "해외 VC",
@@ -41,7 +41,7 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 25
+        "count": 24
       },
       {
         "label": "실증·PoC",
@@ -49,15 +49,15 @@
       },
       {
         "label": "펀드결성",
-        "count": 3
+        "count": 4
       },
       {
         "label": "모집",
-        "count": 2
+        "count": 3
       },
       {
         "label": "지원사업",
-        "count": 2
+        "count": 3
       },
       {
         "label": "출시·상용화",
@@ -68,6 +68,10 @@
         "count": 1
       },
       {
+        "label": "협약",
+        "count": 1
+      },
+      {
         "label": "TIPS·LIPS 선정",
         "count": 1
       }
@@ -75,24 +79,24 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 13
+        "count": 16
       },
       {
         "label": "로봇",
-        "count": 4
+        "count": 3
       },
       {
         "label": "바이오·헬스케어",
-        "count": 2
+        "count": 1
       }
     ],
     "byStage": [
       {
-        "label": "프리A",
+        "label": "시리즈A",
         "count": 3
       },
       {
-        "label": "시리즈A",
+        "label": "프리A",
         "count": 2
       },
       {
@@ -106,44 +110,39 @@
     ],
     "topSources": [
       {
+        "label": "머니투데이",
+        "count": 11
+      },
+      {
         "label": "와우테일",
         "count": 10
       },
       {
-        "label": "머니투데이",
-        "count": 9
-      },
-      {
         "label": "파이낸셜뉴스",
-        "count": 7
-      },
-      {
-        "label": "연합뉴스",
-        "count": 5
+        "count": 8
       },
       {
         "label": "아주경제",
         "count": 4
       },
       {
+        "label": "연합뉴스",
+        "count": 4
+      },
+      {
+        "label": "뉴시스",
+        "count": 3
+      },
+      {
+        "label": "동아일보",
+        "count": 3
+      },
+      {
         "label": "스타트업투데이",
-        "count": 3
-      },
-      {
-        "label": "AI타임스",
-        "count": 3
-      },
-      {
-        "label": "EU-Startups",
         "count": 3
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-22",
-        "total": 9,
-        "overseas": 1
-      },
       {
         "date": "2026-12-23",
         "total": 12,
@@ -173,9 +172,25 @@
         "date": "2026-12-28",
         "total": 11,
         "overseas": 0
+      },
+      {
+        "date": "2026-12-29",
+        "total": 12,
+        "overseas": 0
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-29",
+        "company": "아그모",
+        "fundingAmount": "40억 원",
+        "fundingStage": "시리즈A",
+        "industry": null,
+        "overseas": false,
+        "title": "농기계 자율주행 아그모, 40억원 시리즈A 투자유치…SeamOS 해외 확장",
+        "url": "https://wowtale.net/2026/12/29/270341/",
+        "source": "와우테일"
+      },
       {
         "date": "2026-12-27",
         "company": "데저트앤트랩스",
@@ -244,17 +259,6 @@
       },
       {
         "date": "2026-12-22",
-        "company": "바이오드",
-        "fundingAmount": "34억 원",
-        "fundingStage": "프리A",
-        "industry": "바이오·헬스케어",
-        "overseas": false,
-        "title": "동물용 벡터백신 '바이오드', 34억 프리A 브릿지 투자유치",
-        "url": "https://wowtale.net/2026/12/22/270028/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-12-22",
         "company": "OASYS NOW",
         "fundingAmount": "€3 million",
         "fundingStage": null,
@@ -266,17 +270,6 @@
       },
       {
         "date": "2026-12-21",
-        "company": "에니아이",
-        "fundingAmount": "약 203억 원",
-        "fundingStage": "시리즈A",
-        "industry": "로봇",
-        "overseas": false,
-        "title": "조리로봇 에니아이, 1500만 달러 시리즈A 투자유치…DI로보틱스 설립",
-        "url": "https://wowtale.net/2026/12/21/269972/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-12-21",
         "company": "경과원",
         "fundingAmount": null,
         "fundingStage": "후속 투자",
@@ -285,44 +278,55 @@
         "title": "경과원, 네이버페이와 손잡고 경기 혁신기업 투자유치 문 넓힌다",
         "url": "https://www.ajunews.com/view/20261221112130786",
         "source": "아주경제"
+      },
+      {
+        "date": "2026-12-21",
+        "company": "에니아이",
+        "fundingAmount": "약 201억 원",
+        "fundingStage": "시리즈A",
+        "industry": "로봇",
+        "overseas": false,
+        "title": "에니아이, 1,500만 달러 시리즈 A 투자 유치∙∙∙DI동일과 로봇 양산 합작법인 설립",
+        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53723",
+        "source": "스타트업투데이"
       }
     ],
     "previous": {
-      "articleCount": 67,
-      "dealCount": 17,
+      "articleCount": 69,
+      "dealCount": 18,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-11-29",
-    "to": "2026-12-28",
+    "from": "2026-11-30",
+    "to": "2026-12-29",
     "briefingDays": 30,
-    "articleCount": 277,
-    "domesticCount": 252,
-    "overseasCount": 25,
-    "dealCount": 52,
-    "disclosedKrwDealCount": 15,
-    "disclosedKrwTotalEok": 7387,
+    "articleCount": 272,
+    "domesticCount": 249,
+    "overseasCount": 23,
+    "dealCount": 51,
+    "disclosedKrwDealCount": 16,
+    "disclosedKrwTotalEok": 7427,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 111
+        "count": 110
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 48
+        "count": 50
       },
       {
         "label": "TIPS / LIPS",
-        "count": 48
+        "count": 45
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 36
+        "count": 35
       },
       {
         "label": "해외 VC",
-        "count": 25
+        "count": 23
       },
       {
         "label": "세컨더리 / 구주매각",
@@ -332,19 +336,19 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 130
-      },
-      {
-        "label": "TIPS·LIPS 선정",
-        "count": 20
+        "count": 124
       },
       {
         "label": "선정",
         "count": 19
       },
       {
-        "label": "실증·PoC",
+        "label": "TIPS·LIPS 선정",
         "count": 18
+      },
+      {
+        "label": "실증·PoC",
+        "count": 17
       },
       {
         "label": "지원사업",
@@ -352,11 +356,11 @@
       },
       {
         "label": "펀드결성",
-        "count": 9
+        "count": 10
       },
       {
         "label": "모집",
-        "count": 7
+        "count": 8
       },
       {
         "label": "협약",
@@ -416,7 +420,7 @@
       },
       {
         "label": "시리즈A",
-        "count": 5
+        "count": 6
       },
       {
         "label": "프리A",
@@ -424,7 +428,7 @@
       },
       {
         "label": "시리즈B",
-        "count": 4
+        "count": 3
       },
       {
         "label": "후속 투자",
@@ -469,12 +473,12 @@
         "count": 23
       },
       {
-        "label": "아주경제",
-        "count": 20
-      },
-      {
         "label": "TechCrunch",
         "count": 19
+      },
+      {
+        "label": "아주경제",
+        "count": 18
       },
       {
         "label": "연합뉴스",
@@ -482,7 +486,7 @@
       },
       {
         "label": "스타트업투데이",
-        "count": 17
+        "count": 15
       },
       {
         "label": "매일경제",
@@ -490,11 +494,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-29",
-        "total": 15,
-        "overseas": 2
-      },
       {
         "date": "2026-11-30",
         "total": 13,
@@ -639,9 +638,25 @@
         "date": "2026-12-28",
         "total": 11,
         "overseas": 0
+      },
+      {
+        "date": "2026-12-29",
+        "total": 12,
+        "overseas": 0
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-29",
+        "company": "아그모",
+        "fundingAmount": "40억 원",
+        "fundingStage": "시리즈A",
+        "industry": null,
+        "overseas": false,
+        "title": "농기계 자율주행 아그모, 40억원 시리즈A 투자유치…SeamOS 해외 확장",
+        "url": "https://wowtale.net/2026/12/29/270341/",
+        "source": "와우테일"
+      },
       {
         "date": "2026-12-27",
         "company": "데저트앤트랩스",
@@ -850,21 +865,10 @@
         "title": "국제물류 AI '올리브랩스', 카카오벤처스·베이스벤처스 시드 투자유치",
         "url": "https://wowtale.net/2026/12/15/269676/",
         "source": "와우테일"
-      },
-      {
-        "date": "2026-12-15",
-        "company": "아크로멧",
-        "fundingAmount": "200억 원",
-        "fundingStage": "시리즈B",
-        "industry": null,
-        "overseas": false,
-        "title": "연자성 소재 '아크로멧', 200억 규모 시리즈B 투자 유치",
-        "url": "https://wowtale.net/2026/12/15/269661/",
-        "source": "와우테일"
       }
     ],
     "previous": {
-      "articleCount": 276,
+      "articleCount": 277,
       "dealCount": 51,
       "briefingDays": 30
     }
