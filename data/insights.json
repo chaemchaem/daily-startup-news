@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T00:12:01.743Z",
-  "latestDate": "2026-12-30",
+  "generatedAt": "2026-12-31T00:12:15.868Z",
+  "latestDate": "2026-12-31",
   "weekly": {
-    "from": "2026-12-24",
-    "to": "2026-12-30",
+    "from": "2026-12-25",
+    "to": "2026-12-31",
     "briefingDays": 7,
-    "articleCount": 64,
-    "domesticCount": 60,
-    "overseasCount": 4,
-    "dealCount": 12,
-    "disclosedKrwDealCount": 4,
-    "disclosedKrwTotalEok": 421,
+    "articleCount": 62,
+    "domesticCount": 59,
+    "overseasCount": 3,
+    "dealCount": 14,
+    "disclosedKrwDealCount": 5,
+    "disclosedKrwTotalEok": 453,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 27
+        "count": 26
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 18
+        "count": 16
       },
       {
         "label": "TIPS / LIPS",
@@ -27,24 +27,24 @@
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 5
+        "count": 6
       },
       {
         "label": "해외 VC",
-        "count": 4
+        "count": 3
       },
       {
         "label": "세컨더리 / 구주매각",
-        "count": 1
+        "count": 2
       }
     ],
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 25
+        "count": 23
       },
       {
-        "label": "실증·PoC",
+        "label": "펀드결성",
         "count": 5
       },
       {
@@ -52,8 +52,8 @@
         "count": 4
       },
       {
-        "label": "펀드결성",
-        "count": 4
+        "label": "실증·PoC",
+        "count": 3
       },
       {
         "label": "모집",
@@ -79,11 +79,11 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 15
+        "count": 18
       },
       {
         "label": "로봇",
-        "count": 2
+        "count": 3
       },
       {
         "label": "바이오·헬스케어",
@@ -92,19 +92,23 @@
     ],
     "byStage": [
       {
+        "label": "시리즈A",
+        "count": 3
+      },
+      {
         "label": "프리A",
         "count": 3
       },
       {
-        "label": "시리즈A",
+        "label": "시드 투자",
         "count": 2
       },
       {
-        "label": "시드 투자",
+        "label": "시리즈B",
         "count": 1
       },
       {
-        "label": "시리즈B",
+        "label": "프리시리즈A",
         "count": 1
       },
       {
@@ -115,7 +119,7 @@
     "topSources": [
       {
         "label": "머니투데이",
-        "count": 11
+        "count": 10
       },
       {
         "label": "와우테일",
@@ -126,11 +130,15 @@
         "count": 8
       },
       {
-        "label": "연합뉴스",
+        "label": "스타트업투데이",
         "count": 4
       },
       {
-        "label": "EU-Startups",
+        "label": "아주경제",
+        "count": 4
+      },
+      {
+        "label": "연합뉴스",
         "count": 4
       },
       {
@@ -140,18 +148,9 @@
       {
         "label": "동아일보",
         "count": 3
-      },
-      {
-        "label": "스타트업투데이",
-        "count": 3
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-24",
-        "total": 12,
-        "overseas": 1
-      },
       {
         "date": "2026-12-25",
         "total": 15,
@@ -181,9 +180,47 @@
         "date": "2026-12-30",
         "total": 11,
         "overseas": 2
+      },
+      {
+        "date": "2026-12-31",
+        "total": 10,
+        "overseas": 0
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-31",
+        "company": "로비앤트",
+        "fundingAmount": null,
+        "fundingStage": "시리즈A",
+        "industry": "로봇",
+        "overseas": false,
+        "title": "앤트그룹 로봇 두뇌 로비앤트, 60억 위안 투자유치",
+        "url": "https://wowtale.net/2026/12/31/270485/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-30",
+        "company": "페블러스",
+        "fundingAmount": "32억 원",
+        "fundingStage": "프리시리즈A",
+        "industry": "AI",
+        "overseas": false,
+        "title": "페블러스, 32억 원 브리지 투자 유치∙∙∙피지컬 AI 합성데이터 고도화",
+        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53769",
+        "source": "스타트업투데이"
+      },
+      {
+        "date": "2026-12-30",
+        "company": "튜너블바이오시스템즈",
+        "fundingAmount": null,
+        "fundingStage": "시드 투자",
+        "industry": "바이오·헬스케어",
+        "overseas": false,
+        "title": "스마트 봉합사 튜너블바이오시스템즈, 프리시드 투자유치",
+        "url": "https://wowtale.net/2026/12/30/270436/",
+        "source": "와우테일"
+      },
       {
         "date": "2026-12-29",
         "company": "아그모",
@@ -263,17 +300,6 @@
       },
       {
         "date": "2026-12-24",
-        "company": "신선고",
-        "fundingAmount": "17억 원",
-        "fundingStage": "프리A",
-        "industry": null,
-        "overseas": false,
-        "title": "신선고, 17억 프리A 투자 유치…신보 '퍼스트펭귄' 선정",
-        "url": "https://wowtale.net/2026/12/24/270195/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-12-24",
         "company": "뉴타입인더스트리즈",
         "fundingAmount": null,
         "fundingStage": "프리A",
@@ -281,6 +307,17 @@
         "overseas": false,
         "title": "뉴타입인더스트리즈, 프리A 투자유치…누적 투자 유치액 22억원",
         "url": "https://wowtale.net/2026/12/24/270201/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-24",
+        "company": "신선고",
+        "fundingAmount": "17억 원",
+        "fundingStage": "프리A",
+        "industry": null,
+        "overseas": false,
+        "title": "신선고, 17억 프리A 투자 유치…신보 '퍼스트펭귄' 선정",
+        "url": "https://wowtale.net/2026/12/24/270195/",
         "source": "와우테일"
       },
       {
@@ -304,59 +341,48 @@
         "title": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots",
         "url": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
         "source": "EU-Startups"
-      },
-      {
-        "date": "2026-12-22",
-        "company": "OASYS NOW",
-        "fundingAmount": "€3 million",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": true,
-        "title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
-        "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
-        "source": "EU-Startups"
       }
     ],
     "previous": {
-      "articleCount": 65,
-      "dealCount": 15,
+      "articleCount": 64,
+      "dealCount": 12,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-12-01",
-    "to": "2026-12-30",
+    "from": "2026-12-02",
+    "to": "2026-12-31",
     "briefingDays": 30,
-    "articleCount": 273,
-    "domesticCount": 248,
-    "overseasCount": 25,
-    "dealCount": 55,
+    "articleCount": 268,
+    "domesticCount": 244,
+    "overseasCount": 24,
+    "dealCount": 57,
     "disclosedKrwDealCount": 17,
-    "disclosedKrwTotalEok": 7457,
+    "disclosedKrwTotalEok": 7439,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 111
+        "count": 110
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 49
+        "count": 50
       },
       {
         "label": "TIPS / LIPS",
-        "count": 44
+        "count": 45
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 35
+        "count": 31
       },
       {
         "label": "해외 VC",
-        "count": 25
+        "count": 24
       },
       {
         "label": "세컨더리 / 구주매각",
-        "count": 9
+        "count": 8
       }
     ],
     "byEventType": [
@@ -365,15 +391,11 @@
         "count": 129
       },
       {
-        "label": "선정",
-        "count": 17
+        "label": "실증·PoC",
+        "count": 16
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 17
-      },
-      {
-        "label": "실증·PoC",
         "count": 16
       },
       {
@@ -381,8 +403,12 @@
         "count": 15
       },
       {
+        "label": "선정",
+        "count": 13
+      },
+      {
         "label": "펀드결성",
-        "count": 10
+        "count": 11
       },
       {
         "label": "모집",
@@ -397,10 +423,6 @@
         "count": 2
       },
       {
-        "label": "세컨더리",
-        "count": 1
-      },
-      {
         "label": "인수·M&A",
         "count": 1
       }
@@ -408,26 +430,18 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 69
+        "count": 70
       },
       {
         "label": "바이오·헬스케어",
-        "count": 15
+        "count": 14
       },
       {
         "label": "로봇",
-        "count": 10
-      },
-      {
-        "label": "농식품",
-        "count": 2
+        "count": 11
       },
       {
         "label": "사이버보안",
-        "count": 2
-      },
-      {
-        "label": "우주항공",
         "count": 2
       },
       {
@@ -435,18 +449,26 @@
         "count": 2
       },
       {
+        "label": "농식품",
+        "count": 1
+      },
+      {
         "label": "반도체",
+        "count": 1
+      },
+      {
+        "label": "우주항공",
         "count": 1
       }
     ],
     "byStage": [
       {
         "label": "시드 투자",
-        "count": 6
+        "count": 7
       },
       {
         "label": "시리즈A",
-        "count": 6
+        "count": 7
       },
       {
         "label": "프리A",
@@ -457,12 +479,12 @@
         "count": 4
       },
       {
-        "label": "후속 투자",
+        "label": "프리시리즈A",
         "count": 3
       },
       {
-        "label": "프리시리즈A",
-        "count": 2
+        "label": "후속 투자",
+        "count": 3
       },
       {
         "label": "seed",
@@ -488,43 +510,38 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 52
+        "count": 54
       },
       {
         "label": "머니투데이",
-        "count": 36
+        "count": 35
       },
       {
         "label": "파이낸셜뉴스",
-        "count": 24
-      },
-      {
-        "label": "TechCrunch",
-        "count": 19
-      },
-      {
-        "label": "연합뉴스",
-        "count": 18
+        "count": 26
       },
       {
         "label": "아주경제",
-        "count": 17
+        "count": 18
+      },
+      {
+        "label": "TechCrunch",
+        "count": 18
       },
       {
         "label": "스타트업투데이",
-        "count": 16
+        "count": 17
+      },
+      {
+        "label": "연합뉴스",
+        "count": 17
       },
       {
         "label": "매일경제",
-        "count": 12
+        "count": 10
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-01",
-        "total": 15,
-        "overseas": 1
-      },
       {
         "date": "2026-12-02",
         "total": 12,
@@ -669,9 +686,47 @@
         "date": "2026-12-30",
         "total": 11,
         "overseas": 2
+      },
+      {
+        "date": "2026-12-31",
+        "total": 10,
+        "overseas": 0
       }
     ],
     "deals": [
+      {
+        "date": "2026-12-31",
+        "company": "로비앤트",
+        "fundingAmount": null,
+        "fundingStage": "시리즈A",
+        "industry": "로봇",
+        "overseas": false,
+        "title": "앤트그룹 로봇 두뇌 로비앤트, 60억 위안 투자유치",
+        "url": "https://wowtale.net/2026/12/31/270485/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-30",
+        "company": "페블러스",
+        "fundingAmount": "32억 원",
+        "fundingStage": "프리시리즈A",
+        "industry": "AI",
+        "overseas": false,
+        "title": "페블러스, 32억 원 브리지 투자 유치∙∙∙피지컬 AI 합성데이터 고도화",
+        "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53769",
+        "source": "스타트업투데이"
+      },
+      {
+        "date": "2026-12-30",
+        "company": "튜너블바이오시스템즈",
+        "fundingAmount": null,
+        "fundingStage": "시드 투자",
+        "industry": "바이오·헬스케어",
+        "overseas": false,
+        "title": "스마트 봉합사 튜너블바이오시스템즈, 프리시드 투자유치",
+        "url": "https://wowtale.net/2026/12/30/270436/",
+        "source": "와우테일"
+      },
       {
         "date": "2026-12-29",
         "company": "아그모",
@@ -858,44 +913,11 @@
         "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
         "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
         "source": "TechCrunch"
-      },
-      {
-        "date": "2026-12-18",
-        "company": "리셀",
-        "fundingAmount": "45억 원",
-        "fundingStage": "시리즈A",
-        "industry": null,
-        "overseas": false,
-        "title": "리셀, 에너지 신산업 발전 및 투자유치 활성화 공로로 산업통상부 장관포상",
-        "url": "https://www.mt.co.kr/industry/2026/12/18/2026121814071289695",
-        "source": "머니투데이"
-      },
-      {
-        "date": "2026-12-18",
-        "company": "CJ포디플렉스",
-        "fundingAmount": "1,750억 원",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": false,
-        "title": "CJ포디플렉스, 1,750억 투자 유치...신규 사업 및 확장에 투입",
-        "url": "https://wowtale.net/2026/12/18/269915/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-12-17",
-        "company": "밀리웨이",
-        "fundingAmount": null,
-        "fundingStage": "후속 투자",
-        "industry": null,
-        "overseas": false,
-        "title": "밀리웨이, MYSC 후속 투자 유치...스케일업 팁스 선정",
-        "url": "https://wowtale.net/2026/12/17/269781/",
-        "source": "와우테일"
       }
     ],
     "previous": {
-      "articleCount": 281,
-      "dealCount": 51,
+      "articleCount": 280,
+      "dealCount": 50,
       "briefingDays": 30
     }
   }
