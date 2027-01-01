@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-31T09:00:00+09:00",
-  "collectedAt": "2026-12-31T09:12:15+09:00",
+  "generatedAt": "2027-01-01T09:00:00+09:00",
+  "collectedAt": "2027-01-01T09:12:06+09:00",
   "range": {
-    "from": "2026-12-29T09:00:00+09:00",
-    "to": "2026-12-31T09:00:00+09:00"
+    "from": "2026-12-30T09:00:00+09:00",
+    "to": "2027-01-01T09:00:00+09:00"
   },
-  "totalCount": 10,
+  "totalCount": 13,
   "categoryCounts": {
     "VC / AC": 5,
-    "TIPS / LIPS": 1,
-    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 2,
-    "스타트업 / 벤처기업 / 초기창업": 1,
+    "TIPS / LIPS": 2,
+    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 1,
+    "스타트업 / 벤처기업 / 초기창업": 2,
     "세컨더리 / 구주매각": 1,
-    "해외 VC": 0
+    "해외 VC": 2
   },
   "items": [
     {
@@ -31,7 +31,7 @@
       "fundingStage": "프리시리즈A",
       "eventType": "투자유치",
       "industry": "AI",
-      "score": 98
+      "score": 96
     },
     {
       "id": "e62cd48271e851bf",
@@ -47,24 +47,7 @@
       "fundingAmount": "125억 원",
       "eventType": "펀드결성",
       "industry": "AI",
-      "score": 89
-    },
-    {
-      "id": "92cffdb8593dcb80",
-      "category": "VC / AC",
-      "title": "피지컬 AI 데이터 '오픈그래프랩스', 45억 프리시드 투자유치",
-      "publishedAt": "2026-12-29",
-      "summary": "미국 샌프란시스코에 기반을 둔 피지컬 AI 데이터 기업 오픈그래프랩스(OpenGraph Labs)가 총 325만 달러(약 45억원) 규모의 프리시드 투자를 유치했다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "플래텀",
-      "url": "https://platum.kr/archives/302352",
-      "resolvedUrl": null,
-      "fundingAmount": "45억 원",
-      "fundingStage": "시드 투자",
-      "eventType": "투자유치",
-      "industry": "AI",
-      "score": 89
+      "score": 87
     },
     {
       "id": "5ff65a897092b27c",
@@ -81,24 +64,70 @@
       "fundingStage": "시드 투자",
       "eventType": "투자유치",
       "industry": "바이오·헬스케어",
-      "score": 86
+      "score": 84
     },
     {
-      "id": "ec6a94bbfdaab080",
+      "id": "6d7c5d9224683864",
       "category": "VC / AC",
-      "title": "아그모, 40억원 시리즈A 투자유치… SDM 플랫폼 ‘SeamOS’로 해외 시장 공략",
-      "publishedAt": "2026-12-29",
-      "summary": "29일 아그모에 따르면 이번 시리즈A 투자에는 기존 투자사인 퓨처플레이 뿐 아니라 로이투자파트너스·캡스톤파트너스·기술보증기금이 신규 투자자로 합류했다.",
+      "title": "제주서 호남으로 넓히는 브이피피랩···ESS 12개 선로 확보·20억 투자유치",
+      "publishedAt": "2026-12-31",
+      "summary": "목표를 모두 채우면 누적 투자유치액은 약 200억 원에 이른다고 회사 측은 설명했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "동아일보",
-      "url": "https://www.donga.com/news/Economy/article/all/20261229/135282393/1",
+      "source": "스타트업투데이",
+      "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53773",
       "resolvedUrl": null,
-      "company": "아그모",
-      "fundingAmount": "40억 원",
-      "fundingStage": "시리즈A",
+      "fundingAmount": "20억 원",
       "eventType": "투자유치",
-      "score": 75
+      "score": 78
+    },
+    {
+      "id": "31f93b16a70ab5c8",
+      "category": "TIPS / LIPS",
+      "title": "중기부, 중소기업 보유 데이터로 AI 서비스 개발…100개사에 100억원 규모 지원",
+      "publishedAt": "2026-12-31",
+      "summary": "내년 100억원 규모의 사업을 통해 서비스 분야 중소기업 100개사를 지원하고 데이터 가공과 AI 학습부터 시장 진출, 투자유치까지 연계할 계획이다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219066",
+      "resolvedUrl": null,
+      "fundingAmount": "100억 원",
+      "eventType": "투자유치",
+      "industry": "AI",
+      "score": 73
+    },
+    {
+      "id": "230d60c5f7330e0b",
+      "category": "해외 VC",
+      "title": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
+      "publishedAt": "2026-12-31",
+      "summary": "The startup has developed an AI assistant that technicians can call while working on equipment.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "EU-Startups",
+      "url": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
+      "resolvedUrl": null,
+      "company": "Vocals",
+      "fundingAmount": "€1.3 million",
+      "eventType": "투자유치",
+      "industry": "AI",
+      "score": 73
+    },
+    {
+      "id": "951c37f16c56d74f",
+      "category": "해외 VC",
+      "title": "Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology",
+      "publishedAt": "2026-12-31",
+      "summary": "The research prompted them to develop their own method to image and measure DNA damage and repair.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "EU-Startups",
+      "url": "https://www.eu-startups.com/2026/12/krakow-based-intodna-raises-e1-million-to-deliver-decision-grade-insights-into-dna-damage-and-repair-biology/",
+      "resolvedUrl": null,
+      "fundingAmount": "€1 million",
+      "eventType": "투자유치",
+      "score": 71
     },
     {
       "id": "d9f64667171ec29d",
@@ -114,38 +143,55 @@
       "fundingStage": "후속 투자",
       "eventType": "투자유치",
       "industry": "AI",
-      "score": 73
+      "score": 71
     },
     {
-      "id": "720abc7570bd27bb",
+      "id": "731d87c371388d92",
       "category": "VC / AC",
-      "title": "앤트그룹 로봇 두뇌 로비앤트, 60억 위안 투자유치",
+      "title": "캔디옵틱스, IBK벤처투자서 시리즈A 유치..국내 생산기지 구축",
+      "publishedAt": "2026-12-30",
+      "summary": "회사는 이번 투자금을 △R&D(연구·개발) 역량 강화 △국내 생산기지 구축 △양산 기술 고도화 등에 투입한다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/industry/2026/12/30/2026123016432698012",
+      "resolvedUrl": null,
+      "company": "캔디옵틱스",
+      "fundingStage": "시리즈A",
+      "eventType": "투자유치",
+      "score": 63
+    },
+    {
+      "id": "f81a51b4390472f2",
+      "category": "VC / AC",
+      "title": "로봇 데이터 리런, 3,600만 달러 투자유치 보도…몸값 3배 가까이",
       "publishedAt": "2026-12-31",
-      "summary": "로비앤트는 12월 29일 60억 위안 규모의 시리즈A 투자를 유치했다고 발표했다.",
+      "summary": "레이턴트월드는 3,100만 달러 시드 , 악토리아는 액셀 주도 600만 달러 시드 를 유치했고, 국내에서도 오픈그래프랩스가 45억 원 프리시드 투자 를 받았다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
       "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/31/270485/",
+      "url": "https://wowtale.net/2026/12/31/270533/",
       "resolvedUrl": null,
-      "company": "로비앤트",
-      "fundingStage": "시리즈A",
+      "company": "리런",
+      "fundingAmount": "45억 원",
+      "fundingStage": "시드",
       "eventType": "투자유치",
       "industry": "로봇",
-      "score": 72
+      "score": 62
     },
     {
-      "id": "bc06a6a7820d1dd8",
-      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-      "title": "삼성전자, CES 2027서 C랩 스타트업 15개사 글로벌 진출 지원",
-      "publishedAt": "2026-12-29",
-      "summary": "삼성전자는 2012년 사내벤처 육성 프로그램인 'C랩 인사이드'를 도입하고 2018년 외부 스타트업을 대상으로 한 C랩 아웃사이드를 신설했다.",
+      "id": "77f942452fc02f93",
+      "category": "스타트업 / 벤처기업 / 초기창업",
+      "title": "지방 이전 스타트업에 평균 5억 지원…2027년 달라지는 창업정책",
+      "publishedAt": "2026-12-31",
+      "summary": "투자유치, 기술 실증, 글로벌 진출 등 기업 성장단계에 맞는 성장 지원 프로그램 연계도 제공한다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "아주경제",
-      "url": "https://www.ajunews.com/view/20261229091300599",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/future/2026/12/31/2026123018515930882",
       "resolvedUrl": null,
-      "eventType": "지원사업",
-      "score": 64
+      "eventType": "투자유치",
+      "score": 60
     },
     {
       "id": "55e96eaeb92416ee",
@@ -159,7 +205,7 @@
       "url": "https://zdnet.co.kr/view/?no=20261230111040",
       "resolvedUrl": null,
       "eventType": "실증·PoC",
-      "score": 61
+      "score": 59
     },
     {
       "id": "0ccbc1e892dc3fa1",
@@ -172,7 +218,7 @@
       "source": "아주경제",
       "url": "https://www.ajunews.com/view/20261230092955017",
       "resolvedUrl": null,
-      "score": 41
+      "score": 39
     }
   ]
 }

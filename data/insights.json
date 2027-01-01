@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T00:12:15.868Z",
-  "latestDate": "2026-12-31",
+  "generatedAt": "2027-01-01T00:12:06.339Z",
+  "latestDate": "2027-01-01",
   "weekly": {
-    "from": "2026-12-25",
-    "to": "2026-12-31",
+    "from": "2026-12-26",
+    "to": "2027-01-01",
     "briefingDays": 7,
-    "articleCount": 62,
-    "domesticCount": 59,
-    "overseasCount": 3,
-    "dealCount": 14,
+    "articleCount": 60,
+    "domesticCount": 56,
+    "overseasCount": 4,
+    "dealCount": 15,
     "disclosedKrwDealCount": 5,
-    "disclosedKrwTotalEok": 453,
+    "disclosedKrwTotalEok": 481,
     "byCategory": [
       {
         "label": "VC / AC",
@@ -19,7 +19,7 @@
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 16
+        "count": 13
       },
       {
         "label": "TIPS / LIPS",
@@ -31,7 +31,7 @@
       },
       {
         "label": "해외 VC",
-        "count": 3
+        "count": 4
       },
       {
         "label": "세컨더리 / 구주매각",
@@ -41,22 +41,22 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 23
-      },
-      {
-        "label": "펀드결성",
-        "count": 5
+        "count": 27
       },
       {
         "label": "지원사업",
         "count": 4
       },
       {
-        "label": "실증·PoC",
-        "count": 3
+        "label": "펀드결성",
+        "count": 4
       },
       {
         "label": "모집",
+        "count": 2
+      },
+      {
+        "label": "실증·PoC",
         "count": 2
       },
       {
@@ -70,10 +70,6 @@
       {
         "label": "협약",
         "count": 1
-      },
-      {
-        "label": "TIPS·LIPS 선정",
-        "count": 1
       }
     ],
     "byIndustry": [
@@ -83,7 +79,7 @@
       },
       {
         "label": "로봇",
-        "count": 3
+        "count": 2
       },
       {
         "label": "바이오·헬스케어",
@@ -93,15 +89,19 @@
     "byStage": [
       {
         "label": "시리즈A",
-        "count": 3
-      },
-      {
-        "label": "프리A",
-        "count": 3
+        "count": 4
       },
       {
         "label": "시드 투자",
         "count": 2
+      },
+      {
+        "label": "프리A",
+        "count": 2
+      },
+      {
+        "label": "시드",
+        "count": 1
       },
       {
         "label": "시리즈B",
@@ -131,14 +131,10 @@
       },
       {
         "label": "스타트업투데이",
-        "count": 4
+        "count": 5
       },
       {
-        "label": "아주경제",
-        "count": 4
-      },
-      {
-        "label": "연합뉴스",
+        "label": "EU-Startups",
         "count": 4
       },
       {
@@ -148,14 +144,13 @@
       {
         "label": "동아일보",
         "count": 3
+      },
+      {
+        "label": "아주경제",
+        "count": 3
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-25",
-        "total": 15,
-        "overseas": 1
-      },
       {
         "date": "2026-12-26",
         "total": 15,
@@ -185,6 +180,11 @@
         "date": "2026-12-31",
         "total": 10,
         "overseas": 0
+      },
+      {
+        "date": "2027-01-01",
+        "total": 13,
+        "overseas": 2
       }
     ],
     "deals": [
@@ -197,6 +197,28 @@
         "overseas": false,
         "title": "앤트그룹 로봇 두뇌 로비앤트, 60억 위안 투자유치",
         "url": "https://wowtale.net/2026/12/31/270485/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-31",
+        "company": "Vocals",
+        "fundingAmount": "€1.3 million",
+        "fundingStage": null,
+        "industry": "AI",
+        "overseas": true,
+        "title": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
+        "url": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
+        "source": "EU-Startups"
+      },
+      {
+        "date": "2026-12-31",
+        "company": "리런",
+        "fundingAmount": "45억 원",
+        "fundingStage": "시드",
+        "industry": "로봇",
+        "overseas": false,
+        "title": "로봇 데이터 리런, 3,600만 달러 투자유치 보도…몸값 3배 가까이",
+        "url": "https://wowtale.net/2026/12/31/270533/",
         "source": "와우테일"
       },
       {
@@ -220,6 +242,17 @@
         "title": "스마트 봉합사 튜너블바이오시스템즈, 프리시드 투자유치",
         "url": "https://wowtale.net/2026/12/30/270436/",
         "source": "와우테일"
+      },
+      {
+        "date": "2026-12-30",
+        "company": "캔디옵틱스",
+        "fundingAmount": null,
+        "fundingStage": "시리즈A",
+        "industry": null,
+        "overseas": false,
+        "title": "캔디옵틱스, IBK벤처투자서 시리즈A 유치..국내 생산기지 구축",
+        "url": "https://www.mt.co.kr/industry/2026/12/30/2026123016432698012",
+        "source": "머니투데이"
       },
       {
         "date": "2026-12-29",
@@ -311,17 +344,6 @@
       },
       {
         "date": "2026-12-24",
-        "company": "신선고",
-        "fundingAmount": "17억 원",
-        "fundingStage": "프리A",
-        "industry": null,
-        "overseas": false,
-        "title": "신선고, 17억 프리A 투자 유치…신보 '퍼스트펭귄' 선정",
-        "url": "https://wowtale.net/2026/12/24/270195/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-12-24",
         "company": "바이오바이츠",
         "fundingAmount": null,
         "fundingStage": "후속 투자",
@@ -330,35 +352,24 @@
         "title": "춘천 바이오바이츠, AI 신약으로 바이오펀드 첫 투자 유치",
         "url": "https://www.fnnews.com/news/202612241346285580",
         "source": "파이낸셜뉴스"
-      },
-      {
-        "date": "2026-12-23",
-        "company": "BionIT Labs",
-        "fundingAmount": "€6.7 million",
-        "fundingStage": null,
-        "industry": "로봇",
-        "overseas": true,
-        "title": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots",
-        "url": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
-        "source": "EU-Startups"
       }
     ],
     "previous": {
-      "articleCount": 64,
-      "dealCount": 12,
+      "articleCount": 66,
+      "dealCount": 14,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-12-02",
-    "to": "2026-12-31",
+    "from": "2026-12-03",
+    "to": "2027-01-01",
     "briefingDays": 30,
-    "articleCount": 268,
+    "articleCount": 269,
     "domesticCount": 244,
-    "overseasCount": 24,
-    "dealCount": 57,
-    "disclosedKrwDealCount": 17,
-    "disclosedKrwTotalEok": 7439,
+    "overseasCount": 25,
+    "dealCount": 56,
+    "disclosedKrwDealCount": 16,
+    "disclosedKrwTotalEok": 3457,
     "byCategory": [
       {
         "label": "VC / AC",
@@ -366,11 +377,11 @@
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 50
+        "count": 51
       },
       {
         "label": "TIPS / LIPS",
-        "count": 45
+        "count": 44
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
@@ -378,7 +389,7 @@
       },
       {
         "label": "해외 VC",
-        "count": 24
+        "count": 25
       },
       {
         "label": "세컨더리 / 구주매각",
@@ -388,18 +399,18 @@
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 129
+        "count": 131
       },
       {
         "label": "실증·PoC",
         "count": 16
       },
       {
-        "label": "TIPS·LIPS 선정",
-        "count": 16
+        "label": "지원사업",
+        "count": 15
       },
       {
-        "label": "지원사업",
+        "label": "TIPS·LIPS 선정",
         "count": 15
       },
       {
@@ -430,15 +441,15 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 70
+        "count": 71
       },
       {
         "label": "바이오·헬스케어",
-        "count": 14
+        "count": 13
       },
       {
         "label": "로봇",
-        "count": 11
+        "count": 12
       },
       {
         "label": "사이버보안",
@@ -463,11 +474,11 @@
     ],
     "byStage": [
       {
-        "label": "시드 투자",
-        "count": 7
+        "label": "시리즈A",
+        "count": 8
       },
       {
-        "label": "시리즈A",
+        "label": "시드 투자",
         "count": 7
       },
       {
@@ -476,7 +487,7 @@
       },
       {
         "label": "시리즈B",
-        "count": 4
+        "count": 3
       },
       {
         "label": "프리시리즈A",
@@ -495,6 +506,10 @@
         "count": 2
       },
       {
+        "label": "시드",
+        "count": 1
+      },
+      {
         "label": "시리즈D",
         "count": 1
       },
@@ -510,30 +525,30 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 54
+        "count": 53
       },
       {
         "label": "머니투데이",
-        "count": 35
+        "count": 36
       },
       {
         "label": "파이낸셜뉴스",
-        "count": 26
+        "count": 25
+      },
+      {
+        "label": "스타트업투데이",
+        "count": 18
       },
       {
         "label": "아주경제",
         "count": 18
       },
       {
-        "label": "TechCrunch",
-        "count": 18
-      },
-      {
-        "label": "스타트업투데이",
+        "label": "연합뉴스",
         "count": 17
       },
       {
-        "label": "연합뉴스",
+        "label": "TechCrunch",
         "count": 17
       },
       {
@@ -542,11 +557,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-02",
-        "total": 12,
-        "overseas": 2
-      },
       {
         "date": "2026-12-03",
         "total": 15,
@@ -691,6 +701,11 @@
         "date": "2026-12-31",
         "total": 10,
         "overseas": 0
+      },
+      {
+        "date": "2027-01-01",
+        "total": 13,
+        "overseas": 2
       }
     ],
     "deals": [
@@ -703,6 +718,28 @@
         "overseas": false,
         "title": "앤트그룹 로봇 두뇌 로비앤트, 60억 위안 투자유치",
         "url": "https://wowtale.net/2026/12/31/270485/",
+        "source": "와우테일"
+      },
+      {
+        "date": "2026-12-31",
+        "company": "Vocals",
+        "fundingAmount": "€1.3 million",
+        "fundingStage": null,
+        "industry": "AI",
+        "overseas": true,
+        "title": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
+        "url": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
+        "source": "EU-Startups"
+      },
+      {
+        "date": "2026-12-31",
+        "company": "리런",
+        "fundingAmount": "45억 원",
+        "fundingStage": "시드",
+        "industry": "로봇",
+        "overseas": false,
+        "title": "로봇 데이터 리런, 3,600만 달러 투자유치 보도…몸값 3배 가까이",
+        "url": "https://wowtale.net/2026/12/31/270533/",
         "source": "와우테일"
       },
       {
@@ -726,6 +763,17 @@
         "title": "스마트 봉합사 튜너블바이오시스템즈, 프리시드 투자유치",
         "url": "https://wowtale.net/2026/12/30/270436/",
         "source": "와우테일"
+      },
+      {
+        "date": "2026-12-30",
+        "company": "캔디옵틱스",
+        "fundingAmount": null,
+        "fundingStage": "시리즈A",
+        "industry": null,
+        "overseas": false,
+        "title": "캔디옵틱스, IBK벤처투자서 시리즈A 유치..국내 생산기지 구축",
+        "url": "https://www.mt.co.kr/industry/2026/12/30/2026123016432698012",
+        "source": "머니투데이"
       },
       {
         "date": "2026-12-29",
@@ -880,44 +928,11 @@
         "title": "조리로봇 에니아이, 1500만 달러 시리즈A 투자유치…DI로보틱스 설립",
         "url": "https://wowtale.net/2026/12/21/269972/",
         "source": "와우테일"
-      },
-      {
-        "date": "2026-12-21",
-        "company": "경과원",
-        "fundingAmount": null,
-        "fundingStage": "후속 투자",
-        "industry": null,
-        "overseas": false,
-        "title": "경과원, 네이버페이와 손잡고 경기 혁신기업 투자유치 문 넓힌다",
-        "url": "https://www.ajunews.com/view/20261221112130786",
-        "source": "아주경제"
-      },
-      {
-        "date": "2026-12-20",
-        "company": "경북",
-        "fundingAmount": "12조9656억 원",
-        "fundingStage": null,
-        "industry": null,
-        "overseas": false,
-        "title": "경북, 올해 투자유치 12조9656억원…대형 투자사업 착공·준공 본격화",
-        "url": "https://www.ajunews.com/view/20261220005059569",
-        "source": "아주경제"
-      },
-      {
-        "date": "2026-12-18",
-        "company": "Crux",
-        "fundingAmount": "$100M",
-        "fundingStage": "Series C",
-        "industry": "AI",
-        "overseas": true,
-        "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
-        "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
-        "source": "TechCrunch"
       }
     ],
     "previous": {
-      "articleCount": 280,
-      "dealCount": 50,
+      "articleCount": 281,
+      "dealCount": 53,
       "briefingDays": 30
     }
   }
