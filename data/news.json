@@ -1,70 +1,34 @@
 {
-  "generatedAt": "2027-01-01T09:00:00+09:00",
-  "collectedAt": "2027-01-01T09:12:06+09:00",
+  "generatedAt": "2027-01-02T09:00:00+09:00",
+  "collectedAt": "2027-01-02T09:11:35+09:00",
   "range": {
-    "from": "2026-12-30T09:00:00+09:00",
-    "to": "2027-01-01T09:00:00+09:00"
+    "from": "2026-12-31T09:00:00+09:00",
+    "to": "2027-01-02T09:00:00+09:00"
   },
-  "totalCount": 13,
+  "totalCount": 14,
   "categoryCounts": {
     "VC / AC": 5,
     "TIPS / LIPS": 2,
-    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 1,
+    "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주": 0,
     "스타트업 / 벤처기업 / 초기창업": 2,
-    "세컨더리 / 구주매각": 1,
+    "세컨더리 / 구주매각": 3,
     "해외 VC": 2
   },
   "items": [
     {
-      "id": "7415efbe7be05b40",
-      "category": "VC / AC",
-      "title": "페블러스, 32억 원 브리지 투자 유치∙∙∙피지컬 AI 합성데이터 고도화",
-      "publishedAt": "2026-12-30",
-      "summary": "제로원은 2022년에 이은 후속 투자이며, 로우파트너스는 2021년 시드투자와 2022년 프리 시리즈 A에 이어 세 번째로 투자했다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "스타트업투데이",
-      "url": "https://www.startuptoday.kr/news/articleView.html?idxno=53769",
-      "resolvedUrl": null,
-      "company": "페블러스",
-      "fundingAmount": "32억 원",
-      "fundingStage": "프리시리즈A",
-      "eventType": "투자유치",
-      "industry": "AI",
-      "score": 96
-    },
-    {
-      "id": "e62cd48271e851bf",
-      "category": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-      "title": "AI·로봇·드론 치안기업에 투자…경찰, 125억 규모 첫 정책펀드 결성",
-      "publishedAt": "2026-12-30",
-      "summary": "경찰이 정책금융으로 지원 범위를 넓힌 배경에는 국내 치안기업의 자금 조달 문제가 있다.",
-      "summarySource": "local_extractive",
-      "summaryType": "local_extractive",
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612300354145916",
-      "resolvedUrl": null,
-      "fundingAmount": "125억 원",
-      "eventType": "펀드결성",
-      "industry": "AI",
-      "score": 87
-    },
-    {
-      "id": "5ff65a897092b27c",
+      "id": "73a1633a62e8a94d",
       "category": "TIPS / LIPS",
-      "title": "스마트 봉합사 튜너블바이오시스템즈, 프리시드 투자유치",
-      "publishedAt": "2026-12-30",
-      "summary": "한국 법인은 중소벤처기업부 팁스(TIPS) 에 선정돼 2년간 약 8억 원의 연구개발 자금도 확보했다.",
+      "title": "\"창업기회 확대\"…비수도권 창업도시 10곳으로[새해 달라지는 것]",
+      "publishedAt": "2027-01-01",
+      "summary": "선정 기업에는 제품·서비스 개발 및 사업화 등을 위한 자금이 최대 6억원까지 지원되며, 투자유치·기술 실증·글로벌 진출 등 성장단계에 맞춘 지원 프로그램도 연계된다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "와우테일",
-      "url": "https://wowtale.net/2026/12/30/270436/",
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261231_0003931324",
       "resolvedUrl": null,
-      "company": "튜너블바이오시스템즈",
-      "fundingStage": "시드 투자",
+      "fundingAmount": "6억 원",
       "eventType": "투자유치",
-      "industry": "바이오·헬스케어",
-      "score": 84
+      "score": 79
     },
     {
       "id": "6d7c5d9224683864",
@@ -79,7 +43,7 @@
       "resolvedUrl": null,
       "fundingAmount": "20억 원",
       "eventType": "투자유치",
-      "score": 78
+      "score": 76
     },
     {
       "id": "31f93b16a70ab5c8",
@@ -95,7 +59,7 @@
       "fundingAmount": "100억 원",
       "eventType": "투자유치",
       "industry": "AI",
-      "score": 73
+      "score": 71
     },
     {
       "id": "230d60c5f7330e0b",
@@ -112,7 +76,7 @@
       "fundingAmount": "€1.3 million",
       "eventType": "투자유치",
       "industry": "AI",
-      "score": 73
+      "score": 71
     },
     {
       "id": "951c37f16c56d74f",
@@ -127,39 +91,55 @@
       "resolvedUrl": null,
       "fundingAmount": "€1 million",
       "eventType": "투자유치",
-      "score": 71
+      "score": 69
     },
     {
-      "id": "d9f64667171ec29d",
+      "id": "31cda7added251e8",
       "category": "VC / AC",
-      "title": "현대차 제로원, 피지컬AI 데이터에 눈독…페블러스에 후속 투자",
-      "publishedAt": "2026-12-30",
-      "summary": "페블러스의 누적 투자 유치액은 약 63억원이다. 로우파트너스는 2021년 시드투자와 2022년 프리 시리즈A에 이어 세 번째로 투자했다.",
+      "title": "우주서 찾는 블록버스터 신약의 '수명 연장'…스틱, 스페이스린텍 투자 [fn마켓워치]",
+      "publishedAt": "2026-12-31",
+      "summary": "31일 투자은행(IB) 업계에 따르면 스페이스린텍은 120억원 규모의 시리즈B 브릿지 투자 유치를 마무리하고 있다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612300838002612",
+      "url": "https://www.fnnews.com/news/202612310837528334",
+      "resolvedUrl": null,
+      "company": "스틱",
+      "fundingAmount": "120억 원",
+      "fundingStage": "시리즈B",
+      "eventType": "투자유치",
+      "industry": "바이오·헬스케어",
+      "score": 67
+    },
+    {
+      "id": "875c32f96e0b5e17",
+      "category": "세컨더리 / 구주매각",
+      "title": "\"1조 시장 된 초기투자, 이제는 '신뢰'에 투자한다\" 전화성 AC협회장 [신년사]",
+      "publishedAt": "2026-12-31",
+      "summary": "벤처캐피털(VC)과의 후속 투자 연계를 강화하는 한편 구주 거래와 인수합병(M&A) 등을 통한 투자금 회수 활성화 방안도 모색한다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612311516101281",
       "resolvedUrl": null,
       "fundingStage": "후속 투자",
       "eventType": "투자유치",
-      "industry": "AI",
-      "score": 71
+      "score": 61
     },
     {
-      "id": "731d87c371388d92",
-      "category": "VC / AC",
-      "title": "캔디옵틱스, IBK벤처투자서 시리즈A 유치..국내 생산기지 구축",
-      "publishedAt": "2026-12-30",
-      "summary": "회사는 이번 투자금을 △R&D(연구·개발) 역량 강화 △국내 생산기지 구축 △양산 기술 고도화 등에 투입한다.",
+      "id": "d657b3f70314dc99",
+      "category": "세컨더리 / 구주매각",
+      "title": "[신년사]전화성 AC협회장 \"초기투자, 신뢰받는 전문 산업으로 육성\"",
+      "publishedAt": "2026-12-31",
+      "summary": "벤처캐피털(VC)과의 후속 투자 연계, 구주 거래와 인수합병(M&A)을 통한 투자금 회수 활성화 방안도 모색한다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "머니투데이",
-      "url": "https://www.mt.co.kr/industry/2026/12/30/2026123016432698012",
+      "source": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026123114072834123",
       "resolvedUrl": null,
-      "company": "캔디옵틱스",
-      "fundingStage": "시리즈A",
+      "fundingStage": "후속 투자",
       "eventType": "투자유치",
-      "score": 63
+      "score": 61
     },
     {
       "id": "f81a51b4390472f2",
@@ -177,7 +157,7 @@
       "fundingStage": "시드",
       "eventType": "투자유치",
       "industry": "로봇",
-      "score": 62
+      "score": 60
     },
     {
       "id": "77f942452fc02f93",
@@ -191,34 +171,62 @@
       "url": "https://www.mt.co.kr/future/2026/12/31/2026123018515930882",
       "resolvedUrl": null,
       "eventType": "투자유치",
-      "score": 60
+      "score": 58
     },
     {
-      "id": "55e96eaeb92416ee",
+      "id": "3d56fd78e715cb62",
       "category": "스타트업 / 벤처기업 / 초기창업",
-      "title": "코스포 \"중기부 기업성장정책실 신설 환영...스타트업 성장 전 과정 지원해야\"",
-      "publishedAt": "2026-12-30",
-      "summary": "스타트업이 기술과 서비스를 개발하고도 규제로 인해 실증과 시장 진입에 어려움을 겪는 현실을 개선할 수 있다는 것이다.",
+      "title": "GS 투자 AI 벤처 17곳 한자리에…허태수 회장 “스타트업 기술이 신사업 동력”",
+      "publishedAt": "2026-12-31",
+      "summary": "GS는 그룹의 벤처 투자 거점인 GS퓨처스와 GS벤처스를 통해 발굴해 온 AI 기술 스타트업을 한자리에 모아 미래 사업 경쟁력을 점검했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "ZDNet Korea",
-      "url": "https://zdnet.co.kr/view/?no=20261230111040",
+      "source": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2572072",
+      "resolvedUrl": null,
+      "industry": "AI",
+      "score": 58
+    },
+    {
+      "id": "62551138fba59cf8",
+      "category": "VC / AC",
+      "title": "[오늘의 IR] 한미반도체ㆍ제이브이엠ㆍ오스코텍 등",
+      "publishedAt": "2027-01-01",
+      "summary": "미국의 AI 반도체 수출 규제 강화에 대한 우려가 지속되는 가운데 미국 연방준비제도(Fed·연준)의 추가 금리 인상 가능성이 부각되면서 투자심리가 위축됐다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2617640",
+      "resolvedUrl": null,
+      "industry": "반도체",
+      "score": 57
+    },
+    {
+      "id": "0f4b8a4927b3f563",
+      "category": "VC / AC",
+      "title": "급변하는 글로벌 통상 환경…양국 재계 \"스타트업·인재 동맹이 돌파구\" [한일 경제협력, 새로운 미래로⑤]",
+      "publishedAt": "2027-01-02",
+      "summary": "양국 상의는 이를 위해 양국 스타트업이 상대국 기업과 공동실증을 진행할 수 있는 지원이 필요하다고 강조했다.",
+      "summarySource": "local_extractive",
+      "summaryType": "local_extractive",
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261214_0003907538",
       "resolvedUrl": null,
       "eventType": "실증·PoC",
-      "score": 59
+      "score": 53
     },
     {
-      "id": "0ccbc1e892dc3fa1",
+      "id": "7ca2cb3052b98825",
       "category": "세컨더리 / 구주매각",
-      "title": "[신년사] 송병준 벤처기업협회장 \"생산적 금융·규제혁신 통해 벤처 재도약\"",
-      "publishedAt": "2026-12-30",
-      "summary": "또한 협회 AX브릿지위원회를 중심으로 AI 기술 공급기업과 수요기업 간 협력을 촉진하고 회원사 2만개사가 AI를 활용해 생산성을 높일 수 있도록 지원할 예정이다.",
+      "title": "김학균 VC협회장 “회수시장 활성화로 경제성장 도모해야”",
+      "publishedAt": "2026-12-31",
+      "summary": "김학균 VC협회장 “회수시장 활성화로 경제성장 도모해야” 김학균 한국벤처캐피탈협회장이 지속적인 경제 성장을 위해 벤처 생태계 선진화와 회수 시장 활성화가 이뤄져야 한다고 제언했다.",
       "summarySource": "local_extractive",
       "summaryType": "local_extractive",
-      "source": "아주경제",
-      "url": "https://www.ajunews.com/view/20261230092955017",
+      "source": "서울경제",
+      "url": "https://www.sedaily.com/article/20133169",
       "resolvedUrl": null,
-      "score": 39
+      "score": 49
     }
   ]
 }

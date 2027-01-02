@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T00:12:06.339Z",
-  "latestDate": "2027-01-01",
+  "generatedAt": "2027-01-02T00:11:35.481Z",
+  "latestDate": "2027-01-02",
   "weekly": {
-    "from": "2026-12-26",
-    "to": "2027-01-01",
+    "from": "2026-12-27",
+    "to": "2027-01-02",
     "briefingDays": 7,
-    "articleCount": 60,
-    "domesticCount": 56,
+    "articleCount": 57,
+    "domesticCount": 53,
     "overseasCount": 4,
-    "dealCount": 15,
-    "disclosedKrwDealCount": 5,
-    "disclosedKrwTotalEok": 481,
+    "dealCount": 13,
+    "disclosedKrwDealCount": 6,
+    "disclosedKrwTotalEok": 601,
     "byCategory": [
       {
         "label": "VC / AC",
@@ -23,48 +23,48 @@
       },
       {
         "label": "TIPS / LIPS",
-        "count": 9
-      },
-      {
-        "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
         "count": 6
       },
       {
-        "label": "해외 VC",
+        "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
         "count": 4
       },
       {
         "label": "세컨더리 / 구주매각",
-        "count": 2
+        "count": 4
+      },
+      {
+        "label": "해외 VC",
+        "count": 4
       }
     ],
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 27
+        "count": 26
       },
       {
         "label": "지원사업",
-        "count": 4
+        "count": 3
       },
       {
         "label": "펀드결성",
-        "count": 4
-      },
-      {
-        "label": "모집",
-        "count": 2
+        "count": 3
       },
       {
         "label": "실증·PoC",
         "count": 2
       },
       {
-        "label": "출시·상용화",
-        "count": 2
+        "label": "모집",
+        "count": 1
       },
       {
         "label": "인수·M&A",
+        "count": 1
+      },
+      {
+        "label": "출시·상용화",
         "count": 1
       },
       {
@@ -75,7 +75,7 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 18
+        "count": 17
       },
       {
         "label": "로봇",
@@ -83,20 +83,24 @@
       },
       {
         "label": "바이오·헬스케어",
+        "count": 2
+      },
+      {
+        "label": "반도체",
         "count": 1
       }
     ],
     "byStage": [
       {
         "label": "시리즈A",
-        "count": 4
+        "count": 3
       },
       {
         "label": "시드 투자",
         "count": 2
       },
       {
-        "label": "프리A",
+        "label": "시리즈B",
         "count": 2
       },
       {
@@ -104,33 +108,29 @@
         "count": 1
       },
       {
-        "label": "시리즈B",
-        "count": 1
-      },
-      {
         "label": "프리시리즈A",
         "count": 1
       },
       {
-        "label": "후속 투자",
+        "label": "프리A",
         "count": 1
       }
     ],
     "topSources": [
       {
         "label": "머니투데이",
-        "count": 10
-      },
-      {
-        "label": "와우테일",
         "count": 9
       },
       {
         "label": "파이낸셜뉴스",
-        "count": 8
+        "count": 9
       },
       {
-        "label": "스타트업투데이",
+        "label": "와우테일",
+        "count": 7
+      },
+      {
+        "label": "뉴시스",
         "count": 5
       },
       {
@@ -138,24 +138,19 @@
         "count": 4
       },
       {
-        "label": "뉴시스",
+        "label": "스타트업투데이",
         "count": 3
       },
       {
-        "label": "동아일보",
+        "label": "이투데이",
         "count": 3
       },
       {
-        "label": "아주경제",
+        "label": "AI타임스",
         "count": 3
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-26",
-        "total": 15,
-        "overseas": 0
-      },
       {
         "date": "2026-12-27",
         "total": 8,
@@ -184,6 +179,11 @@
       {
         "date": "2027-01-01",
         "total": 13,
+        "overseas": 2
+      },
+      {
+        "date": "2027-01-02",
+        "total": 14,
         "overseas": 2
       }
     ],
@@ -220,6 +220,17 @@
         "title": "로봇 데이터 리런, 3,600만 달러 투자유치 보도…몸값 3배 가까이",
         "url": "https://wowtale.net/2026/12/31/270533/",
         "source": "와우테일"
+      },
+      {
+        "date": "2026-12-31",
+        "company": "스틱",
+        "fundingAmount": "120억 원",
+        "fundingStage": "시리즈B",
+        "industry": "바이오·헬스케어",
+        "overseas": false,
+        "title": "우주서 찾는 블록버스터 신약의 '수명 연장'…스틱, 스페이스린텍 투자 [fn마켓워치]",
+        "url": "https://www.fnnews.com/news/202612310837528334",
+        "source": "파이낸셜뉴스"
       },
       {
         "date": "2026-12-30",
@@ -319,91 +330,58 @@
         "title": "온디바이스 AI 데저트앤트랩스, 2100만 유로 시드 투자유치",
         "url": "https://wowtale.net/2026/12/27/270252/",
         "source": "와우테일"
-      },
-      {
-        "date": "2026-12-25",
-        "company": "플라우드",
-        "fundingAmount": null,
-        "fundingStage": "시리즈A",
-        "industry": "AI",
-        "overseas": false,
-        "title": "AI 녹음기 플라우드, 7300만 달러 시리즈A 투자유치",
-        "url": "https://wowtale.net/2026/12/25/270236/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-12-24",
-        "company": "뉴타입인더스트리즈",
-        "fundingAmount": null,
-        "fundingStage": "프리A",
-        "industry": null,
-        "overseas": false,
-        "title": "뉴타입인더스트리즈, 프리A 투자유치…누적 투자 유치액 22억원",
-        "url": "https://wowtale.net/2026/12/24/270201/",
-        "source": "와우테일"
-      },
-      {
-        "date": "2026-12-24",
-        "company": "바이오바이츠",
-        "fundingAmount": null,
-        "fundingStage": "후속 투자",
-        "industry": "AI",
-        "overseas": false,
-        "title": "춘천 바이오바이츠, AI 신약으로 바이오펀드 첫 투자 유치",
-        "url": "https://www.fnnews.com/news/202612241346285580",
-        "source": "파이낸셜뉴스"
       }
     ],
     "previous": {
-      "articleCount": 66,
-      "dealCount": 14,
+      "articleCount": 64,
+      "dealCount": 11,
       "briefingDays": 7
     }
   },
   "monthly": {
-    "from": "2026-12-03",
-    "to": "2027-01-01",
+    "from": "2026-12-04",
+    "to": "2027-01-02",
     "briefingDays": 30,
-    "articleCount": 269,
-    "domesticCount": 244,
-    "overseasCount": 25,
-    "dealCount": 56,
-    "disclosedKrwDealCount": 16,
-    "disclosedKrwTotalEok": 3457,
+    "articleCount": 263,
+    "domesticCount": 239,
+    "overseasCount": 24,
+    "dealCount": 54,
+    "disclosedKrwDealCount": 17,
+    "disclosedKrwTotalEok": 3577,
     "byCategory": [
       {
         "label": "VC / AC",
-        "count": 110
+        "count": 108
       },
       {
         "label": "스타트업 / 벤처기업 / 초기창업",
-        "count": 51
+        "count": 50
       },
       {
         "label": "TIPS / LIPS",
-        "count": 44
+        "count": 40
       },
       {
         "label": "농식품 / 딥테크 / ESG / AI / 반도체 / 항공우주",
-        "count": 31
+        "count": 30
       },
       {
         "label": "해외 VC",
-        "count": 25
+        "count": 24
       },
       {
         "label": "세컨더리 / 구주매각",
-        "count": 8
+        "count": 11
       }
     ],
     "byEventType": [
       {
         "label": "투자유치",
-        "count": 131
+        "count": 128
       },
       {
         "label": "실증·PoC",
-        "count": 16
+        "count": 17
       },
       {
         "label": "지원사업",
@@ -411,11 +389,11 @@
       },
       {
         "label": "TIPS·LIPS 선정",
-        "count": 15
+        "count": 12
       },
       {
         "label": "선정",
-        "count": 13
+        "count": 11
       },
       {
         "label": "펀드결성",
@@ -423,7 +401,7 @@
       },
       {
         "label": "모집",
-        "count": 8
+        "count": 6
       },
       {
         "label": "협약",
@@ -441,7 +419,7 @@
     "byIndustry": [
       {
         "label": "AI",
-        "count": 71
+        "count": 68
       },
       {
         "label": "바이오·헬스케어",
@@ -449,7 +427,7 @@
       },
       {
         "label": "로봇",
-        "count": 12
+        "count": 10
       },
       {
         "label": "사이버보안",
@@ -479,7 +457,7 @@
       },
       {
         "label": "시드 투자",
-        "count": 7
+        "count": 6
       },
       {
         "label": "프리A",
@@ -487,7 +465,7 @@
       },
       {
         "label": "시리즈B",
-        "count": 3
+        "count": 4
       },
       {
         "label": "프리시리즈A",
@@ -525,15 +503,15 @@
     "topSources": [
       {
         "label": "와우테일",
-        "count": 53
+        "count": 50
       },
       {
         "label": "머니투데이",
-        "count": 36
+        "count": 34
       },
       {
         "label": "파이낸셜뉴스",
-        "count": 25
+        "count": 27
       },
       {
         "label": "스타트업투데이",
@@ -545,23 +523,18 @@
       },
       {
         "label": "연합뉴스",
-        "count": 17
+        "count": 16
       },
       {
         "label": "TechCrunch",
-        "count": 17
+        "count": 16
       },
       {
-        "label": "매일경제",
+        "label": "뉴시스",
         "count": 10
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-03",
-        "total": 15,
-        "overseas": 2
-      },
       {
         "date": "2026-12-04",
         "total": 14,
@@ -706,6 +679,11 @@
         "date": "2027-01-01",
         "total": 13,
         "overseas": 2
+      },
+      {
+        "date": "2027-01-02",
+        "total": 14,
+        "overseas": 2
       }
     ],
     "deals": [
@@ -741,6 +719,17 @@
         "title": "로봇 데이터 리런, 3,600만 달러 투자유치 보도…몸값 3배 가까이",
         "url": "https://wowtale.net/2026/12/31/270533/",
         "source": "와우테일"
+      },
+      {
+        "date": "2026-12-31",
+        "company": "스틱",
+        "fundingAmount": "120억 원",
+        "fundingStage": "시리즈B",
+        "industry": "바이오·헬스케어",
+        "overseas": false,
+        "title": "우주서 찾는 블록버스터 신약의 '수명 연장'…스틱, 스페이스린텍 투자 [fn마켓워치]",
+        "url": "https://www.fnnews.com/news/202612310837528334",
+        "source": "파이낸셜뉴스"
       },
       {
         "date": "2026-12-30",
@@ -917,22 +906,11 @@
         "title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
         "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
         "source": "EU-Startups"
-      },
-      {
-        "date": "2026-12-21",
-        "company": "에니아이",
-        "fundingAmount": "약 203억 원",
-        "fundingStage": "시리즈A",
-        "industry": "로봇",
-        "overseas": false,
-        "title": "조리로봇 에니아이, 1500만 달러 시리즈A 투자유치…DI로보틱스 설립",
-        "url": "https://wowtale.net/2026/12/21/269972/",
-        "source": "와우테일"
       }
     ],
     "previous": {
-      "articleCount": 281,
-      "dealCount": 53,
+      "articleCount": 282,
+      "dealCount": 52,
       "briefingDays": 30
     }
   }
